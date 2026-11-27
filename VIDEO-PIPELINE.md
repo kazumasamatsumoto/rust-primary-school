@@ -43,7 +43,7 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は *
 12. 上げ終わった out/<回>.mp4・out/<回>-upload.mp4 は消す（1 本 50〜100MB）。
 
 ## 毎日の自動実行（launchd）
-- `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で作り、EPISODES.md を「作成済」にして push。
+- `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で作り、EPISODES.md を「作成済」にして push。作る前に `rustup update stable` で Rust を最新にし、その版で出力を録る（回ごとに版が変わることがある）。
 - `automation/daily.sh upload` … 毎日 3:35（`com.rust-primary-school.upload.plist`）。「作成済」の回を手順 10〜12 で上げる。
 - 記録は `~/Library/Logs/rust-primary-school/<日付>-<make|upload>.log`。
 - Mac が眠っていた時刻の分は、起きたときに 1 回だけ走る。アップロードには Claude in Chrome の拡張が接続した Chrome が開いている必要がある。

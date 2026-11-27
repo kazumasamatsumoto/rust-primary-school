@@ -20,7 +20,13 @@ COMMON='このリポジトリは Rust 初心者向け動画シリーズ（The Ru
 - 別のセッション（Angular の動画）のリポジトリ・作業フォルダ・Chrome のタブには触らない。'
 
 if [ "$STEP" = make ]; then
+  # 作る前に Rust を最新にする（失敗しても今の版で作る）
+  echo "--- rustup update $(date)" >>"$LOG"
+  rustup update stable >>"$LOG" 2>&1 || echo "rustup update に失敗。今の版で続ける" >>"$LOG"
+  RUST_VER="$(rustc --version) / $(cargo --version)"
+  echo "$RUST_VER" >>"$LOG"
   PROMPT="$COMMON
+この回は Rust を最新にしてから作る。いまの版は $RUST_VER。出力はこの版で録り直し、台本のコメントや画面に版を書くときもこの版にする（前の回の版を写さない）。
 今日の仕事は「作成」まで。EPISODES.md の状態が「未」の最初の回を、VIDEO-PIPELINE.md の手順 1〜9（縮小版 out/<回>-upload.mp4 を作るまで）で作る。
 静止画は必ず目で確かめ、はみ出し・重なり・字幕の変な改行があれば直してから書き出し直す。
 終わったら EPISODES.md のその回の状態を「作成済」にし、commit して push する。YouTube には上げない（3:35 の別の回で上げる）。
