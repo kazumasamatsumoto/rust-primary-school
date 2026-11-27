@@ -5,7 +5,7 @@ Rust の初心者向けに、公式の教材 **The Rust Programming Language**�
 
 | 回 | 内容 |
 |---|---|
-| 第 1 回 | はじめの一歩：rustc と Cargo（第 1 章 Getting Started） |
+| 第 1 回 | [はじめの一歩：rustc と Cargo](https://youtu.be/qrzuelK0_Wc)（第 1 章 Getting Started） |
 
 全体の予定と進み具合は [EPISODES.md](EPISODES.md) にあります。
 
