@@ -41,3 +41,10 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は *
       タイムゾーン (GMT+0900)。時刻は座標でなく role=option の「7:30」を選ぶ。チェックが「問題は検出されませんでした」になってから保存。
 11. `EPISODES.md` の行を埋め（状態「済」・YouTube の ID・長さ・公開日時）、`PUBLISH-SCHEDULE.json` に { id, episode, at } を足して commit → push。
 12. 上げ終わった out/<回>.mp4・out/<回>-upload.mp4 は消す（1 本 50〜100MB）。
+
+## 毎日の自動実行（launchd）
+- `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で作り、EPISODES.md を「作成済」にして push。
+- `automation/daily.sh upload` … 毎日 3:35（`com.rust-primary-school.upload.plist`）。「作成済」の回を手順 10〜12 で上げる。
+- 記録は `~/Library/Logs/rust-primary-school/<日付>-<make|upload>.log`。
+- Mac が眠っていた時刻の分は、起きたときに 1 回だけ走る。アップロードには Claude in Chrome の拡張が接続した Chrome が開いている必要がある。
+- 止める: `launchctl bootout gui/$(id -u)/com.rust-primary-school.make`（upload も同じ）。
