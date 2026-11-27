@@ -1,0 +1,9 @@
+$ cargo new guessing_game
+    Creating binary (application) `guessing_game` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+$ cd guessing_game
+$ cargo run
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running `target/debug/guessing_game`
+Hello, world!

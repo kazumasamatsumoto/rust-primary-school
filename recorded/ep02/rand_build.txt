@@ -1,0 +1,30 @@
+$ cargo build
+    Updating crates.io index
+     Locking 8 packages to latest Rust 1.95.0 compatible versions
+      Adding cfg-if v1.0.5
+      Adding chacha20 v0.10.2
+      Adding cpufeatures v0.3.1
+      Adding getrandom v0.4.3
+      Adding libc v0.2.191
+      Adding r-efi v6.0.0
+      Adding rand v0.10.4
+      Adding rand_core v0.10.1
+ Downloading crates ...
+  Downloaded chacha20 v0.10.2
+  Downloaded rand_core v0.10.1
+  Downloaded rand v0.10.4
+   Compiling libc v0.2.191
+   Compiling getrandom v0.4.3
+   Compiling cfg-if v1.0.5
+   Compiling rand_core v0.10.1
+   Compiling chacha20 v0.10.2
+   Compiling rand v0.10.4
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.56s
+$ touch src/main.rs
+$ cargo build
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+$ cargo update
+    Updating crates.io index
+     Locking 0 packages to latest Rust 1.95.0 compatible versions

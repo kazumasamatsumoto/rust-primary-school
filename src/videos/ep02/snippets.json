@@ -1,0 +1,12 @@
+[
+  ["CARGO_TOML", "book", "listings/ch02-guessing-game-tutorial/no-listing-01-cargo-new/Cargo.toml", 1, 6, "Cargo.toml"],
+  ["L1", "recorded", "ep02/listing-02-01.rs", 1, 15, "src/main.rs（Listing 2-1）"],
+  ["USE_IO", "book", "listings/ch02-guessing-game-tutorial/listing-02-01/src/main.rs", 3, 3, "src/main.rs"],
+  ["STRING", "book", "listings/ch02-guessing-game-tutorial/listing-02-01/src/main.rs", 16, 16, "src/main.rs"],
+  ["APPLES", "book", "src/ch02-00-guessing-game-tutorial.md", 145, 146, "例"],
+  ["READ", "recorded", "ep02/listing-02-01.rs", 10, 12, "src/main.rs"],
+  ["PRINT_GUESS", "book", "listings/ch02-guessing-game-tutorial/listing-02-01/src/main.rs", 28, 28, "src/main.rs"],
+  ["PH", "book", "src/ch02-00-guessing-game-tutorial.md", 288, 291, "例"],
+  ["DEPS", "book", "listings/ch02-guessing-game-tutorial/listing-02-02/Cargo.toml", 8, 9, "Cargo.toml（1 行足す）"],
+  ["L3", "recorded", "ep02/listing-02-03.rs", 1, 21, "src/main.rs（Listing 2-3）"]
+]

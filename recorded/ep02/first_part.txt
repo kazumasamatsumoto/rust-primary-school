@@ -1,0 +1,9 @@
+$ cargo run
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running `target/debug/guessing_game`
+Guess the number!
+Please input your guess.
+6
+You guessed: 6
+

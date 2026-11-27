@@ -4,12 +4,17 @@ import { FPS } from './theme';
 import { SCRIPT as EP01 } from './videos/ep01/script';
 import { SCENES as EP01_SCENES } from './videos/ep01/Scenes';
 import ep01Durations from './videos/ep01/durations.json';
+import { SCRIPT as EP02 } from './videos/ep02/script';
+import { SCENES as EP02_SCENES } from './videos/ep02/Scenes';
+import ep02Durations from './videos/ep02/durations.json';
 
 const CREDIT = 'VOICEVOX:青山龍星';
 const ep01 = makeVideo('ep01', EP01, EP01_SCENES, ep01Durations, { credit: CREDIT });
+const ep02 = makeVideo('ep02', EP02, EP02_SCENES, ep02Durations, { credit: CREDIT });
 
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="ep01" component={ep01.Video} durationInFrames={ep01.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="ep02" component={ep02.Video} durationInFrames={ep02.frames} fps={FPS} width={1920} height={1080} />
   </>
 );

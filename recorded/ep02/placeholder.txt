@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling placeholder v0.1.0 (<work>/ph)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running `target/debug/placeholder`
+x = 5 and y + 2 = 12
