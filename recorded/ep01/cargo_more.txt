@@ -1,0 +1,24 @@
+$ ls
+Cargo.lock
+Cargo.toml
+src
+target
+$ ls target/debug
+build
+deps
+examples
+hello_cargo
+hello_cargo.d
+incremental
+$ ls target/release
+build
+deps
+examples
+hello_cargo
+hello_cargo.d
+incremental
+$ cargo run
+   Compiling hello_cargo v0.1.0 (<work>/hello_cargo)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.34s
+     Running `target/debug/hello_cargo`
+Hello, Rust!

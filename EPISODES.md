@@ -1,0 +1,86 @@
+# 回の一覧と進み具合
+
+The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1 節 = 1 本で順に動画にする。
+次に作るのは「状態」が「未」の最初の行。作ったら YouTube の ID・長さ・公開日時を埋める。
+
+| 回 | 章 | 題 | 本文 | 状態 | YouTube | 長さ | 公開 |
+|---|---|---|---|---|---|---|---|
+| ep01 | 1 | Getting Started（Installation・Hello, World!・Hello, Cargo!） | ch01-00〜ch01-03 | 未 | | | |
+| ep02 | 2 | Programming a Guessing Game（前半：入力を受け取る・rand で乱数） | ch02-00-guessing-game-tutorial.md | 未 | | | |
+| ep03 | 2 | Programming a Guessing Game（後半：比べる・loop・エラー処理） | ch02-00-guessing-game-tutorial.md | 未 | | | |
+| ep04 | 3 | Variables and Mutability | ch03-01-variables-and-mutability.md | 未 | | | |
+| ep05 | 3 | Data Types | ch03-02-data-types.md | 未 | | | |
+| ep06 | 3 | Functions | ch03-03-how-functions-work.md | 未 | | | |
+| ep07 | 3 | Comments | ch03-04-comments.md | 未 | | | |
+| ep08 | 3 | Control Flow | ch03-05-control-flow.md | 未 | | | |
+| ep09 | 4 | What is Ownership? | ch04-01-what-is-ownership.md | 未 | | | |
+| ep10 | 4 | References and Borrowing | ch04-02-references-and-borrowing.md | 未 | | | |
+| ep11 | 4 | The Slice Type | ch04-03-slices.md | 未 | | | |
+| ep12 | 5 | Defining and Instantiating Structs | ch05-01-defining-structs.md | 未 | | | |
+| ep13 | 5 | An Example Program Using Structs | ch05-02-example-structs.md | 未 | | | |
+| ep14 | 5 | Methods | ch05-03-method-syntax.md | 未 | | | |
+| ep15 | 6 | Defining an Enum | ch06-01-defining-an-enum.md | 未 | | | |
+| ep16 | 6 | The match Control Flow Construct | ch06-02-match.md | 未 | | | |
+| ep17 | 6 | Concise Control Flow with if let and let...else | ch06-03-if-let.md | 未 | | | |
+| ep18 | 7 | Packages and Crates | ch07-01-packages-and-crates.md | 未 | | | |
+| ep19 | 7 | Control Scope and Privacy with Modules | ch07-02-defining-modules-to-control-scope-and-privacy.md | 未 | | | |
+| ep20 | 7 | Paths for Referring to an Item in the Module Tree | ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md | 未 | | | |
+| ep21 | 7 | Bringing Paths Into Scope with the use Keyword | ch07-04-bringing-paths-into-scope-with-the-use-keyword.md | 未 | | | |
+| ep22 | 7 | Separating Modules into Different Files | ch07-05-separating-modules-into-different-files.md | 未 | | | |
+| ep23 | 8 | Storing Lists of Values with Vectors | ch08-01-vectors.md | 未 | | | |
+| ep24 | 8 | Storing UTF-8 Encoded Text with Strings | ch08-02-strings.md | 未 | | | |
+| ep25 | 8 | Storing Keys with Associated Values in Hash Maps | ch08-03-hash-maps.md | 未 | | | |
+| ep26 | 9 | Unrecoverable Errors with panic! | ch09-01-unrecoverable-errors-with-panic.md | 未 | | | |
+| ep27 | 9 | Recoverable Errors with Result | ch09-02-recoverable-errors-with-result.md | 未 | | | |
+| ep28 | 9 | To panic! or Not to panic! | ch09-03-to-panic-or-not-to-panic.md | 未 | | | |
+| ep29 | 10 | Generic Data Types | ch10-01-syntax.md | 未 | | | |
+| ep30 | 10 | Defining Shared Behavior with Traits | ch10-02-traits.md | 未 | | | |
+| ep31 | 10 | Validating References with Lifetimes | ch10-03-lifetime-syntax.md | 未 | | | |
+| ep32 | 11 | How to Write Tests | ch11-01-writing-tests.md | 未 | | | |
+| ep33 | 11 | Controlling How Tests Are Run | ch11-02-running-tests.md | 未 | | | |
+| ep34 | 11 | Test Organization | ch11-03-test-organization.md | 未 | | | |
+| ep35 | 12 | Accepting Command Line Arguments | ch12-01-accepting-command-line-arguments.md | 未 | | | |
+| ep36 | 12 | Reading a File | ch12-02-reading-a-file.md | 未 | | | |
+| ep37 | 12 | Refactoring to Improve Modularity and Error Handling | ch12-03-improving-error-handling-and-modularity.md | 未 | | | |
+| ep38 | 12 | Adding Functionality with Test Driven Development | ch12-04-testing-the-librarys-functionality.md | 未 | | | |
+| ep39 | 12 | Working with Environment Variables | ch12-05-working-with-environment-variables.md | 未 | | | |
+| ep40 | 12 | Redirecting Errors to Standard Error | ch12-06-writing-to-stderr-instead-of-stdout.md | 未 | | | |
+| ep41 | 13 | Closures | ch13-01-closures.md | 未 | | | |
+| ep42 | 13 | Processing a Series of Items with Iterators | ch13-02-iterators.md | 未 | | | |
+| ep43 | 13 | Improving Our I/O Project | ch13-03-improving-our-io-project.md | 未 | | | |
+| ep44 | 13 | Performance in Loops vs. Iterators | ch13-04-performance.md | 未 | | | |
+| ep45 | 14 | Customizing Builds with Release Profiles | ch14-01-release-profiles.md | 未 | | | |
+| ep46 | 14 | Publishing a Crate to Crates.io | ch14-02-publishing-to-crates-io.md | 未 | | | |
+| ep47 | 14 | Cargo Workspaces | ch14-03-cargo-workspaces.md | 未 | | | |
+| ep48 | 14 | Installing Binaries with cargo install | ch14-04-installing-binaries.md | 未 | | | |
+| ep49 | 14 | Extending Cargo with Custom Commands | ch14-05-extending-cargo.md | 未 | | | |
+| ep50 | 15 | Using Box<T> to Point to Data on the Heap | ch15-01-box.md | 未 | | | |
+| ep51 | 15 | Treating Smart Pointers Like Regular References | ch15-02-deref.md | 未 | | | |
+| ep52 | 15 | Running Code on Cleanup with the Drop Trait | ch15-03-drop.md | 未 | | | |
+| ep53 | 15 | Rc<T>, the Reference Counted Smart Pointer | ch15-04-rc.md | 未 | | | |
+| ep54 | 15 | RefCell<T> and the Interior Mutability Pattern | ch15-05-interior-mutability.md | 未 | | | |
+| ep55 | 15 | Reference Cycles Can Leak Memory | ch15-06-reference-cycles.md | 未 | | | |
+| ep56 | 16 | Using Threads to Run Code Simultaneously | ch16-01-threads.md | 未 | | | |
+| ep57 | 16 | Transfer Data Between Threads with Message Passing | ch16-02-message-passing.md | 未 | | | |
+| ep58 | 16 | Shared-State Concurrency | ch16-03-shared-state.md | 未 | | | |
+| ep59 | 16 | Extensible Concurrency with Send and Sync | ch16-04-extensible-concurrency-sync-and-send.md | 未 | | | |
+| ep60 | 17 | Futures and the Async Syntax | ch17-01-futures-and-syntax.md | 未 | | | |
+| ep61 | 17 | Applying Concurrency with Async | ch17-02-concurrency-with-async.md | 未 | | | |
+| ep62 | 17 | Working With Any Number of Futures | ch17-03-more-futures.md | 未 | | | |
+| ep63 | 17 | Streams: Futures in Sequence | ch17-04-streams.md | 未 | | | |
+| ep64 | 17 | A Closer Look at the Traits for Async | ch17-05-traits-for-async.md | 未 | | | |
+| ep65 | 17 | Futures, Tasks, and Threads | ch17-06-futures-tasks-threads.md | 未 | | | |
+| ep66 | 18 | Characteristics of Object-Oriented Languages | ch18-01-what-is-oo.md | 未 | | | |
+| ep67 | 18 | Using Trait Objects to Abstract over Shared Behavior | ch18-02-trait-objects.md | 未 | | | |
+| ep68 | 18 | Implementing an Object-Oriented Design Pattern | ch18-03-oo-design-patterns.md | 未 | | | |
+| ep69 | 19 | All the Places Patterns Can Be Used | ch19-01-all-the-places-for-patterns.md | 未 | | | |
+| ep70 | 19 | Refutability: Whether a Pattern Might Fail to Match | ch19-02-refutability.md | 未 | | | |
+| ep71 | 19 | Pattern Syntax | ch19-03-pattern-syntax.md | 未 | | | |
+| ep72 | 20 | Unsafe Rust | ch20-01-unsafe-rust.md | 未 | | | |
+| ep73 | 20 | Advanced Traits | ch20-02-advanced-traits.md | 未 | | | |
+| ep74 | 20 | Advanced Types | ch20-03-advanced-types.md | 未 | | | |
+| ep75 | 20 | Advanced Functions and Closures | ch20-04-advanced-functions-and-closures.md | 未 | | | |
+| ep76 | 20 | Macros | ch20-05-macros.md | 未 | | | |
+| ep77 | 21 | Building a Single-Threaded Web Server | ch21-01-single-threaded.md | 未 | | | |
+| ep78 | 21 | From Single-Threaded to Multithreaded Server | ch21-02-multithreaded.md | 未 | | | |
+| ep79 | 21 | Graceful Shutdown and Cleanup | ch21-03-graceful-shutdown-and-cleanup.md | 未 | | | |

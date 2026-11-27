@@ -1,0 +1,7 @@
+node_modules/
+out/
+.DS_Store
+# 秘密情報は置かない
+.env*
+client_secret*.json
+token*.json

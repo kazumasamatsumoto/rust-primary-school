@@ -1,0 +1,26 @@
+$ cargo new hello_cargo
+    Creating binary (application) `hello_cargo` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+$ cd hello_cargo
+$ ls -a
+.
+..
+.git
+.gitignore
+Cargo.toml
+src
+$ cargo build
+   Compiling hello_cargo v0.1.0 (<work>/hello_cargo)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
+$ ./target/debug/hello_cargo
+Hello, world!
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/hello_cargo`
+Hello, world!
+$ cargo check
+    Checking hello_cargo v0.1.0 (<work>/hello_cargo)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+$ cargo build --release
+   Compiling hello_cargo v0.1.0 (<work>/hello_cargo)
+    Finished `release` profile [optimized] target(s) in 0.06s
