@@ -1,0 +1,20 @@
+$ cargo run
+   Compiling tuples v0.1.0 (<work>/tuples)
+warning: unused variable: `x`
+ --> src/main.rs:4:10
+  |
+4 |     let (x, y, z) = tup;
+  |          ^ help: if this is intentional, prefix it with an underscore: `_x`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `z`
+ --> src/main.rs:4:16
+  |
+4 |     let (x, y, z) = tup;
+  |                ^ help: if this is intentional, prefix it with an underscore: `_z`
+
+warning: `tuples` (bin "tuples") generated 2 warnings (run `cargo fix --bin "tuples" -p tuples` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.63s
+     Running `target/debug/tuples`
+The value of y is: 6.4

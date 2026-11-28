@@ -3,8 +3,9 @@ import { C, mono } from '../theme';
 import { pop } from './motion';
 
 /** 行ごとの色。cargo の見出し（Compiling など）は緑、プログラムの出力は金色、エラーは赤 */
-function colorOf(line: string, hot?: RegExp): string {
+function colorOf(line: string, hot?: RegExp, bad?: RegExp): string {
   if (/^\$ /.test(line)) return C.text;
+  if (bad && bad.test(line)) return C.red;
   if (hot && hot.test(line)) return C.gold;
   if (/^\s*(Compiling|Finished|Running|Checking|Creating)\b/.test(line)) return '#4ade80';
   if (/^(error|warning)/.test(line)) return C.red;
@@ -12,8 +13,8 @@ function colorOf(line: string, hot?: RegExp): string {
   return C.dim;
 }
 
-/** 記録したターミナルの出力を、上から順に流す（at から 1 行ずつ）。hot に合う行は金色（プログラムの出力を目立たせる） */
-export const Terminal: React.FC<{ lines: string[]; at?: number; perLine?: number; fontSize?: number; width?: number; title?: string; hot?: RegExp }> = ({
+/** 記録したターミナルの出力を、上から順に流す（at から 1 行ずつ）。hot に合う行は金色（プログラムの出力を目立たせる）、bad に合う行は赤（パニックなど） */
+export const Terminal: React.FC<{ lines: string[]; at?: number; perLine?: number; fontSize?: number; width?: number; title?: string; hot?: RegExp; bad?: RegExp }> = ({
   lines,
   at = 6,
   perLine = 3,
@@ -21,6 +22,7 @@ export const Terminal: React.FC<{ lines: string[]; at?: number; perLine?: number
   width = 1600,
   title = 'Terminal',
   hot,
+  bad,
 }) => {
   const f = useCurrentFrame();
   // 一番長い行が窓に収まる大きさまで字を縮める（等幅の字の幅はおよそ 0.6em）
@@ -37,7 +39,7 @@ export const Terminal: React.FC<{ lines: string[]; at?: number; perLine?: number
       </div>
       <div style={{ padding: '18px 28px', fontFamily: mono, fontVariantLigatures: 'none', fontSize: size, lineHeight: 1.5, whiteSpace: 'pre' }}>
         {lines.slice(0, n).map((l, i) => (
-          <div key={i} style={{ color: colorOf(l, hot) }}>
+          <div key={i} style={{ color: colorOf(l, hot, bad) }}>
             {l.startsWith('$ ') ? (
               <>
                 <span style={{ color: C.fire }}>$ </span>

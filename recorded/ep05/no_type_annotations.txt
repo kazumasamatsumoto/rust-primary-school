@@ -1,0 +1,24 @@
+$ cargo build
+   Compiling no_type_annotations v0.1.0 (<work>/no_type_annotations)
+error[E0284]: type annotations needed
+    --> src/main.rs:2:9
+     |
+   2 |     let guess = "42".parse().expect("Not a number!");
+     |         ^^^^^        ----- type must be known at this point
+     |
+     = note: cannot satisfy `<_ as FromStr>::Err == _`
+     = note: the type must also implement `FromStr`
+note: required by a bound in `core::str::<impl str>::parse`
+    --> ~/.rustup/toolchains/stable-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/str/mod.rs:2776:21
+     |
+ 131 | impl str {
+...
+2776 |     pub fn parse<F: FromStr>(&self) -> Result<F, F::Err> {
+     |                     ^^^^^^^ required by this bound in `core::str::<impl str>::parse`
+help: consider giving `guess` an explicit type
+     |
+   2 |     let guess: /* Type */ = "42".parse().expect("Not a number!");
+     |              ++++++++++++
+
+For more information about this error, try `rustc --explain E0284`.
+error: could not compile `no_type_annotations` (bin "no_type_annotations") due to 1 previous error

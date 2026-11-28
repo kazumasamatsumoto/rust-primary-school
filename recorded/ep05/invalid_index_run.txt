@@ -1,0 +1,16 @@
+$ cargo run
+   Compiling arrays v0.1.0 (<work>/arrays)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.31s
+     Running `target/debug/arrays`
+Please enter an array index.
+10
+
+thread 'main' (496229389) panicked at src/main.rs:19:19:
+index out of bounds: the len is 5 but the index is 10
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/arrays`
+Please enter an array index.
+2
+The value of the element at index 2 is: 3

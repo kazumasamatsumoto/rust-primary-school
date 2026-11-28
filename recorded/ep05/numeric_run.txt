@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling numeric-operations v0.1.0 (<work>/numeric-operations)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.27s
+     Running `target/debug/numeric-operations`
+15 91.2 120 1.7608695652173911 -1 3
