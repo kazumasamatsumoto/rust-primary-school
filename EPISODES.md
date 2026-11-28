@@ -8,7 +8,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep01 | 1 | Getting Started（Installation・Hello, World!・Hello, Cargo!） | ch01-00〜ch01-03 | 済 | qrzuelK0_Wc | 4:26 | 2026-11-28 7:30 |
 | ep02 | 2 | Programming a Guessing Game（前半：入力を受け取る・rand で乱数） | ch02-00-guessing-game-tutorial.md | 済 | R96dclyl5Is | 4:56 | 2026-11-29 7:30 |
 | ep03 | 2 | Programming a Guessing Game（後半：比べる・loop・エラー処理） | ch02-00-guessing-game-tutorial.md | 済 | LR2f1uYXnPE | 4:54 | 2026-11-30 7:30 |
-| ep04 | 3 | Variables and Mutability | ch03-01-variables-and-mutability.md | 作成済 | | | |
+| ep04 | 3 | Variables and Mutability | ch03-01-variables-and-mutability.md | 済 | 2E7Gdh2NR3Y | 4:07 | 2026-12-01 7:30 |
 | ep05 | 3 | Data Types | ch03-02-data-types.md | 未 | | | |
 | ep06 | 3 | Functions | ch03-03-how-functions-work.md | 未 | | | |
 | ep07 | 3 | Comments | ch03-04-comments.md | 未 | | | |
