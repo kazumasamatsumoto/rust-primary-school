@@ -11,6 +11,12 @@ mkdir -p "$LOG_DIR"
 export PATH="$HOME/.local/bin:$HOME/.volta/bin:$HOME/.cargo/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 cd "$REPO" || exit 1
 LOG="$LOG_DIR/$(date +%Y%m%d)-$STEP.log"
+# 同時に 2 つ動かさない（batch.sh でまとめて作っているときなど）
+LOCK="$LOG_DIR/.lock"
+if ! mkdir "$LOCK" 2>/dev/null; then
+  echo "--- $(date) 別の実行中（$LOCK）なので $STEP を飛ばす" >>"$LOG"; exit 0
+fi
+trap 'rmdir "$LOCK" 2>/dev/null' EXIT
 
 COMMON='このリポジトリは Rust 初心者向け動画シリーズ（The Rust Programming Language を 1 本 4〜5 分で解説）。ユーザーはこの毎日の作業（動画の作成・GitHub への push・YouTube「のんかろりー2」への 7:30 の予約投稿）を依頼済み。
 最初に VIDEO-PIPELINE.md と EPISODES.md を読み、「守ること」をすべて守る。特に:

@@ -34,6 +34,7 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は *
     - 始める前に、studio.youtube.com のアップロード画面が他のタブで開いていないか確かめる。開いていたら待つ。
     - 必ず https://studio.youtube.com/channel/UC2vH2sKsZKshRb2Y-QlNsUQ/videos/upload?d=ud から開く。アカウントやチャンネルは切り替えない。
     - ファイルの入力欄は find で「file-input」を探して file_upload に渡す（ボタンを押すと OS のダイアログで止まる）。
+    - タイトルの形: `【Rust入門 第N回】<主題> ― <ひとこと>（The Rust Programming Language 第N章）`（例: 【Rust入門 第1回】rustc と Cargo ― 書いて、コンパイルして、動かす（The Rust Programming Language 第1章））。
     - タイトル・説明に山かっこ（< >）は使えない。`Vec<T>` は「Vec T」「Vec（T）」などと書く。
     - 説明: 紹介 1〜2 文・0:00 から始まるチャプター・「教材: The Rust Programming Language 第 N 章（https://doc.rust-lang.org/book/<ページ>.html、MIT / Apache-2.0）」・
       教材のリポジトリ https://github.com/kazumasamatsumoto/rust-primary-school ・「VOICEVOX:青山龍星」。
