@@ -1,0 +1,9 @@
+[
+  ["IMM", "book", "listings/ch03-common-programming-concepts/no-listing-01-variables-are-immutable/src/main.rs", 1, 6, "src/main.rs"],
+  ["MUT", "book", "listings/ch03-common-programming-concepts/no-listing-02-adding-mut/src/main.rs", 1, 6, "src/main.rs（mut を足す）"],
+  ["CONST", "book", "src/ch03-01-variables-and-mutability.md", 99, 99, "定数"],
+  ["CONST_RUN", "recorded", "ep04/constant.rs", 1, 5, "src/main.rs（表示を足して動かす）"],
+  ["SHADOW", "book", "listings/ch03-common-programming-concepts/no-listing-03-shadowing/src/main.rs", 1, 12, "src/main.rs"],
+  ["SPACES", "book", "listings/ch03-common-programming-concepts/no-listing-04-shadowing-can-change-types/src/main.rs", 3, 4, "シャドーイングで型を変える"],
+  ["SPACES_RUN", "recorded", "ep04/spaces.rs", 1, 5, "src/main.rs（表示を足して動かす）"]
+]

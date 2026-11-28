@@ -20,6 +20,8 @@ export const Subtitle: React.FC<{ text: string; vertical?: boolean }> = ({ text,
           textAlign: 'center',
           wordBreak: 'auto-phrase' as React.CSSProperties['wordBreak'],
           textWrap: 'balance',
+          // 台本の text に \n があれば、そこで改行する（文の途中で割れるのを防ぐ）
+          whiteSpace: 'pre-line',
           padding: '14px 36px',
           background: '#000c',
           borderRadius: 16,

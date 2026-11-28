@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling variables v0.1.0 (<work>/variables)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.22s
+     Running `target/debug/variables`
+10800
