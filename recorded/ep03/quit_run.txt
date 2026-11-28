@@ -1,0 +1,18 @@
+$ cargo run
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/guessing_game`
+Guess the number!
+The secret number is: 16
+Please input your guess.
+8
+You guessed: 8
+Too small!
+Please input your guess.
+58
+You guessed: 58
+Too big!
+Please input your guess.
+16
+You guessed: 16
+You win!

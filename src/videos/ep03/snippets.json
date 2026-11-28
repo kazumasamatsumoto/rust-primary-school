@@ -1,0 +1,10 @@
+[
+  ["USES", "book", "listings/ch02-guessing-game-tutorial/listing-02-04/src/main.rs", 2, 3, "src/main.rs（Listing 2-4）"],
+  ["MATCH", "book", "listings/ch02-guessing-game-tutorial/listing-02-04/src/main.rs", 27, 31, "src/main.rs（Listing 2-4）"],
+  ["CONVERT", "book", "listings/ch02-guessing-game-tutorial/no-listing-03-convert-string-to-number/src/main.rs", 24, 24, "src/main.rs（1 行足す）"],
+  ["BEFORE", "book", "listings/ch02-guessing-game-tutorial/no-listing-03-convert-string-to-number/src/main.rs", 24, 24, "src/main.rs（前）"],
+  ["LOOP", "recorded", "ep03/looping.rs", 15, 36, "src/main.rs"],
+  ["BREAK", "book", "listings/ch02-guessing-game-tutorial/no-listing-05-quitting/src/main.rs", 29, 36, "src/main.rs"],
+  ["INVALID", "book", "listings/ch02-guessing-game-tutorial/listing-02-05/src/main.rs", 26, 29, "src/main.rs（Listing 2-5）"],
+  ["FINAL", "book", "listings/ch02-guessing-game-tutorial/listing-02-06/src/main.rs", 1, 36, "src/main.rs（Listing 2-6 完成）"]
+]

@@ -1,0 +1,30 @@
+$ cargo build
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+error[E0308]: mismatched types
+    --> src/main.rs:24:21
+     |
+  24 |     match guess.cmp(&secret_number) {
+     |                 --- ^^^^^^^^^^^^^^ expected `&String`, found `&{integer}`
+     |                 |
+     |                 arguments to this method are incorrect
+     |
+     = note: expected reference `&String`
+                found reference `&{integer}`
+note: method defined here
+    --> ~/.rustup/toolchains/stable-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/cmp.rs:1063:8
+     |
+1063 |     fn cmp(&self, other: &Self) -> Ordering;
+     |        ^^^
+note: the `cmp` call is resolved to the method in `std::cmp::Ord`, shadowing the method of the same name on trait `std::iter::Iterator`
+    --> src/main.rs:24:17
+     |
+  24 |     match guess.cmp(&secret_number) {
+     |                 ^^^ refers to `std::cmp::Ord::cmp`
+help: you might have meant to call the other method; you can use the fully-qualified path to call it explicitly
+     |
+  24 -     match guess.cmp(&secret_number) {
+  24 +     match <_ as std::iter::Iterator>::cmp::<_>(guess, &secret_number) {
+     |
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `guessing_game` (bin "guessing_game") due to 1 previous error

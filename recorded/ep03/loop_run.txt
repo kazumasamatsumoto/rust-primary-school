@@ -1,0 +1,24 @@
+$ cargo run
+   Compiling guessing_game v0.1.0 (<work>/guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/guessing_game`
+Guess the number!
+The secret number is: 61
+Please input your guess.
+31
+You guessed: 31
+Too small!
+Please input your guess.
+81
+You guessed: 81
+Too big!
+Please input your guess.
+61
+You guessed: 61
+You win!
+Please input your guess.
+quit
+
+thread 'main' (495739578) panicked at src/main.rs:27:47:
+Please type a number!: ParseIntError { kind: InvalidDigit }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
