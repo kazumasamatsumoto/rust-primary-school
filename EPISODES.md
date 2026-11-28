@@ -10,7 +10,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep03 | 2 | Programming a Guessing Game（後半：比べる・loop・エラー処理） | ch02-00-guessing-game-tutorial.md | 済 | LR2f1uYXnPE | 4:54 | 2026-11-30 7:30 |
 | ep04 | 3 | Variables and Mutability | ch03-01-variables-and-mutability.md | 済 | 2E7Gdh2NR3Y | 4:07 | 2026-12-01 7:30 |
 | ep05 | 3 | Data Types | ch03-02-data-types.md | 作成済 | | | |
-| ep06 | 3 | Functions | ch03-03-how-functions-work.md | 未 | | | |
+| ep06 | 3 | Functions | ch03-03-how-functions-work.md | 作成済 | | | |
 | ep07 | 3 | Comments | ch03-04-comments.md | 未 | | | |
 | ep08 | 3 | Control Flow | ch03-05-control-flow.md | 未 | | | |
 | ep09 | 4 | What is Ownership? | ch04-01-what-is-ownership.md | 未 | | | |
