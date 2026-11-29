@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling loops v0.1.0 (<work>/loops)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/loops`
+The result is 20

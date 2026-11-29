@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling branches v0.1.0 (<work>/branches)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s
+     Running `target/debug/branches`
+condition was true

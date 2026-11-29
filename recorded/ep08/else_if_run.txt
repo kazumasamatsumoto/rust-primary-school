@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling branches v0.1.0 (<work>/branches)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/branches`
+number is divisible by 3

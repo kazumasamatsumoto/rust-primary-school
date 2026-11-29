@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling branches v0.1.0 (<work>/branches)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/branches`
+number was something other than zero

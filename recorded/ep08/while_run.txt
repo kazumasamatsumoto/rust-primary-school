@@ -1,0 +1,8 @@
+$ cargo run
+   Compiling loops v0.1.0 (<work>/loops)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/loops`
+3!
+2!
+1!
+LIFTOFF!!!
