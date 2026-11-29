@@ -1,0 +1,9 @@
+$ cargo run
+   Compiling comments v0.1.0 (<work>/comments)
+error: expected one of `!`, `.`, `::`, `;`, `?`, `{`, `}`, or an operator, found `lines`
+ --> src/main.rs:3:14
+  |
+3 |     multiple lines of comments to do it! Whew! Hopefully, this comment will
+  |              ^^^^^ expected one of 8 possible tokens
+
+error: could not compile `comments` (bin "comments") due to 1 previous error

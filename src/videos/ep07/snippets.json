@@ -1,0 +1,9 @@
+[
+  ["SIMPLE", "book", "src/ch03-04-comments.md", 11, 11, "コメント"],
+  ["MULTI", "book", "src/ch03-04-comments.md", 19, 21, "何行にもわたるコメント"],
+  ["FORGET", "recorded", "ep07/forget.rs", 1, 5, "src/main.rs（2 行目の // を消した・コンパイルできない）"],
+  ["EOL", "book", "listings/ch03-common-programming-concepts/no-listing-24-comments-end-of-line/src/main.rs", 1, 3, "src/main.rs"],
+  ["ABOVE", "book", "listings/ch03-common-programming-concepts/no-listing-25-comments-above-line/src/main.rs", 1, 4, "src/main.rs"],
+  ["IGNORED", "recorded", "ep07/ignored.rs", 1, 5, "src/main.rs（試しに書いた）"],
+  ["BLOCK", "recorded", "ep07/block.rs", 1, 5, "src/main.rs（試しに書いた）"]
+]

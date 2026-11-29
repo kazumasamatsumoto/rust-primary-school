@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling comments v0.1.0 (<work>/comments)
+warning: unused variable: `lucky_number`
+ --> src/main.rs:2:9
+  |
+2 |     let lucky_number = 7; // I'm feeling lucky today
+  |         ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_lucky_number`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `comments` (bin "comments") generated 1 warning (run `cargo fix --bin "comments" -p comments` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.58s
+     Running `target/debug/comments`

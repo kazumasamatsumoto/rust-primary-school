@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling comments v0.1.0 (<work>/comments)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/comments`
+block
