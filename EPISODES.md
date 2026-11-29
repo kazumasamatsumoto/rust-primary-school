@@ -11,7 +11,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep04 | 3 | Variables and Mutability | ch03-01-variables-and-mutability.md | 済 | 2E7Gdh2NR3Y | 4:07 | 2026-12-01 7:30 |
 | ep05 | 3 | Data Types | ch03-02-data-types.md | 済 | OXw0Mbdyzdw | 4:59 | 2026-12-02 7:30 |
 | ep06 | 3 | Functions | ch03-03-how-functions-work.md | 済 | CjPlUwcqJCs | 4:35 | 2026-12-03 7:30 |
-| ep07 | 3 | Comments | ch03-04-comments.md | 作成済 | | | |
+| ep07 | 3 | Comments | ch03-04-comments.md | 済 | q43N_UJfTWw | 4:11 | 2026-12-04 7:30 |
 | ep08 | 3 | Control Flow | ch03-05-control-flow.md | 作成済 | | | |
 | ep09 | 4 | What is Ownership? | ch04-01-what-is-ownership.md | 未 | | | |
 | ep10 | 4 | References and Borrowing | ch04-02-references-and-borrowing.md | 未 | | | |
