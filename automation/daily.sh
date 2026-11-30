@@ -43,7 +43,8 @@ elif [ "$STEP" = upload ]; then
 今日の仕事は「アップロード」だけ。EPISODES.md の状態が「作成済」の回があり、out/<回>-upload.mp4 があるときだけ、VIDEO-PIPELINE.md の手順 10〜12 で YouTube Studio に上げて予約投稿する。無ければ何もしないで終わる。
 - 現在時刻が 3:30 より前なら何もしないで終わる。Chrome で studio.youtube.com のアップロード画面が開いているタブがあれば（Angular のアップロード中）、何もしないで終わる。
 - 公開日時は PUBLISH-SCHEDULE.json の最後の日の翌日の 7:30（最後の日が今日より前なら今日の 7:30）。タイムゾーン (GMT+0900)。
-- 自分で開いたタブは最後に閉じる。
+- 自分で開いたタブは最後に閉じる。「このサイトを離れますか」と聞かれたら、Studio に保存済みと出ていることを確かめてから離れて閉じる（開いたまま残すと、次の夜のアップロードが止まる）。
+- 確認するのはアップロード画面（URL に /videos/upload と d=ud を含む）のタブだけ。再生リストなど別の画面のタブは気にしない。
 最後に、上げた回・YouTube の ID・公開日時を短く報告する。"
   claude -p "$PROMPT" --permission-mode auto --chrome --model opus >>"$LOG" 2>&1
 else
