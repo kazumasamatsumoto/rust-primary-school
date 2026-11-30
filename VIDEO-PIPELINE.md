@@ -46,7 +46,7 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は *
 ## 毎日の自動実行（launchd）
 - `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で作り、EPISODES.md を「作成済」にして push。作る前に `rustup update stable` で Rust を最新にし、その版で出力を録る（回ごとに版が変わることがある）。
 - `automation/daily.sh upload` … 毎日 3:35（`com.rust-primary-school.upload.plist`）。「作成済」の回を手順 10〜12 で上げる。
-- 無人実行のログインは `claude setup-token` で作った鍵を `~/.config/rust-primary-school/oauth-token`（chmod 600・リポジトリの外）に置く。daily.sh が読んで `CLAUDE_CODE_OAUTH_TOKEN` に入れる。
+- 無人実行のログインは `claude setup-token` で作った鍵を `~/.config/claude-unattended/oauth-token（他のプロジェクトと共通）`（chmod 600・リポジトリの外）に置く。daily.sh が読んで `CLAUDE_CODE_OAUTH_TOKEN` に入れる。
 - 記録は `~/Library/Logs/rust-primary-school/<日付>-<make|upload>.log`。
 - Mac が眠っていた時刻の分は、起きたときに 1 回だけ走る。アップロードには Claude in Chrome の拡張が接続した Chrome が開いている必要がある。
 - 止める: `launchctl bootout gui/$(id -u)/com.rust-primary-school.make`（upload も同じ）。
