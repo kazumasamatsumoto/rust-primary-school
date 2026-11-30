@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/ownership)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/ownership`
+The length of 'hello' is 5.

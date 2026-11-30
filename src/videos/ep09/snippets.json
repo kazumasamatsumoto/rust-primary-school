@@ -1,0 +1,16 @@
+[
+  ["SCOPE", "book", "listings/ch04-understanding-ownership/listing-04-01/src/main.rs", 3, 7, "Listing 4-1"],
+  ["FROM", "book", "listings/ch04-understanding-ownership/no-listing-01-can-mutate-string/src/main.rs", 3, 3, "String::from"],
+  ["MUTATE", "book", "listings/ch04-understanding-ownership/no-listing-01-can-mutate-string/src/main.rs", 3, 7, "main の中"],
+  ["STRING_SCOPE", "book", "listings/ch04-understanding-ownership/no-listing-02-string-scope/src/main.rs", 3, 8, "String のスコープ"],
+  ["INT_COPY", "book", "listings/ch04-understanding-ownership/listing-04-02/src/main.rs", 3, 4, "Listing 4-2"],
+  ["STRING_MOVE", "book", "listings/ch04-understanding-ownership/no-listing-03-string-move/src/main.rs", 3, 4, "String の場合"],
+  ["AFTER_MOVE", "book", "listings/ch04-understanding-ownership/no-listing-04-cant-use-after-move/src/main.rs", 3, 6, "main の中（コンパイルできない）"],
+  ["REPLACE", "book", "listings/ch04-understanding-ownership/no-listing-04b-replacement-drop/src/main.rs", 3, 6, "main の中"],
+  ["CLONE", "book", "listings/ch04-understanding-ownership/no-listing-05-clone/src/main.rs", 3, 6, "main の中"],
+  ["COPY", "book", "listings/ch04-understanding-ownership/no-listing-06-copy/src/main.rs", 3, 6, "main の中"],
+  ["FUNCS_MAIN", "book", "listings/ch04-understanding-ownership/listing-04-03/src/main.rs", 1, 14, "Listing 4-3  src/main.rs（main）"],
+  ["FUNCS_FNS", "book", "listings/ch04-understanding-ownership/listing-04-03/src/main.rs", 16, 23, "Listing 4-3  src/main.rs（関数）"],
+  ["RETURNS", "book", "listings/ch04-understanding-ownership/listing-04-04/src/main.rs", 1, 11, "Listing 4-4  src/main.rs（main）"],
+  ["TUPLE", "book", "listings/ch04-understanding-ownership/listing-04-05/src/main.rs", 1, 13, "Listing 4-5  src/main.rs"]
+]

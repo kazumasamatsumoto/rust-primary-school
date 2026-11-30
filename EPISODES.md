@@ -13,7 +13,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep06 | 3 | Functions | ch03-03-how-functions-work.md | 済 | CjPlUwcqJCs | 4:35 | 2026-12-03 7:30 |
 | ep07 | 3 | Comments | ch03-04-comments.md | 済 | q43N_UJfTWw | 4:11 | 2026-12-04 7:30 |
 | ep08 | 3 | Control Flow | ch03-05-control-flow.md | 済 | MzUA_VKHxRU | 4:33 | 2026-12-05 7:30 |
-| ep09 | 4 | What is Ownership? | ch04-01-what-is-ownership.md | 未 | | | |
+| ep09 | 4 | What is Ownership? | ch04-01-what-is-ownership.md | 作成済 | | | |
 | ep10 | 4 | References and Borrowing | ch04-02-references-and-borrowing.md | 未 | | | |
 | ep11 | 4 | The Slice Type | ch04-03-slices.md | 未 | | | |
 | ep12 | 5 | Defining and Instantiating Structs | ch05-01-defining-structs.md | 未 | | | |

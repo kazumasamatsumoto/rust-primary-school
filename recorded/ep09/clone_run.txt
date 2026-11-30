@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/ownership)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running `target/debug/ownership`
+s1 = hello, s2 = hello
