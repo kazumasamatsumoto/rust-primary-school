@@ -10,6 +10,11 @@ LOG_DIR="$HOME/Library/Logs/rust-primary-school"
 mkdir -p "$LOG_DIR"
 export PATH="$HOME/.local/bin:$HOME/.volta/bin:$HOME/.cargo/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 cd "$REPO" || exit 1
+# 無人実行用のログイン（claude setup-token で作った鍵）。リポジトリの外に置く
+TOKEN_FILE="$HOME/.config/rust-primary-school/oauth-token"
+if [ -r "$TOKEN_FILE" ]; then
+  export CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
+fi
 LOG="$LOG_DIR/$(date +%Y%m%d)-$STEP.log"
 # 同時に 2 つ動かさない（batch.sh でまとめて作っているときなど）
 LOCK="$LOG_DIR/.lock"
