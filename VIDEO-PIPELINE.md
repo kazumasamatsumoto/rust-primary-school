@@ -1,7 +1,7 @@
-# 動画の作り方（毎日 1 本の自動の回もこれに従う）
+# 動画の作り方（毎日 2 本の自動の回もこれに従う）
 
 教材 The Rust Programming Language（`book/`、rust-lang/book の複製。サブモジュール）を、`EPISODES.md` の順に 1 本 4〜5 分の動画にし、
-YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は **7:30**（同じチャンネルの Angular の動画が 7:00 なので、30 分ずらす）。
+YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は 1 日 2 本、**7:30 と 19:30**（同じチャンネルの Angular の動画が 7:00 なので、30 分ずらす）。2026-12-05 19:30 から 2 本に増やした。
 
 ## 守ること
 - 日本語。**Rust の初心者向け**（プログラミングは少し触ったことがある人）。専門用語は初めて出るときに一言で言い換える。
@@ -38,13 +38,13 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は *
     - タイトル・説明に山かっこ（< >）は使えない。`Vec<T>` は「Vec T」「Vec（T）」などと書く。
     - 説明: 紹介 1〜2 文・0:00 から始まるチャプター・「教材: The Rust Programming Language 第 N 章（https://doc.rust-lang.org/book/<ページ>.html、MIT / Apache-2.0）」・
       教材のリポジトリ https://github.com/kazumasamatsumoto/rust-primary-school ・「VOICEVOX:青山龍星」。
-    - 子ども向けは「いいえ」。公開設定は「スケジュールを設定」→ `PUBLISH-SCHEDULE.json` の最後の日の翌日（無ければ作った日）の **7:30**、
-      タイムゾーン (GMT+0900)。時刻は座標でなく role=option の「7:30」を選ぶ。チェックが「問題は検出されませんでした」になってから保存。
+    - 子ども向けは「いいえ」。公開設定は「スケジュールを設定」→ `node scripts/next-slots.mjs <本数>` が出す次の枠（7:30・19:30）、
+      タイムゾーン (GMT+0900)。時刻は座標でなく role=option の「7:30」「19:30」を選ぶ。チェックが「問題は検出されませんでした」になってから保存。
 11. `EPISODES.md` の行を埋め（状態「済」・YouTube の ID・長さ・公開日時）、`PUBLISH-SCHEDULE.json` に { id, episode, at } を足して commit → push。
 12. 上げ終わった out/<回>.mp4・out/<回>-upload.mp4 は消す（1 本 50〜100MB）。
 
 ## 毎日の自動実行（launchd）
-- `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で作り、EPISODES.md を「作成済」にして push。作る前に `rustup update stable` で Rust を最新にし、その版で出力を録る（回ごとに版が変わることがある）。
+- `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で 2 本（`MAKE_COUNT`）作り、EPISODES.md を「作成済」にして push。作る前に `rustup update stable` で Rust を最新にし、その版で出力を録る（回ごとに版が変わることがある）。
 - `automation/daily.sh upload` … 毎日 3:35（`com.rust-primary-school.upload.plist`）。「作成済」の回を手順 10〜12 で上げる。
 - 無人実行のログインは `claude setup-token` で作った鍵を `~/.config/claude-unattended/oauth-token（他のプロジェクトと共通）`（chmod 600・リポジトリの外）に置く。daily.sh が読んで `CLAUDE_CODE_OAUTH_TOKEN` に入れる。
 - 記録は `~/Library/Logs/rust-primary-school/<日付>-<make|upload>.log`。

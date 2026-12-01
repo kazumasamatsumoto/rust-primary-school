@@ -9,7 +9,7 @@ count() { grep -c '| 済 |' EPISODES.md; }
 for i in $(seq 1 "$N"); do
   before=$(count)
   echo "=== $i/$N make $(date)"
-  zsh automation/daily.sh make
+  MAKE_COUNT=1 zsh automation/daily.sh make
   grep -q '| 作成済 |' EPISODES.md || { echo "作成済の回が無い。止める"; exit 1; }
   echo "=== $i/$N upload $(date)"
   zsh automation/daily.sh upload
