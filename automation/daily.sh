@@ -68,4 +68,7 @@ elif [ "$STEP" = upload ]; then
 else
   echo "make か upload を渡す" >&2; exit 2
 fi
-echo "--- exit $? $(date)" >>"$LOG"
+RC=$?
+# 上げ終わった回の mp4・静止画などを消す（automation/cleanup.sh）
+[ "$STEP" = upload ] && zsh "$REPO/automation/cleanup.sh" >>"$LOG" 2>&1
+echo "--- exit $RC $(date)" >>"$LOG"

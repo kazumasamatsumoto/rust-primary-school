@@ -42,6 +42,7 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は 1
       タイムゾーン (GMT+0900)。時刻は座標でなく role=option の「7:30」「19:30」を選ぶ。チェックが「問題は検出されませんでした」になってから保存。
 11. `EPISODES.md` の行を埋め（状態「済」・YouTube の ID・長さ・公開日時）、`PUBLISH-SCHEDULE.json` に { id, episode, at } を足して commit → push。
 12. 上げ終わった out/<回>.mp4・out/<回>-upload.mp4 は消す（1 本 50〜100MB）。
+    自動の回では、upload の最後に `automation/cleanup.sh` が「済」の回の mp4・静止画と、1GB を超えた書き出しキャッシュを消す。
 
 ## 毎日の自動実行（launchd）
 - `automation/daily.sh make` … 毎日 2:00（`~/Library/LaunchAgents/com.rust-primary-school.make.plist`）。手順 1〜9 で 2 本（`MAKE_COUNT`）作り、EPISODES.md を「作成済」にして push。作る前に `rustup update stable` で Rust を最新にし、その版で出力を録る（回ごとに版が変わることがある）。
