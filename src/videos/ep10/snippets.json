@@ -1,0 +1,14 @@
+[
+  ["REF_MAIN", "book", "listings/ch04-understanding-ownership/no-listing-08-reference-with-annotations/src/main.rs", 1, 7, "src/main.rs（main）"],
+  ["REF_FN", "book", "listings/ch04-understanding-ownership/no-listing-07-reference/src/main.rs", 12, 14, "src/main.rs（calculate_length）"],
+  ["ANNOTATED", "book", "listings/ch04-understanding-ownership/no-listing-08-reference-with-annotations/src/main.rs", 10, 13, "calculate_length（注釈つき）"],
+  ["CHANGE", "book", "listings/ch04-understanding-ownership/listing-04-06/src/main.rs", 1, 9, "Listing 4-6  src/main.rs（コンパイルできない）"],
+  ["MUT_REF", "book", "listings/ch04-understanding-ownership/no-listing-09-fixes-listing-04-06/src/main.rs", 1, 9, "src/main.rs"],
+  ["TWO_MUT", "book", "listings/ch04-understanding-ownership/no-listing-10-multiple-mut-not-allowed/src/main.rs", 3, 8, "main の中（コンパイルできない）"],
+  ["SEPARATE", "book", "listings/ch04-understanding-ownership/no-listing-11-muts-in-separate-scopes/src/main.rs", 3, 9, "main の中"],
+  ["MIXED", "book", "listings/ch04-understanding-ownership/no-listing-12-immutable-and-mutable-not-allowed/src/main.rs", 3, 9, "main の中（コンパイルできない）"],
+  ["SCOPE_ENDS", "book", "listings/ch04-understanding-ownership/no-listing-13-reference-scope-ends/src/main.rs", 3, 11, "main の中"],
+  ["DANGLE", "book", "listings/ch04-understanding-ownership/no-listing-14-dangling-reference/src/main.rs", 1, 9, "src/main.rs（コンパイルできない）"],
+  ["DANGLE_NOTE", "book", "listings/ch04-understanding-ownership/no-listing-15-dangling-reference-annotated/src/main.rs", 6, 12, "dangle（注釈つき）"],
+  ["NO_DANGLE", "book", "listings/ch04-understanding-ownership/no-listing-16-no-dangle/src/main.rs", 6, 10, "no_dangle"]
+]

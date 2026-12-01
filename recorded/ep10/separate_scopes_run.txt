@@ -1,0 +1,19 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/ownership)
+warning: unused variable: `r1`
+ --> src/main.rs:6:13
+  |
+6 |         let r1 = &mut s;
+  |             ^^ help: if this is intentional, prefix it with an underscore: `_r1`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `r2`
+ --> src/main.rs:9:9
+  |
+9 |     let r2 = &mut s;
+  |         ^^ help: if this is intentional, prefix it with an underscore: `_r2`
+
+warning: `ownership` (bin "ownership") generated 2 warnings (run `cargo fix --bin "ownership" -p ownership` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.57s
+     Running `target/debug/ownership`

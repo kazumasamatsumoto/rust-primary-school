@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/ownership)
+warning: unused variable: `string`
+ --> src/main.rs:2:9
+  |
+2 |     let string = no_dangle();
+  |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_string`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ownership` (bin "ownership") generated 1 warning (run `cargo fix --bin "ownership" -p ownership` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.33s
+     Running `target/debug/ownership`
