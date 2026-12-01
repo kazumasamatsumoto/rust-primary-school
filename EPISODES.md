@@ -14,7 +14,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep07 | 3 | Comments | ch03-04-comments.md | 済 | q43N_UJfTWw | 4:11 | 2026-12-04 7:30 |
 | ep08 | 3 | Control Flow | ch03-05-control-flow.md | 済 | MzUA_VKHxRU | 4:33 | 2026-12-05 7:30 |
 | ep09 | 4 | What is Ownership? | ch04-01-what-is-ownership.md | 済 | PiDxZPJZ0g8 | 4:35 | 2026-12-05 19:30 |
-| ep10 | 4 | References and Borrowing | ch04-02-references-and-borrowing.md | 作成済 | | | |
+| ep10 | 4 | References and Borrowing | ch04-02-references-and-borrowing.md | 済 | l9f1IU8I8IQ | 4:10 | 2026-12-06 7:30 |
 | ep11 | 4 | The Slice Type | ch04-03-slices.md | 作成済 | | | |
 | ep12 | 5 | Defining and Instantiating Structs | ch05-01-defining-structs.md | 未 | | | |
 | ep13 | 5 | An Example Program Using Structs | ch05-02-example-structs.md | 未 | | | |
