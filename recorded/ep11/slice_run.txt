@@ -1,0 +1,19 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/ownership)
+warning: unused variable: `hello`
+ --> src/main.rs:5:9
+  |
+5 |     let hello = &s[0..5];
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `world`
+ --> src/main.rs:6:9
+  |
+6 |     let world = &s[6..11];
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_world`
+
+warning: `ownership` (bin "ownership") generated 2 warnings (run `cargo fix --bin "ownership" -p ownership` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s
+     Running `target/debug/ownership`

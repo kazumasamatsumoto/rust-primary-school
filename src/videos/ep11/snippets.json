@@ -1,0 +1,16 @@
+[
+  ["SIGNATURE", "book", "src/ch04-03-slices.md", 21, 21, "first_word の形（戻り値は？）"],
+  ["INDEX_FN", "book", "listings/ch04-understanding-ownership/listing-04-08/src/main.rs", 1, 11, "Listing 4-7  first_word（位置を返す）"],
+  ["CLEAR_MAIN", "book", "listings/ch04-understanding-ownership/listing-04-08/src/main.rs", 14, 23, "Listing 4-8  src/main.rs（main）"],
+  ["SECOND_WORD", "book", "src/ch04-03-slices.md", 101, 101, "second_word の形"],
+  ["SLICE", "book", "listings/ch04-understanding-ownership/no-listing-17-slice/src/main.rs", 3, 6, "main の中"],
+  ["SHORT_START", "book", "src/ch04-03-slices.md", 148, 149, "0 からなら"],
+  ["SHORT_END", "book", "src/ch04-03-slices.md", 160, 161, "最後までなら"],
+  ["SHORT_ALL", "book", "src/ch04-03-slices.md", 172, 173, "全体なら"],
+  ["SLICE_FN", "book", "listings/ch04-understanding-ownership/no-listing-18-first-word-slice/src/main.rs", 2, 12, "first_word（スライスを返す）"],
+  ["SLICE_ERROR", "book", "listings/ch04-understanding-ownership/no-listing-19-slice-error/src/main.rs", 14, 22, "src/main.rs（main・コンパイルできない）"],
+  ["LITERAL", "book", "src/ch04-03-slices.md", 249, 249, "文字列リテラル"],
+  ["STR_SIG", "book", "listings/ch04-understanding-ownership/listing-04-09/src/main.rs", 2, 2, "Listing 4-9  引数を &str に"],
+  ["USAGE", "book", "listings/ch04-understanding-ownership/listing-04-09/src/main.rs", 16, 36, "Listing 4-9  src/main.rs（main）"],
+  ["ARRAY", "book", "src/ch04-03-slices.md", 307, 311, "配列のスライス"]
+]

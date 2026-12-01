@@ -1,0 +1,16 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/ownership)
+error[E0502]: cannot borrow `s` as mutable because it is also borrowed as immutable
+  --> src/main.rs:19:5
+   |
+17 |     let word = first_word(&s);
+   |                           -- immutable borrow occurs here
+18 |
+19 |     s.clear(); // error!
+   |     ^^^^^^^^^ mutable borrow occurs here
+20 |
+21 |     println!("the first word is: {word}");
+   |                                   ---- immutable borrow later used here
+
+For more information about this error, try `rustc --explain E0502`.
+error: could not compile `ownership` (bin "ownership") due to 1 previous error
