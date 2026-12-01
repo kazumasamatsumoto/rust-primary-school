@@ -5,3 +5,6 @@ out/
 .env*
 client_secret*.json
 token*.json
+
+# 声は scripts/voice.mjs で台本から作り直せるので Git に入れない（上げ終わった回は cleanup.sh が消す）
+public/voice/
