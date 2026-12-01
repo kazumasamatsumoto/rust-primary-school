@@ -2,6 +2,7 @@
 
 Rust の初心者向けに、公式の教材 **The Rust Programming Language**（https://doc.rust-lang.org/book/）を 1 本 4〜5 分の動画で順に解説するシリーズの、
 台本・画面・サンプルの記録をまとめたリポジトリです。動画は YouTube で毎日 2 本、7:30 と 19:30 に公開します。
+再生リスト: https://www.youtube.com/playlist?list=PLJAPmGp-klUo
 
 | 回 | 内容 |
 |---|---|

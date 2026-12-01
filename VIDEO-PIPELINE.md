@@ -38,6 +38,7 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は 1
     - タイトル・説明に山かっこ（< >）は使えない。`Vec<T>` は「Vec T」「Vec（T）」などと書く。
     - 説明: 紹介 1〜2 文・0:00 から始まるチャプター・「教材: The Rust Programming Language 第 N 章（https://doc.rust-lang.org/book/<ページ>.html、MIT / Apache-2.0）」・
       教材のリポジトリ https://github.com/kazumasamatsumoto/rust-primary-school ・「VOICEVOX:青山龍星」。
+    - 再生リストは「Rust入門（The Rust Programming Language）」（https://www.youtube.com/playlist?list=PLJAPmGp-klUo 、公開日の古い順）にチェックを入れる。
     - 子ども向けは「いいえ」。公開設定は「スケジュールを設定」→ `node scripts/next-slots.mjs <本数>` が出す次の枠（7:30・19:30）、
       タイムゾーン (GMT+0900)。時刻は座標でなく role=option の「7:30」「19:30」を選ぶ。チェックが「問題は検出されませんでした」になってから保存。
 11. `EPISODES.md` の行を埋め（状態「済」・YouTube の ID・長さ・公開日時）、`PUBLISH-SCHEDULE.json` に { id, episode, at } を足して commit → push。
