@@ -12,7 +12,9 @@ export PATH="$HOME/.local/bin:$HOME/.volta/bin:$HOME/.cargo/bin:/opt/homebrew/bi
 cd "$REPO" || exit 1
 # 無人実行用のログイン（claude setup-token で作った鍵）。リポジトリの外に置く
 TOKEN_FILE="$HOME/.config/claude-unattended/oauth-token"
-if [ -r "$TOKEN_FILE" ]; then
+# ただし upload では使わない: 鍵のログインでは Claude in Chrome がつながらない（2026-12-02 に確認）。
+# upload は通常のログイン（claude の /login）で動かす
+if [ "$STEP" != upload ] && [ -r "$TOKEN_FILE" ]; then
   export CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
 fi
 LOG="$LOG_DIR/$(date +%Y%m%d)-$STEP.log"
