@@ -37,6 +37,9 @@ import ep11Durations from './videos/ep11/durations.json';
 import { SCRIPT as EP12 } from './videos/ep12/script';
 import { SCENES as EP12_SCENES } from './videos/ep12/Scenes';
 import ep12Durations from './videos/ep12/durations.json';
+import { SCRIPT as EP13 } from './videos/ep13/script';
+import { SCENES as EP13_SCENES } from './videos/ep13/Scenes';
+import ep13Durations from './videos/ep13/durations.json';
 
 const CREDIT = 'VOICEVOX:青山龍星';
 const ep01 = makeVideo('ep01', EP01, EP01_SCENES, ep01Durations, { credit: CREDIT });
@@ -51,6 +54,7 @@ const ep09 = makeVideo('ep09', EP09, EP09_SCENES, ep09Durations, { credit: CREDI
 const ep10 = makeVideo('ep10', EP10, EP10_SCENES, ep10Durations, { credit: CREDIT });
 const ep11 = makeVideo('ep11', EP11, EP11_SCENES, ep11Durations, { credit: CREDIT });
 const ep12 = makeVideo('ep12', EP12, EP12_SCENES, ep12Durations, { credit: CREDIT });
+const ep13 = makeVideo('ep13', EP13, EP13_SCENES, ep13Durations, { credit: CREDIT });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -66,5 +70,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ep10" component={ep10.Video} durationInFrames={ep10.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ep11" component={ep11.Video} durationInFrames={ep11.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ep12" component={ep12.Video} durationInFrames={ep12.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="ep13" component={ep13.Video} durationInFrames={ep13.frames} fps={FPS} width={1920} height={1080} />
   </>
 );

@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling rectangles v0.1.0 (<work>/rectangles)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/rectangles`
+The area of the rectangle is 1500 square pixels.
+

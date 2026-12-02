@@ -1,0 +1,12 @@
+[
+  ["SEP", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-08/src/main.rs", 2, 10, "Listing 5-8  src/main.rs"],
+  ["SIG", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-08/src/main.rs", 13, 13, "Listing 5-8  area のシグネチャ"],
+  ["TUPLE", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-09/src/main.rs", 1, 12, "Listing 5-9  src/main.rs"],
+  ["STRUCT", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-10/src/main.rs", 1, 10, "Listing 5-10  src/main.rs"],
+  ["AREA", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-10/src/main.rs", 12, 20, "Listing 5-10  src/main.rs（続き）"],
+  ["DISPLAY", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-11/src/main.rs", 1, 13, "Listing 5-11  src/main.rs"],
+  ["DEBUG", "book", "listings/ch05-using-structs-to-structure-related-data/output-only-01-debug/src/main.rs", 12, 12, "src/main.rs（:? に変えた）"],
+  ["DERIVE", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-12/src/main.rs", 1, 14, "Listing 5-12  src/main.rs"],
+  ["PRETTY", "book", "listings/ch05-using-structs-to-structure-related-data/output-only-02-pretty-debug/src/main.rs", 13, 13, "src/main.rs（:#? に変えた）"],
+  ["DBG", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-05-dbg-macro/src/main.rs", 1, 15, "src/main.rs（dbg! マクロ）"]
+]
