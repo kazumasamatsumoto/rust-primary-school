@@ -1,0 +1,40 @@
+$ cargo run
+   Compiling structs v0.1.0 (<work>/structs)
+warning: unused variable: `black`
+ --> src/main.rs:5:9
+  |
+5 |     let black = Color(0, 0, 0);
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_black`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `origin`
+ --> src/main.rs:6:9
+  |
+6 |     let origin = Point(0, 0, 0);
+  |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_origin`
+
+warning: fields `0`, `1`, and `2` are never read
+ --> src/main.rs:1:14
+  |
+1 | struct Color(i32, i32, i32);
+  |        ----- ^^^  ^^^  ^^^
+  |        |
+  |        fields in this struct
+  |
+  = help: consider removing these fields
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: fields `0`, `1`, and `2` are never read
+ --> src/main.rs:2:14
+  |
+2 | struct Point(i32, i32, i32);
+  |        ----- ^^^  ^^^  ^^^
+  |        |
+  |        fields in this struct
+  |
+  = help: consider removing these fields
+
+warning: `structs` (bin "structs") generated 4 warnings (run `cargo fix --bin "structs" -p structs` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/structs`

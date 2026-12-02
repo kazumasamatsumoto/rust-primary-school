@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling structs v0.1.0 (<work>/structs)
+warning: unused variable: `subject`
+ --> src/main.rs:4:9
+  |
+4 |     let subject = AlwaysEqual;
+  |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_subject`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `structs` (bin "structs") generated 1 warning (run `cargo fix --bin "structs" -p structs` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/structs`

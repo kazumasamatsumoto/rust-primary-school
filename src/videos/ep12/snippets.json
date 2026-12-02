@@ -1,0 +1,12 @@
+[
+  ["DEF", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-01/src/main.rs", 2, 7, "Listing 5-1  src/main.rs"],
+  ["INSTANCE", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-02/src/main.rs", 9, 16, "Listing 5-2  src/main.rs"],
+  ["MUT", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-03/src/main.rs", 9, 18, "Listing 5-3  src/main.rs"],
+  ["BUILD", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-04/src/main.rs", 9, 16, "Listing 5-4  build_user"],
+  ["SHORT", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-05/src/main.rs", 9, 16, "Listing 5-5  省略記法"],
+  ["REGULAR", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-06/src/main.rs", 21, 26, "Listing 5-6  普通に書く"],
+  ["UPDATE", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-07/src/main.rs", 21, 24, "Listing 5-7  更新記法"],
+  ["TUPLE", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-01-tuple-structs/src/main.rs", 1, 7, "src/main.rs（タプル構造体）"],
+  ["UNIT", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-04-unit-like-structs/src/main.rs", 1, 5, "src/main.rs（ユニット様構造体）"],
+  ["REF", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-02-reference-in-struct/src/main.rs", 1, 6, "src/main.rs（コンパイルできない）"]
+]

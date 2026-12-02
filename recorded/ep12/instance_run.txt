@@ -1,0 +1,29 @@
+$ cargo run
+   Compiling structs v0.1.0 (<work>/structs)
+warning: unused variable: `user1`
+  --> src/main.rs:10:9
+   |
+10 |     let user1 = User {
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_user1`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: fields `active`, `username`, `email`, and `sign_in_count` are never read
+ --> src/main.rs:2:5
+  |
+1 | struct User {
+  |        ---- fields in this struct
+2 |     active: bool,
+  |     ^^^^^^
+3 |     username: String,
+  |     ^^^^^^^^
+4 |     email: String,
+  |     ^^^^^
+5 |     sign_in_count: u64,
+  |     ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `structs` (bin "structs") generated 2 warnings (run `cargo fix --bin "structs" -p structs` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.61s
+     Running `target/debug/structs`
