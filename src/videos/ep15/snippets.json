@@ -1,0 +1,16 @@
+[
+  ["DEF", "book", "listings/ch06-enums-and-pattern-matching/no-listing-01-defining-enums/src/main.rs", 2, 5, "src/main.rs（IpAddrKind）"],
+  ["INSTANCE", "book", "listings/ch06-enums-and-pattern-matching/no-listing-01-defining-enums/src/main.rs", 10, 11, "src/main.rs（値を作る）"],
+  ["ROUTE_FN", "book", "listings/ch06-enums-and-pattern-matching/no-listing-01-defining-enums/src/main.rs", 21, 21, "src/main.rs（関数）"],
+  ["ROUTE_CALL", "book", "listings/ch06-enums-and-pattern-matching/no-listing-01-defining-enums/src/main.rs", 15, 16, "src/main.rs（呼び出し）"],
+  ["STRUCT_WAY", "book", "listings/ch06-enums-and-pattern-matching/listing-06-01/src/main.rs", 3, 21, "Listing 6-1  src/main.rs"],
+  ["ENUM_DATA", "book", "listings/ch06-enums-and-pattern-matching/no-listing-02-enum-with-data/src/main.rs", 3, 10, "src/main.rs（データを持つ enum）"],
+  ["DIFF_DATA", "book", "listings/ch06-enums-and-pattern-matching/no-listing-03-variants-with-different-data/src/main.rs", 3, 10, "src/main.rs（形の違うデータ）"],
+  ["STD_IPADDR", "book", "src/ch06-01-defining-an-enum.md", 117, 128, "標準ライブラリの IpAddr（本文より）"],
+  ["MESSAGE", "book", "listings/ch06-enums-and-pattern-matching/listing-06-02/src/main.rs", 2, 7, "Listing 6-2  src/main.rs"],
+  ["STRUCTS", "book", "listings/ch06-enums-and-pattern-matching/no-listing-04-structs-similar-to-message-enum/src/main.rs", 2, 8, "src/main.rs（構造体で書くと）"],
+  ["CALL", "book", "listings/ch06-enums-and-pattern-matching/no-listing-05-methods-on-enums/src/main.rs", 10, 17, "src/main.rs（enum のメソッド）"],
+  ["OPTION_DEF", "book", "src/ch06-01-defining-an-enum.md", 238, 241, "標準ライブラリの Option（本文より）"],
+  ["OPTION_EX", "book", "listings/ch06-enums-and-pattern-matching/no-listing-06-option-examples/src/main.rs", 3, 6, "src/main.rs（Option の例）"],
+  ["CANT_ADD", "book", "listings/ch06-enums-and-pattern-matching/no-listing-07-cant-use-option-directly/src/main.rs", 3, 6, "src/main.rs（コンパイルできない）"]
+]

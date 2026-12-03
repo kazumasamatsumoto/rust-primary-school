@@ -1,0 +1,33 @@
+$ cargo run
+   Compiling enums v0.1.0 (<work>/enums)
+warning: field `0` is never read
+ --> src/main.rs:5:15
+  |
+5 |         Write(String),
+  |         ----- ^^^^^^
+  |         |
+  |         field in this variant
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+  |
+5 -         Write(String),
+5 +         Write(()),
+  |
+
+warning: variants `Quit`, `Move`, and `ChangeColor` are never constructed
+ --> src/main.rs:3:9
+  |
+2 |     enum Message {
+  |          ------- variants in this enum
+3 |         Quit,
+  |         ^^^^
+4 |         Move { x: i32, y: i32 },
+  |         ^^^^
+5 |         Write(String),
+6 |         ChangeColor(i32, i32, i32),
+  |         ^^^^^^^^^^^
+
+warning: `enums` (bin "enums") generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/enums`
