@@ -52,3 +52,11 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は 1
 - 記録は `~/Library/Logs/rust-primary-school/<日付>-<make|upload>.log`。
 - Mac が眠っていた時刻の分は、起きたときに 1 回だけ走る。アップロードには Claude in Chrome の拡張が接続した Chrome が開いている必要がある。
 - 止める: `launchctl bootout gui/$(id -u)/com.rust-primary-school.make`（upload も同じ）。
+
+## サムネイル（試験中）
+
+- 言葉は `src/thumbs.ts` に 1 回 1 行で書く（題・右に置く記号・下に並べるキーワード）。その回の `script.ts` の題から取る。
+- 見た目は `src/parts/Thumbnail.tsx`（1280×720）。全部の回で共通。
+- `node scripts/thumbs.mjs ep14` で `out/thumbs/ep14.png` に書き出す（回を書かなければ全部）。
+- YouTube Studio の「動画の詳細」→「サムネイル」に上げて保存する。
+- 第 1〜13 回は 2026-12-03 に当てた。夜の自動実行にはまだ入れていない。

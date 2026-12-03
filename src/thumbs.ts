@@ -1,0 +1,22 @@
+/**
+ * サムネイルに出す言葉。1 回につき 1 行。
+ * title は大きく出す題（短く）、glyph は右に大きく置く記号、tags は下の札に並べるキーワード。
+ * 題とキーワードは、その回の script.ts の先頭コメント（回の題）から取る。
+ */
+export type Thumb = { no: number; title: string; glyph: string; tags: string[] };
+
+export const THUMBS: Record<string, Thumb> = {
+  ep01: { no: 1, title: 'はじめの\n一歩', glyph: 'cargo', tags: ['rustc', 'Cargo', 'Hello, world!'] },
+  ep02: { no: 2, title: '数当てゲーム\n前半', glyph: '?', tags: ['入力', 'rand', '乱数'] },
+  ep03: { no: 3, title: '数当てゲーム\n後半', glyph: 'loop', tags: ['match', 'loop', 'エラー処理'] },
+  ep04: { no: 4, title: '変数と\n可変性', glyph: 'mut', tags: ['let', 'mut', 'const'] },
+  ep05: { no: 5, title: 'データ型', glyph: 'i32', tags: ['整数', 'bool', 'char', '配列'] },
+  ep06: { no: 6, title: '関数', glyph: 'fn', tags: ['パラメータ', '文と式', '返り値'] },
+  ep07: { no: 7, title: 'コメント', glyph: '//', tags: ['書き方', '置き場所'] },
+  ep08: { no: 8, title: '制御\nフロー', glyph: 'if', tags: ['if', 'loop', 'while', 'for'] },
+  ep09: { no: 9, title: '所有権', glyph: 'move', tags: ['move', 'clone', 'Copy'] },
+  ep10: { no: 10, title: '参照と\n借用', glyph: '&', tags: ['&', '&mut', '借用のルール'] },
+  ep11: { no: 11, title: 'スライス', glyph: '[..]', tags: ['&str', '範囲 [..]'] },
+  ep12: { no: 12, title: '構造体', glyph: 'struct', tags: ['フィールド', '省略記法', '更新記法'] },
+  ep13: { no: 13, title: '構造体を\n使う', glyph: 'dbg!', tags: ['#[derive(Debug)]', 'dbg!'] },
+};

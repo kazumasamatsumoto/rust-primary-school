@@ -1,4 +1,6 @@
-import { Composition } from 'remotion';
+import { Composition, Still } from 'remotion';
+import { Thumbnail } from './parts/Thumbnail';
+import { THUMBS } from './thumbs';
 import { makeVideo } from './makeVideo';
 import { FPS } from './theme';
 import { SCRIPT as EP01 } from './videos/ep01/script';
@@ -71,5 +73,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ep11" component={ep11.Video} durationInFrames={ep11.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ep12" component={ep12.Video} durationInFrames={ep12.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ep13" component={ep13.Video} durationInFrames={ep13.frames} fps={FPS} width={1920} height={1080} />
+    {Object.entries(THUMBS).map(([id, thumb]) => (
+      <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
+    ))}
   </>
 );
