@@ -50,6 +50,7 @@ if [ "$STEP" = make ]; then
 この回は Rust を最新にしてから作る。いまの版は $RUST_VER。出力はこの版で録り直し、台本のコメントや画面に版を書くときもこの版にする（前の回の版を写さない）。
 今日の仕事は「作成」まで。EPISODES.md の状態が「未」の最初の回を、VIDEO-PIPELINE.md の手順 1〜9（縮小版 out/<回>-upload.mp4 を作るまで）で作る。
 静止画は必ず目で確かめ、はみ出し・重なり・字幕の変な改行があれば直してから書き出し直す。
+サムネイルも作る: src/thumbs.ts にその回の行を足し、node scripts/thumbs.mjs <回> で out/thumbs/<回>.png を書き出して目で確かめる（VIDEO-PIPELINE.md の「サムネイル」）。
 終わったら EPISODES.md のその回の状態を「作成済」にし、commit して push する。YouTube には上げない（3:35 の別の回で上げる）。
 最後に、作った回・長さ・チャプター・気になった点を短く報告する。"
   claude -p "$PROMPT" --permission-mode auto --model opus >>"$LOG" 2>&1 || break
@@ -63,6 +64,7 @@ elif [ "$STEP" = upload ]; then
 今日の仕事は「アップロード」だけ。EPISODES.md の状態が「作成済」の回があり、out/<回>-upload.mp4 があるときだけ、VIDEO-PIPELINE.md の手順 10〜12 で YouTube Studio に上げて予約投稿する。無ければ何もしないで終わる。
 - 現在時刻が 3:30 より前なら何もしないで終わる。Chrome で studio.youtube.com のアップロード画面が開いているタブがあれば（Angular のアップロード中）、何もしないで終わる。
 - 公開日時は、作成済の回を EPISODES.md の順に、次の枠へ 1 本ずつ入れる: $SLOTS（自分で計算し直さない）。タイムゾーン (GMT+0900)。時刻は role=option の「7:30」か「19:30」を選ぶ。
+- サムネイル out/thumbs/<回>.png があれば、予約を保存したあと https://studio.youtube.com/video/<ID>/edit を開いて当てて保存する（VIDEO-PIPELINE.md の「サムネイル」）。無ければ node scripts/thumbs.mjs <回> で作る。作れなければ当てずに進め、報告に書く。
 - 自分で開いたタブは最後に閉じる。「このサイトを離れますか」と聞かれたら、Studio に保存済みと出ていることを確かめてから離れて閉じる（開いたまま残すと、次の夜のアップロードが止まる）。
 - 確認するのはアップロード画面（URL に /videos/upload と d=ud を含む）のタブだけ。再生リストなど別の画面のタブは気にしない。
 最後に、上げた回・YouTube の ID・公開日時を短く報告する。"

@@ -6,7 +6,7 @@ REPO="$HOME/rust-primary-school"
 cd "$REPO/out" 2>/dev/null || exit 0
 # 1) 予約まで済んだ（EPISODES.md で「済」の）回の mp4 と静止画
 for ep in $(grep -o '^| ep[0-9]* |[^|]*|[^|]*|[^|]*| 済 |' "$REPO/EPISODES.md" | grep -o 'ep[0-9]*'); do
-  for f in "$ep.mp4" "$ep-upload.mp4" "stills/$ep" "stills/$ep-grid" "../public/voice/$ep"; do
+  for f in "$ep.mp4" "$ep-upload.mp4" "stills/$ep" "stills/$ep-grid" "thumbs/$ep.png" "../public/voice/$ep"; do
     [ -e "$f" ] && { rm -rf -- "$f"; echo "消した: out/$f" | sed "s#out/\.\./##"; }
   done
 done

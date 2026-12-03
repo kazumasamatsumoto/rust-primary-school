@@ -53,10 +53,10 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は 1
 - Mac が眠っていた時刻の分は、起きたときに 1 回だけ走る。アップロードには Claude in Chrome の拡張が接続した Chrome が開いている必要がある。
 - 止める: `launchctl bootout gui/$(id -u)/com.rust-primary-school.make`（upload も同じ）。
 
-## サムネイル（試験中）
+## サムネイル
 
-- 言葉は `src/thumbs.ts` に 1 回 1 行で書く（題・右に置く記号・下に並べるキーワード）。その回の `script.ts` の題から取る。
-- 見た目は `src/parts/Thumbnail.tsx`（1280×720）。全部の回で共通。
-- `node scripts/thumbs.mjs ep14` で `out/thumbs/ep14.png` に書き出す（回を書かなければ全部）。
-- YouTube Studio の「動画の詳細」→「サムネイル」に上げて保存する。
-- 第 1〜13 回は 2026-12-03 に当てた。夜の自動実行にはまだ入れていない。
+- 作るとき（手順 6 のあと）: `src/thumbs.ts` にその回の行を足す（title = 大きく出す題。7 文字を超えるなら `\n` で 2 行に。glyph = 右に置く記号やキーワード 1 つ、前後の回と重ならないもの。tags = 下に並べるキーワード 2〜4 個、横にはみ出さない数）。言葉はその回の `script.ts` の題から取る。
+- `node scripts/thumbs.mjs <回>` で `out/thumbs/<回>.png`（1280×720）に書き出し、目で確かめる（題と記号が重ならない・札がはみ出さない）。`src/thumbs.ts` は動画と一緒に commit する。
+- 見た目は `src/parts/Thumbnail.tsx`。全部の回で共通（変えたら `node scripts/thumbs.mjs` で全部書き出し直して、当て直す）。
+- 当てるとき（手順 10 で予約を保存したあと）: `https://studio.youtube.com/video/<ID>/edit` を開き、find で「file-input」を探して `out/thumbs/<回>.png` を file_upload に渡す。サムネイルの欄が変わったのを見てから右上の「保存」を押し、「変更を保存しました」を確かめる。
+- 第 1〜13 回は 2026-12-03 に手で当てた。第 14 回からは自動（daily.sh の make が作り、upload が当てる）。上げ終わった png は cleanup.sh が消す（作り直せる）。
