@@ -1,0 +1,11 @@
+[
+  ["IMPL", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-13/src/main.rs", 1, 11, "Listing 5-13  src/main.rs"],
+  ["CALL", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-13/src/main.rs", 13, 23, "Listing 5-13  src/main.rs（続き）"],
+  ["SIG", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-13/src/main.rs", 8, 8, "Listing 5-13  area のシグネチャ"],
+  ["FIELD", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-06-method-field-interaction/src/main.rs", 8, 23, "src/main.rs（フィールドと同じ名前）"],
+  ["HOLD_CALL", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-14/src/main.rs", 15, 16, "Listing 5-14  src/main.rs"],
+  ["CAN_HOLD", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-15/src/main.rs", 8, 16, "Listing 5-15  src/main.rs"],
+  ["SQUARE", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-03-associated-functions/src/main.rs", 8, 15, "src/main.rs（関連関数 square）"],
+  ["SQ_CALL", "book", "listings/ch05-using-structs-to-structure-related-data/no-listing-03-associated-functions/src/main.rs", 19, 19, "src/main.rs（呼び出し）"],
+  ["MULTI", "book", "listings/ch05-using-structs-to-structure-related-data/listing-05-16/src/main.rs", 8, 18, "Listing 5-16"]
+]

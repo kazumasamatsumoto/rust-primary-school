@@ -18,7 +18,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep11 | 4 | The Slice Type | ch04-03-slices.md | 済 | U0-_JG3sjlA | 4:13 | 2026-12-06 19:30 |
 | ep12 | 5 | Defining and Instantiating Structs | ch05-01-defining-structs.md | 済 | 2aY0KZtNL_w | 4:03 | 2026-12-07 7:30 |
 | ep13 | 5 | An Example Program Using Structs | ch05-02-example-structs.md | 済 | a6yr-H7b118 | 4:14 | 2026-12-07 19:30 |
-| ep14 | 5 | Methods | ch05-03-method-syntax.md | 未 | | | |
+| ep14 | 5 | Methods | ch05-03-method-syntax.md | 作成済 | | | |
 | ep15 | 6 | Defining an Enum | ch06-01-defining-an-enum.md | 未 | | | |
 | ep16 | 6 | The match Control Flow Construct | ch06-02-match.md | 未 | | | |
 | ep17 | 6 | Concise Control Flow with if let and let...else | ch06-03-if-let.md | 未 | | | |
