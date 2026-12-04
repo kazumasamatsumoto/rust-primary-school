@@ -1,0 +1,16 @@
+[
+  ["COIN", "book", "listings/ch06-enums-and-pattern-matching/listing-06-03/src/main.rs", 2, 16, "Listing 6-3  src/main.rs"],
+  ["COIN_FN", "book", "listings/ch06-enums-and-pattern-matching/listing-06-03/src/main.rs", 9, 16, "Listing 6-3  src/main.rs（match の部分）"],
+  ["MULTI", "book", "listings/ch06-enums-and-pattern-matching/no-listing-08-match-arm-multiple-lines/src/main.rs", 9, 19, "src/main.rs（アームを複数行に）"],
+  ["STATE", "book", "listings/ch06-enums-and-pattern-matching/listing-06-04/src/main.rs", 2, 14, "Listing 6-4  src/main.rs"],
+  ["QUARTER", "book", "listings/ch06-enums-and-pattern-matching/no-listing-09-variable-in-pattern/src/main.rs", 16, 26, "src/main.rs（パターンに変数）"],
+  ["QUARTER_CALL", "book", "listings/ch06-enums-and-pattern-matching/no-listing-09-variable-in-pattern/src/main.rs", 30, 30, "src/main.rs（呼び出し）"],
+  ["PLUS_HEAD", "book", "listings/ch06-enums-and-pattern-matching/listing-06-05/src/main.rs", 3, 4, "Listing 6-5  src/main.rs（関数の頭）"],
+  ["FIRST_ARM", "book", "listings/ch06-enums-and-pattern-matching/listing-06-05/src/main.rs", 6, 6, "1 つ目のアーム"],
+  ["SECOND_ARM", "book", "listings/ch06-enums-and-pattern-matching/listing-06-05/src/main.rs", 9, 9, "2 つ目のアーム"],
+  ["PLUS_CALLS", "book", "listings/ch06-enums-and-pattern-matching/listing-06-05/src/main.rs", 14, 16, "Listing 6-5  src/main.rs（呼び出し）"],
+  ["NON_EXH", "book", "listings/ch06-enums-and-pattern-matching/no-listing-10-non-exhaustive-match/src/main.rs", 3, 7, "src/main.rs（コンパイルできない）"],
+  ["DICE_OTHER", "book", "listings/ch06-enums-and-pattern-matching/no-listing-15-binding-catchall/src/main.rs", 3, 12, "src/main.rs（other で受ける）"],
+  ["DICE_UNDERSCORE", "book", "listings/ch06-enums-and-pattern-matching/no-listing-16-underscore-catchall/src/main.rs", 3, 12, "src/main.rs（_ で受ける）"],
+  ["DICE_UNIT", "book", "listings/ch06-enums-and-pattern-matching/no-listing-17-underscore-unit/src/main.rs", 3, 11, "src/main.rs（何もしない）"]
+]

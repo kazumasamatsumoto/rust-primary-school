@@ -1,0 +1,29 @@
+$ cargo run
+   Compiling enums v0.1.0 (<work>/enums)
+warning: variant `Alabama` is never constructed
+ --> src/main.rs:3:5
+  |
+2 | enum UsState {
+  |      ------- variant in this enum
+3 |     Alabama,
+  |     ^^^^^^^
+  |
+  = note: `UsState` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variants `Penny`, `Nickel`, and `Dime` are never constructed
+  --> src/main.rs:9:5
+   |
+ 8 | enum Coin {
+   |      ---- variants in this enum
+ 9 |     Penny,
+   |     ^^^^^
+10 |     Nickel,
+   |     ^^^^^^
+11 |     Dime,
+   |     ^^^^
+
+warning: `enums` (bin "enums") generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.64s
+     Running `target/debug/enums`
+State quarter from Alaska!
