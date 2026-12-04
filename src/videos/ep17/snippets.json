@@ -1,0 +1,11 @@
+[
+  ["CONFIG_MATCH", "book", "listings/ch06-enums-and-pattern-matching/listing-06-06/src/main.rs", 3, 7, "Listing 6-6  src/main.rs"],
+  ["CONFIG_IFLET", "book", "listings/ch06-enums-and-pattern-matching/no-listing-12-if-let/src/main.rs", 3, 6, "src/main.rs（if let で書く）"],
+  ["COUNT_MATCH", "book", "listings/ch06-enums-and-pattern-matching/no-listing-13-count-and-announce-match/src/main.rs", 18, 22, "src/main.rs（match で数える）"],
+  ["COUNT_IFLET", "book", "listings/ch06-enums-and-pattern-matching/no-listing-14-count-and-announce-if-let-else/src/main.rs", 18, 23, "src/main.rs（if let と else で数える）"],
+  ["EXISTED", "book", "listings/ch06-enums-and-pattern-matching/listing-06-07/src/main.rs", 9, 17, "src/main.rs（existed_in）"],
+  ["NESTED", "book", "listings/ch06-enums-and-pattern-matching/listing-06-07/src/main.rs", 28, 38, "Listing 6-7  src/main.rs"],
+  ["EARLY", "book", "listings/ch06-enums-and-pattern-matching/listing-06-08/src/main.rs", 26, 38, "Listing 6-8  src/main.rs"],
+  ["LETELSE", "book", "listings/ch06-enums-and-pattern-matching/listing-06-09/src/main.rs", 26, 36, "Listing 6-9  src/main.rs"],
+  ["CALL", "book", "listings/ch06-enums-and-pattern-matching/listing-06-09/src/main.rs", 40, 42, "Listing 6-9  src/main.rs（main の中）"]
+]

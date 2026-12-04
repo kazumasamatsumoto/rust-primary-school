@@ -22,4 +22,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep14: { no: 14, title: 'メソッド', glyph: 'impl', tags: ['&self', '自動参照', '関連関数'] },
   ep15: { no: 15, title: '列挙型', glyph: 'enum', tags: ['バリアント', 'データ', 'Option'] },
   ep16: { no: 16, title: 'match', glyph: '=>', tags: ['パターン', 'Option', '漏れなく', '_'] },
+  ep17: { no: 17, title: 'if let と\nlet...else', glyph: 'if let', tags: ['短く書く', 'else', 'ハッピーパス'] },
 };

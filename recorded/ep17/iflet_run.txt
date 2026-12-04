@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling enums v0.1.0 (<work>/enums)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.17s
+     Running `target/debug/enums`
+The maximum is configured to be 3
