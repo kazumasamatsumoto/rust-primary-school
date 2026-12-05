@@ -42,8 +42,8 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep35 | 12 | Accepting Command Line Arguments | ch12-01-accepting-command-line-arguments.md | 済 | nCUa0nsVljI | 4:18 | 2026-12-18 19:30 |
 | ep36 | 12 | Reading a File | ch12-02-reading-a-file.md | 済 | 5zA41LiMM_M | 4:10 | 2026-12-19 7:30 |
 | ep37 | 12 | Refactoring to Improve Modularity and Error Handling | ch12-03-improving-error-handling-and-modularity.md | 済 | v1ZZRSKuGRg | 4:56 | 2026-12-19 19:30 |
-| ep38 | 12 | Adding Functionality with Test Driven Development | ch12-04-testing-the-librarys-functionality.md | 作成済 | | | |
-| ep39 | 12 | Working with Environment Variables | ch12-05-working-with-environment-variables.md | 作成済 | | | |
+| ep38 | 12 | Adding Functionality with Test Driven Development | ch12-04-testing-the-librarys-functionality.md | 済 | vVNMW7YtXJg | 4:11 | 2026-12-20 7:30 |
+| ep39 | 12 | Working with Environment Variables | ch12-05-working-with-environment-variables.md | 済 | xh2bE9Pf4Uo | 4:30 | 2026-12-20 19:30 |
 | ep40 | 12 | Redirecting Errors to Standard Error | ch12-06-writing-to-stderr-instead-of-stdout.md | 未 | | | |
 | ep41 | 13 | Closures | ch13-01-closures.md | 未 | | | |
 | ep42 | 13 | Processing a Series of Items with Iterators | ch13-02-iterators.md | 未 | | | |
