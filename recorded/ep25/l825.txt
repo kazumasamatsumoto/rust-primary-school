@@ -1,0 +1,21 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running `target/debug/collections`
+{"wonderful": 1, "hello": 1, "world": 2}
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/collections`
+{"world": 2, "hello": 1, "wonderful": 1}
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/collections`
+{"wonderful": 1, "hello": 1, "world": 2}
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/collections`
+{"world": 2, "wonderful": 1, "hello": 1}
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/collections`
+{"wonderful": 1, "world": 2, "hello": 1}

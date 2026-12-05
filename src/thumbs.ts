@@ -30,4 +30,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep22: { no: 22, title: 'ファイル\nに分ける', glyph: 'mod.rs', tags: ['mod 宣言', 'フォルダ', 'モジュールツリー'] },
   ep23: { no: 23, title: 'ベクタ', glyph: 'vec!', tags: ['push', '[] と get', 'for', 'enum'] },
   ep24: { no: 24, title: '文字列', glyph: 'String', tags: ['push_str', 'format!', 'UTF-8', 'chars'] },
+  ep25: { no: 25, title: 'ハッシュ\nマップ', glyph: 'entry', tags: ['insert', 'get', 'or_insert', '上書き'] },
 };

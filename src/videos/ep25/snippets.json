@@ -1,0 +1,11 @@
+[
+  ["L820", "book", "listings/ch08-common-collections/listing-08-20/src/main.rs", 3, 8, "Listing 8-20  main の中"],
+  ["L821", "book", "listings/ch08-common-collections/listing-08-21/src/main.rs", 3, 11, "Listing 8-21  main の中"],
+  ["L821P", "recorded", "ep25/l821print.rs", 9, 17, "手元で試した main の中（表示と、ないキー Red）"],
+  ["ITER", "book", "listings/ch08-common-collections/no-listing-03-iterate-over-hashmap/src/main.rs", 3, 12, "本文：for で回す"],
+  ["L822", "book", "listings/ch08-common-collections/listing-08-22/src/main.rs", 3, 11, "Listing 8-22  main の中"],
+  ["L822M", "recorded", "ep25/l822moved.rs", 7, 9, "手元で試した main の中（あとで field_name を使う）"],
+  ["L823", "book", "listings/ch08-common-collections/listing-08-23/src/main.rs", 3, 10, "Listing 8-23  main の中"],
+  ["L824", "book", "listings/ch08-common-collections/listing-08-24/src/main.rs", 3, 11, "Listing 8-24  main の中"],
+  ["L825", "book", "listings/ch08-common-collections/listing-08-25/src/main.rs", 3, 14, "Listing 8-25  main の中"]
+]

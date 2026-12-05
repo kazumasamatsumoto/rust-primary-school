@@ -29,7 +29,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep22 | 7 | Separating Modules into Different Files | ch07-05-separating-modules-into-different-files.md | 済 | yyl8OZfrcbw | 4:45 | 2026-12-12 7:30 |
 | ep23 | 8 | Storing Lists of Values with Vectors | ch08-01-vectors.md | 済 | yHAoxdpWxcw | 4:46 | 2026-12-12 19:30 |
 | ep24 | 8 | Storing UTF-8 Encoded Text with Strings | ch08-02-strings.md | 作成済 | | | |
-| ep25 | 8 | Storing Keys with Associated Values in Hash Maps | ch08-03-hash-maps.md | 未 | | | |
+| ep25 | 8 | Storing Keys with Associated Values in Hash Maps | ch08-03-hash-maps.md | 作成済 | | | |
 | ep26 | 9 | Unrecoverable Errors with panic! | ch09-01-unrecoverable-errors-with-panic.md | 未 | | | |
 | ep27 | 9 | Recoverable Errors with Result | ch09-02-recoverable-errors-with-result.md | 未 | | | |
 | ep28 | 9 | To panic! or Not to panic! | ch09-03-to-panic-or-not-to-panic.md | 未 | | | |
