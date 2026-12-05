@@ -1,0 +1,41 @@
+$ cargo test
+   Compiling minigrep v0.1.0 (<work>/minigrep)
+warning: unused variable: `query`
+ --> src/lib.rs:2:19
+  |
+2 | pub fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
+  |                   ^^^^^ help: if this is intentional, prefix it with an underscore: `_query`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `contents`
+ --> src/lib.rs:2:32
+  |
+2 | pub fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
+  |                                ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_contents`
+
+warning: `minigrep` (lib) generated 2 warnings (run `cargo fix --lib -p minigrep` to apply 2 suggestions)
+warning: `minigrep` (lib test) generated 2 warnings (2 duplicates)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running unittests src/lib.rs (target/debug/build/minigrep/cd4cde0e1e810ead/out/minigrep-cd4cde0e1e810ead)
+
+running 1 test
+test tests::one_result ... FAILED
+
+failures:
+
+---- tests::one_result stdout ----
+
+thread 'tests::one_result' (537080796) panicked at src/lib.rs:19:9:
+assertion `left == right` failed
+  left: ["safe, fast, productive."]
+ right: []
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::one_result
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

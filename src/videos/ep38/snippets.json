@@ -1,0 +1,9 @@
+[
+  ["L1215", "book", "listings/ch12-an-io-project/listing-12-15/src/lib.rs", 8, 22, "Listing 12-15  src/lib.rs"],
+  ["L1216", "book", "listings/ch12-an-io-project/listing-12-16/src/lib.rs", 2, 4, "Listing 12-16  src/lib.rs"],
+  ["L1217", "book", "listings/ch12-an-io-project/listing-12-17/src/lib.rs", 2, 6, "Listing 12-17  src/lib.rs"],
+  ["L1218", "book", "listings/ch12-an-io-project/listing-12-18/src/lib.rs", 2, 8, "Listing 12-18  src/lib.rs"],
+  ["L1219", "book", "listings/ch12-an-io-project/listing-12-19/src/lib.rs", 3, 13, "Listing 12-19  src/lib.rs"],
+  ["RUN", "book", "listings/ch12-an-io-project/listing-12-19/src/main.rs", 40, 48, "Listing 12-19 のフォルダの src/main.rs"],
+  ["OL02", "book", "listings/ch12-an-io-project/output-only-02-missing-lifetimes/src/lib.rs", 1, 3, "src/lib.rs（ライフタイムを書き忘れた）"]
+]

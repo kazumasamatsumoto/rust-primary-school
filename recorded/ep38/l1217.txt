@@ -1,0 +1,23 @@
+$ cargo build
+   Compiling minigrep v0.1.0 (<work>/minigrep)
+error[E0308]: mismatched types
+ --> src/lib.rs:3:5
+  |
+2 |   pub fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
+  |                                                        ------------ expected `Vec<&'a str>` because of return type
+3 | /     for line in contents.lines() {
+4 | |         // do something with line
+5 | |     }
+  | |_____^ expected `Vec<&str>`, found `()`
+  |
+  = note: expected struct `Vec<&'a str>`
+          found unit type `()`
+  = note: `for` loops evaluate to unit type `()`
+help: consider returning a value here
+  |
+5 ~     }
+6 +     /* `Vec<&'a str>` value */
+  |
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `minigrep` (lib) due to 1 previous error
