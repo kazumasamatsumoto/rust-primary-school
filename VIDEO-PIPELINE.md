@@ -32,7 +32,8 @@ YouTube に**予約投稿**する。毎日 2:00 に作成を始め、公開は 1
 9. 10MB 未満に縮める（Chrome の file_upload は 1 回 10MB まで）: `node scripts/shrink.mjs <回>` → out/<回>-upload.mp4。
 10. YouTube Studio（チャンネル「のんかろりー2」UC2vH2sKsZKshRb2Y-QlNsUQ）に Chrome で上げる。**3:30 より後**に始める（Angular のアップロードが 2:10〜3:00 ごろ）。
     - 始める前に、studio.youtube.com のアップロード画面が他のタブで開いていないか確かめる。開いていたら待つ。
-    - 必ず https://studio.youtube.com/channel/UC2vH2sKsZKshRb2Y-QlNsUQ/videos/upload?d=ud から開く。アカウントやチャンネルは切り替えない。
+    - 必ず https://studio.youtube.com/channel/UC2vH2sKsZKshRb2Y-QlNsUQ/videos/upload?d=ud から開く。
+    - 「このページを表示する権限がありません」と出たら、Chrome が視聴用のアカウント（「のんかろりー」）になっている（ユーザーは視聴用とアップロード用でアカウントを分けている。2026-12-05）。https://www.youtube.com/account を開き、右上のアイコン →「アカウントを切り替える」→ 一覧の下の「その他のアカウント」から「のんかろりー2」を選び、上の URL を開き直す。それ以外の理由では切り替えない。パスワードを求められたら、入れずに止めて報告する。
     - ファイルの入力欄は find で「file-input」を探して file_upload に渡す（ボタンを押すと OS のダイアログで止まる）。
     - タイトルの形: `【Rust入門 第N回】<主題> ― <ひとこと>（The Rust Programming Language 第N章）`（例: 【Rust入門 第1回】rustc と Cargo ― 書いて、コンパイルして、動かす（The Rust Programming Language 第1章））。
     - タイトル・説明に山かっこ（< >）は使えない。`Vec<T>` は「Vec T」「Vec（T）」などと書く。
