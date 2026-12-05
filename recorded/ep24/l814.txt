@@ -1,0 +1,73 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+warning: unused variable: `hello`
+ --> src/main.rs:3:9
+  |
+3 |     let hello = String::from("السلام عليكم");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `hello`
+ --> src/main.rs:4:9
+  |
+4 |     let hello = String::from("Dobrý den");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+ --> src/main.rs:5:9
+  |
+5 |     let hello = String::from("Hello");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+ --> src/main.rs:6:9
+  |
+6 |     let hello = String::from("שלום");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+ --> src/main.rs:7:9
+  |
+7 |     let hello = String::from("नमस्ते");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+ --> src/main.rs:8:9
+  |
+8 |     let hello = String::from("こんにちは");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+ --> src/main.rs:9:9
+  |
+9 |     let hello = String::from("안녕하세요");
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+  --> src/main.rs:10:9
+   |
+10 |     let hello = String::from("你好");
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+  --> src/main.rs:11:9
+   |
+11 |     let hello = String::from("Olá");
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+  --> src/main.rs:13:9
+   |
+13 |     let hello = String::from("Здравствуйте");
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: unused variable: `hello`
+  --> src/main.rs:16:9
+   |
+16 |     let hello = String::from("Hola");
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_hello`
+
+warning: `collections` (bin "collections") generated 11 warnings (run `cargo fix --bin "collections" -p collections` to apply 11 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/collections`

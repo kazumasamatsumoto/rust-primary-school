@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+warning: unused variable: `s`
+ --> src/main.rs:3:9
+  |
+3 |     let s = String::from("initial contents");
+  |         ^ help: if this is intentional, prefix it with an underscore: `_s`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `collections` (bin "collections") generated 1 warning (run `cargo fix --bin "collections" -p collections` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/collections`

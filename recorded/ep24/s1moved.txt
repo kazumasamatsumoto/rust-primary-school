@@ -1,0 +1,29 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+error[E0382]: borrow of moved value: `s1`
+ --> src/main.rs:5:16
+  |
+2 |     let s1 = String::from("Hello, ");
+  |         -- move occurs because `s1` has type `String`, which does not implement the `Copy` trait
+3 |     let s2 = String::from("world!");
+4 |     let s3 = s1 + &s2;
+  |              -- value moved here
+5 |     println!("{s1}");
+  |                ^^ value borrowed here after move
+  |
+help: consider cloning the value if the performance cost is acceptable
+  |
+4 |     let s3 = s1.clone() + &s2;
+  |                ++++++++
+
+warning: unused variable: `s3`
+ --> src/main.rs:4:9
+  |
+4 |     let s3 = s1 + &s2;
+  |         ^^ help: if this is intentional, prefix it with an underscore: `_s3`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+For more information about this error, try `rustc --explain E0382`.
+warning: `collections` (bin "collections") generated 1 warning
+error: could not compile `collections` (bin "collections") due to 1 previous error; 1 warning emitted

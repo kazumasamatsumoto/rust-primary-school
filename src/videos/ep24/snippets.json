@@ -1,0 +1,20 @@
+[
+  ["L811", "book", "listings/ch08-common-collections/listing-08-11/src/main.rs", 3, 3, "Listing 8-11  main の中"],
+  ["L812", "book", "listings/ch08-common-collections/listing-08-12/src/main.rs", 3, 8, "Listing 8-12  main の中"],
+  ["L813", "book", "listings/ch08-common-collections/listing-08-13/src/main.rs", 3, 3, "Listing 8-13  main の中"],
+  ["L814", "book", "listings/ch08-common-collections/listing-08-14/src/main.rs", 3, 11, "Listing 8-14  main の中（はじめの 9 行）"],
+  ["L815", "book", "listings/ch08-common-collections/listing-08-15/src/main.rs", 3, 4, "Listing 8-15  main の中"],
+  ["L816", "book", "listings/ch08-common-collections/listing-08-16/src/main.rs", 3, 6, "Listing 8-16  main の中"],
+  ["L817", "book", "listings/ch08-common-collections/listing-08-17/src/main.rs", 3, 4, "Listing 8-17  main の中"],
+  ["L818", "book", "listings/ch08-common-collections/listing-08-18/src/main.rs", 3, 5, "Listing 8-18  main の中"],
+  ["ADD", "book", "src/ch08-02-strings.md", 180, 180, "本文：add の形（具体的な型に置き換えたもの）"],
+  ["S1MOVED", "recorded", "ep24/s1moved.rs", 2, 5, "手元で試した main の中（あとで s1 を使う）"],
+  ["CONCAT", "book", "listings/ch08-common-collections/no-listing-01-concat-multiple-strings/src/main.rs", 3, 7, "本文：+ で 3 つつなぐ"],
+  ["FORMAT", "book", "listings/ch08-common-collections/no-listing-02-format/src/main.rs", 3, 7, "本文：format! でつなぐ"],
+  ["L819", "book", "listings/ch08-common-collections/listing-08-19/src/main.rs", 3, 4, "Listing 8-19  main の中（コンパイルできない）"],
+  ["LEN", "recorded", "ep24/len.rs", 2, 4, "手元で試した main の中（len）"],
+  ["SLICE", "book", "src/ch08-02-strings.md", 356, 358, "本文：範囲で切る"],
+  ["NOTB", "book", "listings/ch08-common-collections/output-only-01-not-char-boundary/src/main.rs", 2, 4, "本文：文字の途中で切る（パニックする）"],
+  ["CHARS", "book", "src/ch08-02-strings.md", 388, 390, "本文：chars"],
+  ["BYTES", "book", "src/ch08-02-strings.md", 404, 406, "本文：bytes"]
+]

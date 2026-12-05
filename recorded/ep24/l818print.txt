@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/collections`
+Hello, world!
+world!

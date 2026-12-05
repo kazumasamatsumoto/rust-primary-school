@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+warning: unused variable: `s3`
+ --> src/main.rs:5:9
+  |
+5 |     let s3 = s1 + &s2; // note s1 has been moved here and can no longer be used
+  |         ^^ help: if this is intentional, prefix it with an underscore: `_s3`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `collections` (bin "collections") generated 1 warning (run `cargo fix --bin "collections" -p collections` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/collections`
