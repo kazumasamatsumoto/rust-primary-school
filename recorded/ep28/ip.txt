@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling error-handling v0.1.0 (<work>/error-handling)
+warning: unused variable: `home`
+ --> src/main.rs:5:9
+  |
+5 |     let home: IpAddr = "127.0.0.1"
+  |         ^^^^ help: if this is intentional, prefix it with an underscore: `_home`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `error-handling` (bin "error-handling") generated 1 warning (run `cargo fix --bin "error-handling" -p error-handling` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/error-handling`
