@@ -49,4 +49,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep41: { no: 41, title: 'クロージャ', glyph: '|x|', tags: ['unwrap_or_else', 'move', 'FnOnce・FnMut・Fn'] },
   ep42: { no: 42, title: 'イテレータ', glyph: 'next()', tags: ['Some と None', 'sum・collect', 'map・filter'] },
   ep43: { no: 43, title: 'minigrep を\nイテレータで', glyph: 'args.next()', tags: ['clone を消す', 'impl Iterator', 'filter'] },
+  ep44: { no: 44, title: 'ループ vs\nイテレータ', glyph: '0 cost', tags: ['ベンチマーク', 'ゼロコスト抽象化', 'ループの展開'] },
 };
