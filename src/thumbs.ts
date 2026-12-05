@@ -44,4 +44,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep36: { no: 36, title: 'ファイル\nを読む', glyph: 'std::fs', tags: ['poem.txt', 'read_to_string', 'expect'] },
   ep37: { no: 37, title: 'リファクタ\nリング', glyph: 'Config', tags: ['Config::build', 'run', 'process::exit'] },
   ep38: { no: 38, title: 'テスト\n駆動開発', glyph: 'TDD', tags: ['#[test]', 'lines', 'contains', 'push'] },
+  ep39: { no: 39, title: '環境変数', glyph: 'env::var', tags: ['IGNORE_CASE', 'to_lowercase', 'is_ok'] },
 };
