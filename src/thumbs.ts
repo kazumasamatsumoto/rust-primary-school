@@ -39,4 +39,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep31: { no: 31, title: 'ライフタイム', glyph: "'a", tags: ['ぶら下がり参照', '借用チェッカー', '省略の規則'] },
   ep32: { no: 32, title: 'テストの\n書き方', glyph: '#[test]', tags: ['assert!', 'assert_eq!', 'should_panic'] },
   ep33: { no: 33, title: 'テストの\n動かし方', glyph: '--', tags: ['--test-threads', '--show-output', '#[ignore]'] },
+  ep34: { no: 34, title: 'テストの\n整理', glyph: 'tests/', tags: ['#[cfg(test)]', '統合テスト', 'common/mod.rs'] },
 };
