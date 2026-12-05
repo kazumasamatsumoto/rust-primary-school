@@ -1,0 +1,33 @@
+$ cargo test
+   Compiling greeter v0.1.0 (<work>/adder)
+warning: unused variable: `name`
+ --> src/lib.rs:2:17
+  |
+2 | pub fn greeting(name: &str) -> String {
+  |                 ^^^^ help: if this is intentional, prefix it with an underscore: `_name`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `greeter` (lib) generated 1 warning (run `cargo fix --lib -p greeter` to apply 1 suggestion)
+warning: `greeter` (lib test) generated 1 warning (1 duplicate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running unittests src/lib.rs (target/debug/build/greeter/6cc1b9406300d137/out/greeter-6cc1b9406300d137)
+
+running 1 test
+test tests::greeting_contains_name ... FAILED
+
+failures:
+
+---- tests::greeting_contains_name stdout ----
+
+thread 'tests::greeting_contains_name' (535459488) panicked at src/lib.rs:14:9:
+assertion failed: result.contains("Carol")
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::greeting_contains_name
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

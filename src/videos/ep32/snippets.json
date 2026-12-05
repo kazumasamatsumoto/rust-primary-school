@@ -1,0 +1,20 @@
+[
+  ["L1101", "book", "listings/ch11-writing-automated-tests/listing-11-01/src/lib.rs", 1, 14, "Listing 11-1  src/lib.rs（cargo new が作る）"],
+  ["L1103", "book", "listings/ch11-writing-automated-tests/listing-11-03/src/lib.rs", 9, 18, "Listing 11-3  src/lib.rs（一部）"],
+  ["L1105", "book", "listings/ch11-writing-automated-tests/listing-11-06/src/lib.rs", 7, 11, "Listing 11-6  src/lib.rs（can_hold）"],
+  ["L1106", "book", "listings/ch11-writing-automated-tests/listing-11-06/src/lib.rs", 14, 30, "Listing 11-6  src/lib.rs（テスト）"],
+  ["N02", "book", "listings/ch11-writing-automated-tests/no-listing-02-adding-another-rectangle-test/src/lib.rs", 35, 47, "本文の例  src/lib.rs（足したテスト）"],
+  ["N03", "book", "listings/ch11-writing-automated-tests/no-listing-03-introducing-a-bug/src/lib.rs", 9, 13, "本文の例  src/lib.rs（バグ入り）"],
+  ["L1107", "book", "listings/ch11-writing-automated-tests/listing-11-07/src/lib.rs", 1, 14, "Listing 11-7  src/lib.rs"],
+  ["N04", "book", "listings/ch11-writing-automated-tests/no-listing-04-bug-in-add-two/src/lib.rs", 2, 4, "本文の例  src/lib.rs（バグ入り）"],
+  ["N05", "book", "listings/ch11-writing-automated-tests/no-listing-05-greeter/src/lib.rs", 1, 14, "本文の例  src/lib.rs"],
+  ["N06", "book", "listings/ch11-writing-automated-tests/no-listing-06-greeter-with-bug/src/lib.rs", 2, 4, "本文の例  src/lib.rs（バグ入り）"],
+  ["N07", "book", "listings/ch11-writing-automated-tests/no-listing-07-custom-failure-message/src/lib.rs", 10, 17, "本文の例  src/lib.rs（一部）"],
+  ["L1108A", "book", "listings/ch11-writing-automated-tests/listing-11-08/src/lib.rs", 5, 13, "Listing 11-8  src/lib.rs（一部）"],
+  ["L1108B", "book", "listings/ch11-writing-automated-tests/listing-11-08/src/lib.rs", 19, 23, "Listing 11-8  src/lib.rs（テスト）"],
+  ["N08", "book", "listings/ch11-writing-automated-tests/no-listing-08-guess-with-bug/src/lib.rs", 7, 15, "本文の例  src/lib.rs（バグ入り）"],
+  ["L1109A", "book", "listings/ch11-writing-automated-tests/listing-11-09/src/lib.rs", 10, 18, "Listing 11-9  src/lib.rs（一部）"],
+  ["L1109B", "book", "listings/ch11-writing-automated-tests/listing-11-09/src/lib.rs", 28, 32, "Listing 11-9  src/lib.rs（テスト）"],
+  ["N09", "book", "listings/ch11-writing-automated-tests/no-listing-09-guess-with-panic-msg-bug/src/lib.rs", 8, 16, "本文の例  src/lib.rs（中身を入れ替えた）"],
+  ["N10", "book", "listings/ch11-writing-automated-tests/no-listing-10-result-in-tests/src/lib.rs", 10, 19, "本文の例  src/lib.rs（一部）"]
+]

@@ -1,0 +1,41 @@
+$ cargo test
+   Compiling rectangle v0.1.0 (<work>/adder)
+warning: struct `Rectangle` is never constructed
+ --> src/lib.rs:2:8
+  |
+2 | struct Rectangle {
+  |        ^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `can_hold` is never used
+  --> src/lib.rs:10:8
+   |
+ 9 | impl Rectangle {
+   | -------------- method in this implementation
+10 |     fn can_hold(&self, other: &Rectangle) -> bool {
+   |        ^^^^^^^^
+
+warning: `rectangle` (lib) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/lib.rs (target/debug/build/rectangle/9e93a462a678b1c8/out/rectangle-9e93a462a678b1c8)
+
+running 2 tests
+test tests::smaller_cannot_hold_larger ... ok
+test tests::larger_can_hold_smaller ... FAILED
+
+failures:
+
+---- tests::larger_can_hold_smaller stdout ----
+
+thread 'tests::larger_can_hold_smaller' (535458865) panicked at src/lib.rs:31:9:
+assertion failed: larger.can_hold(&smaller)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::larger_can_hold_smaller
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

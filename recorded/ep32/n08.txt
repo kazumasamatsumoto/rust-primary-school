@@ -1,0 +1,31 @@
+$ cargo test
+   Compiling guessing_game v0.1.0 (<work>/adder)
+warning: field `value` is never read
+ --> src/lib.rs:2:5
+  |
+1 | pub struct Guess {
+  |            ----- field in this struct
+2 |     value: i32,
+  |     ^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `guessing_game` (lib) generated 1 warning
+warning: `guessing_game` (lib test) generated 1 warning (1 duplicate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/lib.rs (target/debug/build/guessing_game/1d66a4460828a77b/out/guessing_game-1d66a4460828a77b)
+
+running 1 test
+test tests::greater_than_100 - should panic ... FAILED
+
+failures:
+
+---- tests::greater_than_100 stdout ----
+note: test did not panic as expected at src/lib.rs:24:8
+
+failures:
+    tests::greater_than_100
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`
