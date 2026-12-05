@@ -37,7 +37,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep30 | 10 | Defining Shared Behavior with Traits | ch10-02-traits.md | 済 | JMaQaxuclf8 | 4:50 | 2026-12-16 7:30 |
 | ep31 | 10 | Validating References with Lifetimes | ch10-03-lifetime-syntax.md | 済 | QTx4HMlRik8 | 4:35 | 2026-12-16 19:30 |
 | ep32 | 11 | How to Write Tests | ch11-01-writing-tests.md | 済 | l4VOb5fiCmY | 4:27 | 2026-12-17 7:30 |
-| ep33 | 11 | Controlling How Tests Are Run | ch11-02-running-tests.md | 未 | | | |
+| ep33 | 11 | Controlling How Tests Are Run | ch11-02-running-tests.md | 作成済 | | | |
 | ep34 | 11 | Test Organization | ch11-03-test-organization.md | 未 | | | |
 | ep35 | 12 | Accepting Command Line Arguments | ch12-01-accepting-command-line-arguments.md | 未 | | | |
 | ep36 | 12 | Reading a File | ch12-02-reading-a-file.md | 未 | | | |
