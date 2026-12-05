@@ -1,0 +1,23 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+warning: unused variable: `does_not_exist`
+ --> src/main.rs:5:9
+  |
+5 |     let does_not_exist = &v[100];
+  |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_does_not_exist`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `does_not_exist`
+ --> src/main.rs:6:9
+  |
+6 |     let does_not_exist = v.get(100);
+  |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_does_not_exist`
+
+warning: `collections` (bin "collections") generated 2 warnings (run `cargo fix --bin "collections" -p collections` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/collections`
+
+thread 'main' (534389011) panicked at src/main.rs:5:28:
+index out of bounds: the len is 5 but the index is 100
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

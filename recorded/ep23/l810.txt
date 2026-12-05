@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling collections v0.1.0 (<work>/collections)
+warning: unused variable: `v`
+ --> src/main.rs:4:13
+  |
+4 |         let v = vec![1, 2, 3, 4];
+  |             ^ help: if this is intentional, prefix it with an underscore: `_v`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `collections` (bin "collections") generated 1 warning (run `cargo fix --bin "collections" -p collections` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/collections`
