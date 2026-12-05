@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling chapter10 v0.1.0 (<work>/chapter10)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/chapter10`
+p3.x = 5, p3.y = c

@@ -1,0 +1,16 @@
+[
+  ["I32", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-04/src/main.rs", 2, 12, "Listing 10-4  src/main.rs（一部）"],
+  ["CHAR", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-04/src/main.rs", 14, 24, "Listing 10-4  src/main.rs（一部）"],
+  ["SIG", "book", "src/ch10-01-syntax.md", 47, 47, "本文の例"],
+  ["L1005", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-05/src/main.rs", 1, 23, "Listing 10-5  src/main.rs"],
+  ["L1006", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-06/src/main.rs", 1, 9, "Listing 10-6  src/main.rs"],
+  ["L1007", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-07/src/main.rs", 1, 8, "Listing 10-7  src/main.rs"],
+  ["L1008", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-08/src/main.rs", 1, 10, "Listing 10-8  src/main.rs"],
+  ["OPTION", "book", "src/ch10-01-syntax.md", 153, 156, "本文の例（標準ライブラリの Option）"],
+  ["RESULT", "book", "src/ch10-01-syntax.md", 170, 173, "本文の例（標準ライブラリの Result）"],
+  ["L1009", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-09/src/main.rs", 1, 16, "Listing 10-9  src/main.rs"],
+  ["L1010", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-10/src/main.rs", 13, 17, "Listing 10-10  src/main.rs（一部）"],
+  ["L1011", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-11/src/main.rs", 1, 22, "Listing 10-11  src/main.rs"],
+  ["SOME", "book", "src/ch10-01-syntax.md", 283, 284, "本文の例"],
+  ["MONO", "book", "src/ch10-01-syntax.md", 300, 313, "本文の例（単相化したあとのイメージ）"]
+]

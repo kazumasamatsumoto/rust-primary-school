@@ -1,0 +1,36 @@
+$ cargo build
+   Compiling chapter10 v0.1.0 (<work>/chapter10)
+warning: unused variable: `both_integer`
+ --> src/main.rs:7:9
+  |
+7 |     let both_integer = Point { x: 5, y: 10 };
+  |         ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_both_integer`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `both_float`
+ --> src/main.rs:8:9
+  |
+8 |     let both_float = Point { x: 1.0, y: 4.0 };
+  |         ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_both_float`
+
+warning: unused variable: `integer_and_float`
+ --> src/main.rs:9:9
+  |
+9 |     let integer_and_float = Point { x: 5, y: 4.0 };
+  |         ^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_integer_and_float`
+
+warning: fields `x` and `y` are never read
+ --> src/main.rs:2:5
+  |
+1 | struct Point<T, U> {
+  |        ----- fields in this struct
+2 |     x: T,
+  |     ^
+3 |     y: U,
+  |     ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `chapter10` (bin "chapter10") generated 4 warnings (run `cargo fix --bin "chapter10" -p chapter10` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s

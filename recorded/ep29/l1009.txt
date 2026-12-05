@@ -1,0 +1,17 @@
+$ cargo run
+   Compiling chapter10 v0.1.0 (<work>/chapter10)
+warning: field `y` is never read
+ --> src/main.rs:3:5
+  |
+1 | struct Point<T> {
+  |        ----- field in this struct
+2 |     x: T,
+3 |     y: T,
+  |     ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `chapter10` (bin "chapter10") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/chapter10`
+p.x = 5

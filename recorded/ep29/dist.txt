@@ -1,0 +1,31 @@
+$ cargo run
+   Compiling chapter10 v0.1.0 (<work>/chapter10)
+warning: method `x` is never used
+ --> src/main.rs:7:8
+  |
+6 | impl<T> Point<T> {
+  | ---------------- method in this implementation
+7 |     fn x(&self) -> &T {
+  |        ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `chapter10` (bin "chapter10") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/chapter10`
+distance = 5
+$ cargo run
+   Compiling chapter10 v0.1.0 (<work>/chapter10)
+error[E0599]: no method named `distance_from_origin` found for struct `Point<{integer}>` in the current scope
+  --> src/main.rs:23:33
+   |
+ 1 | struct Point<T> {
+   | --------------- method `distance_from_origin` not found for this struct
+...
+23 |     println!("distance = {}", p.distance_from_origin());
+   |                                 ^^^^^^^^^^^^^^^^^^^^ method not found in `Point<{integer}>`
+   |
+   = note: the method was found for `Point<f32>`
+
+For more information about this error, try `rustc --explain E0599`.
+error: could not compile `chapter10` (bin "chapter10") due to 1 previous error
