@@ -49,7 +49,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep42 | 13 | Processing a Series of Items with Iterators | ch13-02-iterators.md | 済 | cOSfZewpR64 | 4:39 | 2026-12-22 7:30 |
 | ep43 | 13 | Improving Our I/O Project | ch13-03-improving-our-io-project.md | 済 | vhO3vfrACBw | 4:22 | 2026-12-22 19:30 |
 | ep44 | 13 | Performance in Loops vs. Iterators | ch13-04-performance.md | 済 | FzdE13zII3U | 4:04 | 2026-12-23 7:30 |
-| ep45 | 14 | Customizing Builds with Release Profiles | ch14-01-release-profiles.md | 未 | | | |
+| ep45 | 14 | Customizing Builds with Release Profiles | ch14-01-release-profiles.md | 作成済 | | | |
 | ep46 | 14 | Publishing a Crate to Crates.io | ch14-02-publishing-to-crates-io.md | 未 | | | |
 | ep47 | 14 | Cargo Workspaces | ch14-03-cargo-workspaces.md | 未 | | | |
 | ep48 | 14 | Installing Binaries with cargo install | ch14-04-installing-binaries.md | 未 | | | |
