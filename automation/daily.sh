@@ -68,6 +68,10 @@ elif [ "$STEP" = upload ]; then
 - 自分で開いたタブは最後に閉じる。「このサイトを離れますか」と聞かれたら、Studio に保存済みと出ていることを確かめてから離れて閉じる（開いたまま残すと、次の夜のアップロードが止まる）。
 - 確認するのはアップロード画面（URL に /videos/upload と d=ud を含む）のタブだけ。再生リストなど別の画面のタブは気にしない。
 最後に、上げた回・YouTube の ID・公開日時を短く報告する。"
+  # アップロード用の Chrome プロファイルを開き、どの Chrome を使うかの指示を足す（~/video-hub。視聴用のプロファイルと分けるため、2026-12-05）
+  [ -x "$HOME/video-hub/open-upload-chrome.sh" ] && "$HOME/video-hub/open-upload-chrome.sh" >>"$LOG" 2>&1
+  [ -x "$HOME/video-hub/chrome-rule.sh" ] && PROMPT="$PROMPT
+$("$HOME/video-hub/chrome-rule.sh")"
   claude -p "$PROMPT" --permission-mode auto --chrome --model opus >>"$LOG" 2>&1
 else
   echo "make か upload を渡す" >&2; exit 2
