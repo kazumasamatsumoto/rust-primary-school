@@ -22,7 +22,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep15 | 6 | Defining an Enum | ch06-01-defining-an-enum.md | 済 | U_EdXd_9ppU | 4:27 | 2026-12-08 19:30 |
 | ep16 | 6 | The match Control Flow Construct | ch06-02-match.md | 済 | evNh4PC6xtE | 4:13 | 2026-12-09 7:30 |
 | ep17 | 6 | Concise Control Flow with if let and let...else | ch06-03-if-let.md | 済 | 42XRxxPjOvQ | 4:24 | 2026-12-09 19:30 |
-| ep18 | 7 | Packages and Crates | ch07-01-packages-and-crates.md | 作成済 | | | |
+| ep18 | 7 | Packages and Crates | ch07-01-packages-and-crates.md | 済 | _ez_kEkiIHg | 4:39 | 2026-12-10 7:30 |
 | ep19 | 7 | Control Scope and Privacy with Modules | ch07-02-defining-modules-to-control-scope-and-privacy.md | 未 | | | |
 | ep20 | 7 | Paths for Referring to an Item in the Module Tree | ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md | 未 | | | |
 | ep21 | 7 | Bringing Paths Into Scope with the use Keyword | ch07-04-bringing-paths-into-scope-with-the-use-keyword.md | 未 | | | |
