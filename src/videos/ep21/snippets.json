@@ -1,0 +1,22 @@
+[
+  ["L711", "book", "listings/ch07-managing-growing-projects/listing-07-11/src/lib.rs", 1, 11, "Listing 7-11 src/lib.rs"],
+  ["L712", "book", "listings/ch07-managing-growing-projects/listing-07-12/src/lib.rs", 1, 13, "Listing 7-12 src/lib.rs"],
+  ["FIX", "recorded", "ep21/fix.rs", 1, 13, "src/lib.rs（手元で super::hosting にした）"],
+  ["L713", "book", "listings/ch07-managing-growing-projects/listing-07-13/src/lib.rs", 1, 11, "Listing 7-13 src/lib.rs"],
+  ["L714", "book", "listings/ch07-managing-growing-projects/listing-07-14/src/main.rs", 1, 6, "Listing 7-14 src/main.rs"],
+  ["L715", "book", "listings/ch07-managing-growing-projects/listing-07-15/src/lib.rs", 2, 6, "Listing 7-15 src/lib.rs"],
+  ["L715B", "book", "listings/ch07-managing-growing-projects/listing-07-15/src/lib.rs", 12, 13, "Listing 7-15 src/lib.rs（続き）"],
+  ["DUP", "recorded", "ep21/dup.rs", 1, 6, "src/lib.rs（手元で Result を 2 つ use した）"],
+  ["L716", "book", "listings/ch07-managing-growing-projects/listing-07-16/src/lib.rs", 2, 6, "Listing 7-16 src/lib.rs"],
+  ["L716B", "book", "listings/ch07-managing-growing-projects/listing-07-16/src/lib.rs", 12, 13, "Listing 7-16 src/lib.rs（続き）"],
+  ["L717", "book", "listings/ch07-managing-growing-projects/listing-07-17/src/lib.rs", 1, 11, "Listing 7-17 src/lib.rs"],
+  ["CARGO", "book", "listings/ch02-guessing-game-tutorial/listing-02-02/Cargo.toml", 8, 9, "Cargo.toml"],
+  ["RANDU", "book", "listings/ch02-guessing-game-tutorial/listing-02-03/src/main.rs", 5, 5, "src/main.rs"],
+  ["RANDC", "book", "listings/ch02-guessing-game-tutorial/listing-02-03/src/main.rs", 12, 12, "src/main.rs（続き）"],
+  ["HASH", "book", "src/ch07-04-bringing-paths-into-scope-with-the-use-keyword.md", 217, 217, "std の HashMap を持ち込む"],
+  ["UNNEST", "book", "listings/ch07-managing-growing-projects/no-listing-01-use-std-unnested/src/main.rs", 3, 4, "src/main.rs"],
+  ["L718", "book", "listings/ch07-managing-growing-projects/listing-07-18/src/main.rs", 4, 4, "Listing 7-18 src/main.rs"],
+  ["L719", "book", "listings/ch07-managing-growing-projects/listing-07-19/src/lib.rs", 1, 2, "Listing 7-19 src/lib.rs"],
+  ["L720", "book", "listings/ch07-managing-growing-projects/listing-07-20/src/lib.rs", 1, 1, "Listing 7-20 src/lib.rs"],
+  ["GLOB", "book", "src/ch07-04-bringing-paths-into-scope-with-the-use-keyword.md", 296, 296, "glob 演算子"]
+]

@@ -1,0 +1,18 @@
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+warning: function `add_to_waitlist` is never used
+ --> src/lib.rs:3:16
+  |
+3 |         pub fn add_to_waitlist() {}
+  |                ^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `eat_at_restaurant` is never used
+  --> src/lib.rs:10:12
+   |
+10 |     pub fn eat_at_restaurant() {
+   |            ^^^^^^^^^^^^^^^^^
+
+warning: `restaurant` (lib) generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
