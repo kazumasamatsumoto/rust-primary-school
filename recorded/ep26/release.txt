@@ -1,0 +1,13 @@
+$ RUST_BACKTRACE=1 cargo run --release
+   Compiling panic v0.1.0 (<work>/panic)
+    Finished `release` profile [optimized] target(s) in 0.07s
+     Running `target/release/panic`
+
+thread 'main' (534931595) panicked at src/main.rs:4:6:
+index out of bounds: the len is 3 but the index is 99
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic_bounds_check
+   3: panic::main
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
