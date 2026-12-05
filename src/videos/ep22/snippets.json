@@ -1,0 +1,8 @@
+[
+  ["L717", "book", "listings/ch07-managing-growing-projects/listing-07-17/src/lib.rs", 1, 11, "Listing 7-17 src/lib.rs"],
+  ["L721", "book", "listings/ch07-managing-growing-projects/listing-07-21-and-22/src/lib.rs", 1, 7, "Listing 7-21 src/lib.rs"],
+  ["L722", "book", "listings/ch07-managing-growing-projects/listing-07-21-and-22/src/front_of_house.rs", 1, 3, "Listing 7-22 src/front_of_house.rs"],
+  ["FOH", "book", "listings/ch07-managing-growing-projects/no-listing-02-extracting-hosting/src/front_of_house.rs", 1, 1, "src/front_of_house.rs"],
+  ["HOST", "book", "listings/ch07-managing-growing-projects/no-listing-02-extracting-hosting/src/front_of_house/hosting.rs", 1, 1, "src/front_of_house/hosting.rs"],
+  ["LIB", "book", "listings/ch07-managing-growing-projects/no-listing-02-extracting-hosting/src/lib.rs", 1, 7, "src/lib.rs（分けたあと）"]
+]

@@ -1,0 +1,7 @@
+$ find src -type f | sort
+src/front_of_house.rs
+src/front_of_house/hosting.rs
+src/lib.rs
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s

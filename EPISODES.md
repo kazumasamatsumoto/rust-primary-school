@@ -26,7 +26,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep19 | 7 | Control Scope and Privacy with Modules | ch07-02-defining-modules-to-control-scope-and-privacy.md | 済 | oe6-ml5xdso | 4:42 | 2026-12-10 19:30 |
 | ep20 | 7 | Paths for Referring to an Item in the Module Tree | ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md | 済 | GlljbOvrE2Y | 4:48 | 2026-12-11 7:30 |
 | ep21 | 7 | Bringing Paths Into Scope with the use Keyword | ch07-04-bringing-paths-into-scope-with-the-use-keyword.md | 済 | dvxFE9JlkwU | 4:58 | 2026-12-11 19:30 |
-| ep22 | 7 | Separating Modules into Different Files | ch07-05-separating-modules-into-different-files.md | 未 | | | |
+| ep22 | 7 | Separating Modules into Different Files | ch07-05-separating-modules-into-different-files.md | 作成済 | | | |
 | ep23 | 8 | Storing Lists of Values with Vectors | ch08-01-vectors.md | 未 | | | |
 | ep24 | 8 | Storing UTF-8 Encoded Text with Strings | ch08-02-strings.md | 未 | | | |
 | ep25 | 8 | Storing Keys with Associated Values in Hash Maps | ch08-03-hash-maps.md | 未 | | | |
