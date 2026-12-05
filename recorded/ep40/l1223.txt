@@ -1,0 +1,7 @@
+$ cargo run > output.txt
+   Compiling minigrep v0.1.0 (<work>/minigrep)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.18s
+     Running `target/debug/minigrep`
+
+$ cat output.txt
+Problem parsing arguments: not enough arguments

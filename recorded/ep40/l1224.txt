@@ -1,0 +1,15 @@
+$ cargo run > output.txt
+   Compiling minigrep v0.1.0 (<work>/minigrep)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.19s
+     Running `target/debug/minigrep`
+Problem parsing arguments: not enough arguments
+
+$ cat output.txt
+
+$ cargo run -- to poem.txt > output.txt
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/minigrep to poem.txt`
+
+$ cat output.txt
+Are you nobody, too?
+How dreary to be somebody!
