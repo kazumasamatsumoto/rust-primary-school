@@ -1,0 +1,43 @@
+$ cargo install rand
+    Updating crates.io index
+error: there is nothing to install in `rand v0.10.4`, because it has no binaries
+`cargo install` is only for installing programs, and can't be used with libraries.
+To use a library crate, add it as a dependency to a Cargo project with `cargo add`.
+
+$ cargo new hello
+    Creating binary (application) `hello` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+$ cargo new greet --lib
+    Creating library `greet` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+$ cargo install --path greet
+error: no packages found with binaries or examples
+
+$ cargo install --path hello
+  Installing hello v0.1.0 (<work>/hello)
+   Compiling hello v0.1.0 (<work>/hello)
+    Finished `release` profile [optimized] target(s) in 0.12s
+  Installing <work>/root/bin/hello
+   Installed package `hello v0.1.0 (<work>/hello)` (executable `hello`)
+warning: be sure to add `<work>/root/bin` to your PATH to be able to run the installed binaries
+
+$ export PATH=$CARGO_INSTALL_ROOT/bin:$PATH
+
+$ hello
+Hello, world!
+
+$ cargo install --list
+hello v0.1.0 (<work>/hello):
+    hello
+ripgrep v16.0.0:
+    rg
+
+$ cargo uninstall ripgrep
+    Removing <work>/root/bin/rg
+
+$ cargo install --list
+hello v0.1.0 (<work>/hello):
+    hello
+
