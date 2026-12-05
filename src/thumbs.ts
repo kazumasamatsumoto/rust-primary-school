@@ -42,4 +42,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep34: { no: 34, title: 'テストの\n整理', glyph: 'tests/', tags: ['#[cfg(test)]', '統合テスト', 'common/mod.rs'] },
   ep35: { no: 35, title: 'コマンドライン\n引数', glyph: 'env::args', tags: ['cargo run --', 'collect', 'Vec<String>'] },
   ep36: { no: 36, title: 'ファイル\nを読む', glyph: 'std::fs', tags: ['poem.txt', 'read_to_string', 'expect'] },
+  ep37: { no: 37, title: 'リファクタ\nリング', glyph: 'Config', tags: ['Config::build', 'run', 'process::exit'] },
 };
