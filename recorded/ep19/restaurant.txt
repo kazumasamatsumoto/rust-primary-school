@@ -1,0 +1,39 @@
+$ cargo new restaurant --lib
+    Creating library `restaurant` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+warning: function `add_to_waitlist` is never used
+ --> src/lib.rs:3:12
+  |
+3 |         fn add_to_waitlist() {}
+  |            ^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `seat_at_table` is never used
+ --> src/lib.rs:5:12
+  |
+5 |         fn seat_at_table() {}
+  |            ^^^^^^^^^^^^^
+
+warning: function `take_order` is never used
+ --> src/lib.rs:9:12
+  |
+9 |         fn take_order() {}
+  |            ^^^^^^^^^^
+
+warning: function `serve_order` is never used
+  --> src/lib.rs:11:12
+   |
+11 |         fn serve_order() {}
+   |            ^^^^^^^^^^^
+
+warning: function `take_payment` is never used
+  --> src/lib.rs:13:12
+   |
+13 |         fn take_payment() {}
+   |            ^^^^^^^^^^^^
+
+warning: `restaurant` (lib) generated 5 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s

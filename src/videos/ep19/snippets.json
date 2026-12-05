@@ -1,0 +1,9 @@
+[
+  ["TREE_FILES", "book", "src/ch07-02-defining-modules-to-control-scope-and-privacy.md", 58, 65, "backyard のファイル"],
+  ["MAIN", "book", "listings/ch07-managing-growing-projects/quick-reference-example/src/main.rs", 1, 8, "src/main.rs"],
+  ["GARDEN", "book", "listings/ch07-managing-growing-projects/quick-reference-example/src/garden.rs", 1, 1, "src/garden.rs"],
+  ["VEG", "book", "listings/ch07-managing-growing-projects/quick-reference-example/src/garden/vegetables.rs", 1, 2, "src/garden/vegetables.rs"],
+  ["VEG_PRIV", "recorded", "ep19/vegetables-private.rs", 1, 2, "src/garden/vegetables.rs（手元で pub を外した）"],
+  ["L701", "book", "listings/ch07-managing-growing-projects/listing-07-01/src/lib.rs", 1, 15, "Listing 7-1 src/lib.rs"],
+  ["TREE", "book", "src/ch07-02-defining-modules-to-control-scope-and-privacy.md", 156, 164, "Listing 7-2 モジュールツリー"]
+]

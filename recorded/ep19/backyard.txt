@@ -1,0 +1,14 @@
+$ cargo new backyard
+    Creating binary (application) `backyard` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+$ find src | sort
+src
+src/garden
+src/garden.rs
+src/garden/vegetables.rs
+src/main.rs
+$ cargo run
+   Compiling backyard v0.1.0 (<work>/backyard)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/backyard`
+I'm growing Asparagus!
