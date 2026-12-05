@@ -1,0 +1,19 @@
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+warning: unused variable: `order1`
+ --> src/lib.rs:9:9
+  |
+9 |     let order1 = back_of_house::Appetizer::Soup;
+  |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_order1`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `order2`
+  --> src/lib.rs:10:9
+   |
+10 |     let order2 = back_of_house::Appetizer::Salad;
+   |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_order2`
+
+warning: `restaurant` (lib) generated 2 warnings (run `cargo fix --lib -p restaurant` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+

@@ -1,0 +1,11 @@
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+error[E0616]: field `seasonal_fruit` of struct `Breakfast` is private
+  --> src/lib.rs:26:10
+   |
+26 |     meal.seasonal_fruit = String::from("blueberries");
+   |          ^^^^^^^^^^^^^^ private field
+
+For more information about this error, try `rustc --explain E0616`.
+error: could not compile `restaurant` (lib) due to 1 previous error
+

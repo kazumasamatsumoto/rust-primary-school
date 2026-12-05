@@ -25,4 +25,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep17: { no: 17, title: 'if let と\nlet...else', glyph: 'if let', tags: ['短く書く', 'else', 'ハッピーパス'] },
   ep18: { no: 18, title: 'パッケージ\nとクレート', glyph: 'crate', tags: ['バイナリ', 'ライブラリ', 'Cargo.toml'] },
   ep19: { no: 19, title: 'モジュール', glyph: 'mod', tags: ['pub', '非公開', 'モジュールツリー'] },
+  ep20: { no: 20, title: 'パス', glyph: '::', tags: ['絶対パス', '相対パス', 'super', 'pub'] },
 };

@@ -1,0 +1,25 @@
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+warning: function `deliver_order` is never used
+ --> src/lib.rs:1:4
+  |
+1 | fn deliver_order() {}
+  |    ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `fix_incorrect_order` is never used
+ --> src/lib.rs:4:8
+  |
+4 |     fn fix_incorrect_order() {
+  |        ^^^^^^^^^^^^^^^^^^^
+
+warning: function `cook_order` is never used
+ --> src/lib.rs:9:8
+  |
+9 |     fn cook_order() {}
+  |        ^^^^^^^^^^
+
+warning: `restaurant` (lib) generated 3 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+

@@ -1,0 +1,4 @@
+$ cargo build
+   Compiling restaurant v0.1.0 (<work>/restaurant)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+
