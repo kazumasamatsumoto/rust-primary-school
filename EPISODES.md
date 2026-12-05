@@ -47,7 +47,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep40 | 12 | Redirecting Errors to Standard Error | ch12-06-writing-to-stderr-instead-of-stdout.md | 済 | OZtv_Ev2fb8 | 4:08 | 2026-12-21 7:30 |
 | ep41 | 13 | Closures | ch13-01-closures.md | 済 | aPGBJNfVz70 | 4:52 | 2026-12-21 19:30 |
 | ep42 | 13 | Processing a Series of Items with Iterators | ch13-02-iterators.md | 済 | cOSfZewpR64 | 4:39 | 2026-12-22 7:30 |
-| ep43 | 13 | Improving Our I/O Project | ch13-03-improving-our-io-project.md | 作成済 | | | |
+| ep43 | 13 | Improving Our I/O Project | ch13-03-improving-our-io-project.md | 済 | vhO3vfrACBw | 4:22 | 2026-12-22 19:30 |
 | ep44 | 13 | Performance in Loops vs. Iterators | ch13-04-performance.md | 未 | | | |
 | ep45 | 14 | Customizing Builds with Release Profiles | ch14-01-release-profiles.md | 未 | | | |
 | ep46 | 14 | Publishing a Crate to Crates.io | ch14-02-publishing-to-crates-io.md | 未 | | | |
