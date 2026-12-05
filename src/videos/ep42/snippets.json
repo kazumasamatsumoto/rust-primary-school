@@ -1,0 +1,11 @@
+[
+  ["L1310", "book", "listings/ch13-functional-features/listing-13-10/src/main.rs", 3, 5, "Listing 13-10  src/main.rs（一部）"],
+  ["L1311", "book", "listings/ch13-functional-features/listing-13-11/src/main.rs", 3, 9, "Listing 13-11  src/main.rs（一部）"],
+  ["TRAIT", "book", "src/ch13-02-iterators.md", 58, 64, "標準ライブラリの Iterator トレイト"],
+  ["L1312", "book", "listings/ch13-functional-features/listing-13-12/src/lib.rs", 4, 14, "Listing 13-12  src/lib.rs（一部）"],
+  ["L1313", "book", "listings/ch13-functional-features/listing-13-13/src/lib.rs", 4, 13, "Listing 13-13  src/lib.rs（一部）"],
+  ["L1314", "book", "listings/ch13-functional-features/listing-13-14/src/main.rs", 3, 5, "Listing 13-14  src/main.rs（一部）"],
+  ["L1315", "book", "listings/ch13-functional-features/listing-13-15/src/main.rs", 3, 7, "Listing 13-15  src/main.rs（一部）"],
+  ["L1316", "book", "listings/ch13-functional-features/listing-13-16/src/lib.rs", 1, 9, "Listing 13-16  src/lib.rs（前半）"],
+  ["L1316T", "book", "listings/ch13-functional-features/listing-13-16/src/lib.rs", 15, 47, "Listing 13-16  src/lib.rs（テスト）"]
+]

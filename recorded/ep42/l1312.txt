@@ -1,0 +1,17 @@
+$ cargo test
+   Compiling iterators v0.1.0 (<work>/iterators)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running unittests src/lib.rs (target/debug/build/iterators/d9b17ee0d38b1a58/out/iterators-d9b17ee0d38b1a58)
+
+running 1 test
+test tests::iterator_demonstration ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests iterators
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+

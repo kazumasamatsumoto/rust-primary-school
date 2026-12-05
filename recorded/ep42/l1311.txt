@@ -1,0 +1,8 @@
+$ cargo run
+   Compiling iterators v0.1.0 (<work>/iterators)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/iterators`
+Got: 1
+Got: 2
+Got: 3
+
