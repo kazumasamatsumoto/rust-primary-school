@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling aggregator v0.1.0 (<work>/aggregator)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running `target/debug/aggregator`
+New article available! (Read more...)

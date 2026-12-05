@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling pair v0.1.0 (<work>/pair)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/pair`
+3

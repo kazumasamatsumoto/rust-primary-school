@@ -1,0 +1,42 @@
+$ cargo run
+   Compiling pair v0.1.0 (<work>/pair)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/pair`
+The largest member is y = 7
+$ cargo run
+   Compiling pair v0.1.0 (<work>/pair)
+error[E0599]: the method `cmp_display` exists for struct `Pair<Dot>`, but its trait bounds were not satisfied
+    --> src/main.rs:28:10
+     |
+   3 | struct Pair<T> {
+     | -------------- method `cmp_display` not found for this struct
+...
+  24 | struct Dot;
+     | ---------- doesn't satisfy `Dot: PartialOrd` or `Dot: std::fmt::Display`
+...
+  28 |     pair.cmp_display();
+     |          ^^^^^^^^^^^ method cannot be called on `Pair<Dot>` due to unsatisfied trait bounds
+     |
+note: the following trait bounds were not satisfied:
+      `Dot: PartialOrd`
+      `Dot: std::fmt::Display`
+    --> src/main.rs:14:9
+     |
+  14 | impl<T: Display + PartialOrd> Pair<T> {
+     |         ^^^^^^^   ^^^^^^^^^^  -------
+     |         |         |
+     |         |         unsatisfied trait bound introduced here
+     |         unsatisfied trait bound introduced here
+note: the trait `std::fmt::Display` must be implemented
+    --> ~/.rustup/toolchains/stable-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/fmt/mod.rs:1187:1
+     |
+1187 | pub trait Display: PointeeSized {
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: consider annotating `Dot` with `#[derive(PartialEq, PartialOrd)]`
+     |
+  24 + #[derive(PartialEq, PartialOrd)]
+  25 | struct Dot;
+     |
+
+For more information about this error, try `rustc --explain E0599`.
+error: could not compile `pair` (bin "pair") due to 1 previous error

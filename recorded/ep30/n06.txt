@@ -1,0 +1,48 @@
+$ cargo build
+   Compiling aggregator v0.1.0 (<work>/aggregator)
+error[E0308]: `if` and `else` have incompatible types
+  --> src/lib.rs:46:9
+   |
+33 | /       if switch {
+34 | | /         NewsArticle {
+35 | | |             headline: String::from(
+36 | | |                 "Penguins win the Stanley Cup Championship!",
+37 | | |             ),
+...  | |
+43 | | |             ),
+44 | | |         }
+   | | |_________- expected because of this
+45 | |       } else {
+46 | | /         SocialPost {
+47 | | |             username: String::from("horse_ebooks"),
+48 | | |             content: String::from(
+49 | | |                 "of course, as you probably already know, people",
+...  | |
+52 | | |             repost: false,
+53 | | |         }
+   | | |_________^ expected `NewsArticle`, found `SocialPost`
+54 | |       }
+   | |_______- `if` and `else` have incompatible types
+   |
+help: you could change the return type to be a boxed trait object
+   |
+32 - fn returns_summarizable(switch: bool) -> impl Summary {
+32 + fn returns_summarizable(switch: bool) -> Box<dyn Summary> {
+   |
+help: if you change the return type to expect trait objects, box the returned expressions
+   |
+34 ~         Box::new(NewsArticle {
+35 |             headline: String::from(
+...
+43 |             ),
+44 ~         })
+45 |     } else {
+46 ~         Box::new(SocialPost {
+47 |             username: String::from("horse_ebooks"),
+...
+52 |             repost: false,
+53 ~         })
+   |
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `aggregator` (lib) due to 1 previous error

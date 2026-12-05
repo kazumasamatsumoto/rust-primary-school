@@ -1,0 +1,31 @@
+$ cargo run
+   Compiling aggregator v0.1.0 (<work>/aggregator)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running `target/debug/aggregator`
+Breaking news! horse_ebooks: of course, as you probably already know, people
+$ cargo run
+   Compiling aggregator v0.1.0 (<work>/aggregator)
+error[E0277]: the trait bound `String: Summary` is not satisfied
+  --> src/main.rs:13:12
+   |
+13 |     notify(&String::from("hello"));
+   |     ------ ^^^^^^^^^^^^^^^^^^^^^^ the trait `Summary` is not implemented for `String`
+   |     |
+   |     required by a bound introduced by this call
+   |
+help: the following other types implement trait `Summary`
+  --> src/lib.rs:12:1
+   |
+12 | impl Summary for NewsArticle {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ `NewsArticle`
+...
+25 | impl Summary for SocialPost {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^ `SocialPost`
+note: required by a bound in `notify`
+  --> src/lib.rs:32:27
+   |
+32 | pub fn notify(item: &impl Summary) {
+   |                           ^^^^^^^ required by this bound in `notify`
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `aggregator` (bin "aggregator") due to 1 previous error

@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling aggregator v0.1.0 (<work>/aggregator)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running `target/debug/aggregator`
+1 new post: horse_ebooks: of course, as you probably already know, people
