@@ -1,0 +1,7 @@
+$ cargo run
+   Compiling chapter10 v0.1.0 (<work>/chapter10)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/chapter10`
+level: 3
+Attention please: Here is a quote
+part: Call me Ishmael

@@ -1,0 +1,25 @@
+$ cargo run
+   Compiling ownership v0.1.0 (<work>/chapter10)
+warning: unused variable: `word`
+  --> src/main.rs:19:9
+   |
+19 |     let word = first_word(&my_string[..]);
+   |         ^^^^ help: if this is intentional, prefix it with an underscore: `_word`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `word`
+  --> src/main.rs:24:9
+   |
+24 |     let word = first_word(&my_string_literal[..]);
+   |         ^^^^ help: if this is intentional, prefix it with an underscore: `_word`
+
+warning: unused variable: `word`
+  --> src/main.rs:28:9
+   |
+28 |     let word = first_word(my_string_literal);
+   |         ^^^^ help: if this is intentional, prefix it with an underscore: `_word`
+
+warning: `ownership` (bin "ownership") generated 3 warnings (run `cargo fix --bin "ownership" -p ownership` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/ownership`
