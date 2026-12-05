@@ -1,0 +1,13 @@
+[
+  ["SHIRT", "book", "listings/ch13-functional-features/listing-13-01/src/main.rs", 1, 32, "Listing 13-1  src/main.rs"],
+  ["L1302", "book", "listings/ch13-functional-features/listing-13-02/src/main.rs", 6, 10, "Listing 13-2  src/main.rs（一部）"],
+  ["V1V4", "book", "src/ch13-01-closures.md", 132, 135, "関数と、クロージャの書き方 3 通り"],
+  ["L1303", "book", "listings/ch13-functional-features/listing-13-03/src/main.rs", 1, 8, "Listing 13-3  src/main.rs"],
+  ["L1304", "book", "listings/ch13-functional-features/listing-13-04/src/main.rs", 1, 10, "Listing 13-4  src/main.rs"],
+  ["L1305", "book", "listings/ch13-functional-features/listing-13-05/src/main.rs", 1, 9, "Listing 13-5  src/main.rs"],
+  ["L1306", "book", "listings/ch13-functional-features/listing-13-06/src/main.rs", 1, 10, "Listing 13-6  src/main.rs"],
+  ["UNWRAP", "book", "src/ch13-01-closures.md", 310, 320, "標準ライブラリの unwrap_or_else"],
+  ["L1307", "book", "listings/ch13-functional-features/listing-13-07/src/main.rs", 1, 16, "Listing 13-7  src/main.rs"],
+  ["L1308", "book", "listings/ch13-functional-features/listing-13-08/src/main.rs", 1, 22, "Listing 13-8  src/main.rs"],
+  ["L1309", "book", "listings/ch13-functional-features/listing-13-09/src/main.rs", 1, 20, "Listing 13-9  src/main.rs"]
+]

@@ -46,4 +46,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep38: { no: 38, title: 'テスト\n駆動開発', glyph: 'TDD', tags: ['#[test]', 'lines', 'contains', 'push'] },
   ep39: { no: 39, title: '環境変数', glyph: 'env::var', tags: ['IGNORE_CASE', 'to_lowercase', 'is_ok'] },
   ep40: { no: 40, title: '標準エラー\nに出す', glyph: 'eprintln!', tags: ['stdout と stderr', '> output.txt', 'println!'] },
+  ep41: { no: 41, title: 'クロージャ', glyph: '|x|', tags: ['unwrap_or_else', 'move', 'FnOnce・FnMut・Fn'] },
 };

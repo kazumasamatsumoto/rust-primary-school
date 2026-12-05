@@ -1,0 +1,7 @@
+$ cargo run
+   Compiling closure-example v0.1.0 (<work>/closure-example)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running `target/debug/closure-example`
+Before defining closure: [1, 2, 3]
+From thread: [1, 2, 3]
+
