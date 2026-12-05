@@ -52,4 +52,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep44: { no: 44, title: 'ループ vs\nイテレータ', glyph: '0 cost', tags: ['ベンチマーク', 'ゼロコスト抽象化', 'ループの展開'] },
   ep45: { no: 45, title: 'リリース\nプロファイル', glyph: '--release', tags: ['dev と release', 'opt-level', '[profile.dev]'] },
   ep46: { no: 46, title: 'クレートを\n公開する', glyph: 'crates.io', tags: ['///', 'pub use', 'cargo publish', 'yank'] },
+  ep47: { no: 47, title: 'ワーク\nスペース', glyph: '[workspace]', tags: ['members', 'Cargo.lock は 1 つ', 'cargo run -p'] },
 };

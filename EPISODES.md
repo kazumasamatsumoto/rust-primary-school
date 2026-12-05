@@ -51,7 +51,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep44 | 13 | Performance in Loops vs. Iterators | ch13-04-performance.md | 済 | FzdE13zII3U | 4:04 | 2026-12-23 7:30 |
 | ep45 | 14 | Customizing Builds with Release Profiles | ch14-01-release-profiles.md | 済 | QuXOpd8Pd64 | 4:17 | 2026-12-23 19:30 |
 | ep46 | 14 | Publishing a Crate to Crates.io | ch14-02-publishing-to-crates-io.md | 済 | z7zXkyOvHxw | 4:56 | 2026-12-24 7:30 |
-| ep47 | 14 | Cargo Workspaces | ch14-03-cargo-workspaces.md | 未 | | | |
+| ep47 | 14 | Cargo Workspaces | ch14-03-cargo-workspaces.md | 作成済 | | | |
 | ep48 | 14 | Installing Binaries with cargo install | ch14-04-installing-binaries.md | 未 | | | |
 | ep49 | 14 | Extending Cargo with Custom Commands | ch14-05-extending-cargo.md | 未 | | | |
 | ep50 | 15 | Using Box<T> to Point to Data on the Heap | ch15-01-box.md | 未 | | | |

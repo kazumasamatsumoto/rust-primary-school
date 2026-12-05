@@ -1,0 +1,89 @@
+$ mkdir add
+
+$ cat Cargo.toml
+[workspace]
+resolver = "3"
+
+$ cargo new adder
+    Creating binary (application) `adder` package
+      Adding `adder` as member of workspace at `<work>/add`
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+$ cat Cargo.toml
+[workspace]
+resolver = "3"
+members = ["adder"]
+
+$ cargo build
+   Compiling adder v0.1.0 (<work>/add/adder)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+
+$ find . -name ".*" ! -name . -prune -o -path ./target -print -prune -o -print | sort
+.
+./Cargo.lock
+./Cargo.toml
+./adder
+./adder/Cargo.toml
+./adder/src
+./adder/src/main.rs
+./target
+
+$ cargo new add_one --lib
+    Creating library `add_one` package
+      Adding `add_one` as member of workspace at `<work>/add`
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+$ cat Cargo.toml
+[workspace]
+resolver = "3"
+members = ["add_one","adder"]
+
+$ find . -name ".*" ! -name . -prune -o -path ./target -print -prune -o -print | sort
+.
+./Cargo.lock
+./Cargo.toml
+./add_one
+./add_one/Cargo.toml
+./add_one/src
+./add_one/src/lib.rs
+./adder
+./adder/Cargo.toml
+./adder/src
+./adder/src/main.rs
+./target
+
+$ cat adder/src/main.rs
+fn main() {
+    let num = 10;
+    println!("Hello, world! {num} plus one is {}!", add_one::add_one(num));
+}
+
+$ cargo build
+   Compiling add_one v0.1.0 (<work>/add/add_one)
+   Compiling adder v0.1.0 (<work>/add/adder)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+
+$ cargo run -p adder
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/adder`
+Hello, world! 10 plus one is 11!
+
+$ cargo clean
+     Removed 72 files, 1.7MiB total
+
+$ cd adder && cargo build; cd ..
+   Compiling add_one v0.1.0 (<work>/add/add_one)
+   Compiling adder v0.1.0 (<work>/add/adder)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+
+$ ls adder
+Cargo.toml
+src
+
+$ ls
+Cargo.lock
+Cargo.toml
+add_one
+adder
+target
+

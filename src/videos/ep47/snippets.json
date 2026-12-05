@@ -1,0 +1,9 @@
+[
+  ["WSTOML", "book", "listings/ch14-more-about-cargo/no-listing-01-workspace/add/Cargo.toml", 1, 2, "Cargo.toml"],
+  ["ADDONE", "book", "listings/ch14-more-about-cargo/no-listing-02-workspace-with-two-crates/add/add_one/src/lib.rs", 1, 3, "add_one/src/lib.rs"],
+  ["PATHDEP", "book", "listings/ch14-more-about-cargo/no-listing-02-workspace-with-two-crates/add/adder/Cargo.toml", 6, 7, "adder/Cargo.toml"],
+  ["MAIN", "book", "listings/ch14-more-about-cargo/listing-14-07/add/adder/src/main.rs", 1, 4, "adder/src/main.rs（Listing 14-7）"],
+  ["RANDDEP", "book", "listings/ch14-more-about-cargo/no-listing-03-workspace-with-external-dependency/add/add_one/Cargo.toml", 6, 7, "add_one/Cargo.toml"],
+  ["USERAND", "book", "listings/ch14-more-about-cargo/output-only-03-use-rand/add/adder/src/main.rs", 1, 2, "adder/src/main.rs"],
+  ["TEST", "book", "listings/ch14-more-about-cargo/no-listing-04-workspace-with-tests/add/add_one/src/lib.rs", 1, 13, "add_one/src/lib.rs"]
+]
