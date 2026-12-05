@@ -1,0 +1,15 @@
+$ cargo new my-project
+    Creating binary (application) `my-project` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+$ ls my-project
+Cargo.toml
+src
+$ ls my-project/src
+main.rs
+$ cat my-project/Cargo.toml
+[package]
+name = "my-project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling my-project v0.1.0 (<work>/my-project)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.89s
+     Running `target/debug/my-project`
+Hello, world!
