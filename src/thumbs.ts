@@ -32,4 +32,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep24: { no: 24, title: '文字列', glyph: 'String', tags: ['push_str', 'format!', 'UTF-8', 'chars'] },
   ep25: { no: 25, title: 'ハッシュ\nマップ', glyph: 'entry', tags: ['insert', 'get', 'or_insert', '上書き'] },
   ep26: { no: 26, title: 'パニック', glyph: 'panic!', tags: ['巻き戻し', 'abort', 'RUST_BACKTRACE'] },
+  ep27: { no: 27, title: '立て直せる\nエラー', glyph: 'Result', tags: ['match', 'unwrap と expect', '? 演算子'] },
 };

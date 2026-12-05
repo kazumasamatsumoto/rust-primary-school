@@ -31,7 +31,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep24 | 8 | Storing UTF-8 Encoded Text with Strings | ch08-02-strings.md | 済 | Wz5z3CWSPHQ | 4:43 | 2026-12-13 7:30 |
 | ep25 | 8 | Storing Keys with Associated Values in Hash Maps | ch08-03-hash-maps.md | 済 | 962_JwEOPuU | 4:15 | 2026-12-13 19:30 |
 | ep26 | 9 | Unrecoverable Errors with panic! | ch09-01-unrecoverable-errors-with-panic.md | 済 | qzBEyw2_C20 | 4:54 | 2026-12-14 7:30 |
-| ep27 | 9 | Recoverable Errors with Result | ch09-02-recoverable-errors-with-result.md | 未 | | | |
+| ep27 | 9 | Recoverable Errors with Result | ch09-02-recoverable-errors-with-result.md | 作成済 | | | |
 | ep28 | 9 | To panic! or Not to panic! | ch09-03-to-panic-or-not-to-panic.md | 未 | | | |
 | ep29 | 10 | Generic Data Types | ch10-01-syntax.md | 未 | | | |
 | ep30 | 10 | Defining Shared Behavior with Traits | ch10-02-traits.md | 未 | | | |

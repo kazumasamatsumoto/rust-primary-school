@@ -1,0 +1,16 @@
+[
+  ["RESULT", "book", "src/ch09-02-recoverable-errors-with-result.md", 14, 17, "Result の定義（本文）"],
+  ["L903", "book", "listings/ch09-error-handling/listing-09-03/src/main.rs", 1, 5, "Listing 9-3  src/main.rs"],
+  ["L904", "book", "listings/ch09-error-handling/listing-09-04/src/main.rs", 1, 10, "Listing 9-4  src/main.rs"],
+  ["L905", "book", "listings/ch09-error-handling/listing-09-05/src/main.rs", 7, 18, "Listing 9-5  src/main.rs（一部）"],
+  ["UNWRAP", "book", "listings/ch09-error-handling/no-listing-04-unwrap/src/main.rs", 1, 5, "src/main.rs（unwrap）"],
+  ["EXPECT", "book", "listings/ch09-error-handling/no-listing-05-expect/src/main.rs", 1, 6, "src/main.rs（expect）"],
+  ["L906", "book", "listings/ch09-error-handling/listing-09-06/src/main.rs", 5, 18, "Listing 9-6  src/main.rs（一部）"],
+  ["L907", "book", "listings/ch09-error-handling/listing-09-07/src/main.rs", 5, 10, "Listing 9-7  src/main.rs（一部）"],
+  ["L907MAIN", "book", "listings/ch09-error-handling/listing-09-07/src/main.rs", 13, 15, "Listing 9-7  src/main.rs の main"],
+  ["L908", "book", "listings/ch09-error-handling/listing-09-08/src/main.rs", 5, 11, "Listing 9-8（一部）"],
+  ["L909", "book", "listings/ch09-error-handling/listing-09-09/src/main.rs", 5, 7, "Listing 9-9（一部）"],
+  ["L910", "book", "listings/ch09-error-handling/listing-09-10/src/main.rs", 1, 5, "Listing 9-10  src/main.rs"],
+  ["L911", "book", "listings/ch09-error-handling/listing-09-11/src/main.rs", 2, 4, "Listing 9-11（一部）"],
+  ["L912", "book", "listings/ch09-error-handling/listing-09-12/src/main.rs", 1, 8, "Listing 9-12  src/main.rs"]
+]

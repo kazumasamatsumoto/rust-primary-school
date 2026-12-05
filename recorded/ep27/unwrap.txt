@@ -1,0 +1,17 @@
+$ cargo run
+   Compiling error-handling v0.1.0 (<work>/error-handling)
+warning: unused variable: `greeting_file`
+ --> src/main.rs:4:9
+  |
+4 |     let greeting_file = File::open("hello.txt").unwrap();
+  |         ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_greeting_file`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `error-handling` (bin "error-handling") generated 1 warning (run `cargo fix --bin "error-handling" -p error-handling` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running `target/debug/error-handling`
+
+thread 'main' (534999364) panicked at src/main.rs:4:49:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

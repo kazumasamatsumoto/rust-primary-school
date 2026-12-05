@@ -1,0 +1,4 @@
+$ cargo run
+   Compiling error-handling v0.1.0 (<work>/error-handling)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running `target/debug/error-handling`
