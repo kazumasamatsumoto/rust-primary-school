@@ -1,0 +1,42 @@
+$ cargo build
+   Compiling minigrep v0.1.0 (<work>/minigrep)
+error[E0599]: no method named `len` found for type parameter `impl Iterator<Item = String>` in the current scope
+    --> src/main.rs:33:17
+     |
+  29 |         mut args: impl Iterator<Item = String>,
+     |                   ---------------------------- method `len` not found for this type parameter
+...
+  33 |         if args.len() < 3 {
+     |                 ^^^
+     |
+     = help: items from traits can only be used if the type parameter is bounded by the trait
+help: there is a method `le` with a similar name, but with different arguments
+    --> ~/.rustup/toolchains/stable-aarch64-apple-darwin/lib/rustlib/src/rust/library/core/src/iter/traits/iterator.rs:3983:5
+     |
+3983 | /     fn le<I>(self, other: I) -> bool
+3984 | |     where
+3985 | |         I: IntoIterator,
+3986 | |         Self::Item: PartialOrd<I::Item>,
+3987 | |         Self: Sized,
+     | |____________________^
+help: the following trait defines an item `len`, perhaps you need to restrict type parameter `impl Iterator<Item = String>` with it:
+     |
+  29 |         mut args: impl Iterator<Item = String> + ExactSizeIterator,
+     |                                                +++++++++++++++++++
+
+error[E0608]: cannot index into a value of type `impl Iterator<Item = String>`
+  --> src/main.rs:37:25
+   |
+37 |         let query = args[1].clone();
+   |                         ^^^
+
+error[E0608]: cannot index into a value of type `impl Iterator<Item = String>`
+  --> src/main.rs:38:29
+   |
+38 |         let file_path = args[2].clone();
+   |                             ^^^
+
+Some errors have detailed explanations: E0599, E0608.
+For more information about an error, try `rustc --explain E0599`.
+error: could not compile `minigrep` (bin "minigrep") due to 3 previous errors
+

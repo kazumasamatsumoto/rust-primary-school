@@ -1,0 +1,17 @@
+$ cargo run -- to poem.txt
+   Compiling minigrep v0.1.0 (<work>/minigrep)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.17s
+     Running `target/debug/minigrep to poem.txt`
+Are you nobody, too?
+How dreary to be somebody!
+
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/minigrep`
+Problem parsing arguments: Didn't get a query string
+
+$ cargo run -- to
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/minigrep to`
+Problem parsing arguments: Didn't get a file path
+

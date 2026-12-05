@@ -48,4 +48,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep40: { no: 40, title: '標準エラー\nに出す', glyph: 'eprintln!', tags: ['stdout と stderr', '> output.txt', 'println!'] },
   ep41: { no: 41, title: 'クロージャ', glyph: '|x|', tags: ['unwrap_or_else', 'move', 'FnOnce・FnMut・Fn'] },
   ep42: { no: 42, title: 'イテレータ', glyph: 'next()', tags: ['Some と None', 'sum・collect', 'map・filter'] },
+  ep43: { no: 43, title: 'minigrep を\nイテレータで', glyph: 'args.next()', tags: ['clone を消す', 'impl Iterator', 'filter'] },
 };
