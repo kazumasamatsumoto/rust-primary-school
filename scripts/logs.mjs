@@ -10,7 +10,7 @@ const out = {};
 for (const f of readdirSync(`recorded/${name}`).filter((f) => f.endsWith('.txt')).sort()) {
   const text = readFileSync(`recorded/${name}/${f}`, 'utf8');
   // 個人のパスが記録に残っていたら止める（<work> に置き換えてから録り直す）
-  if (/\/Users\/|\/private\/tmp|scratchpad|@[\w.-]+\.\w+/.test(text)) throw new Error(`${f} に個人のパスかメールアドレスが残っている`);
+  if (/\/Users\/|\/private\/tmp|\/var\/folders|scratchpad|@[\w.-]+\.[A-Za-z]{2,}/.test(text)) throw new Error(`${f} に個人のパスかメールアドレスが残っている`);
   const blocks = [];
   for (const l of text.split('\n').map((l) => l.replace(/\s+$/, ''))) {
     if (l.startsWith('$ ')) blocks.push([l]);

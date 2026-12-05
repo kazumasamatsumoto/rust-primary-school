@@ -1,0 +1,48 @@
+$ cat src/main.rs
+use art::kinds::PrimaryColor;
+use art::utils::mix;
+
+fn main() {
+    let red = PrimaryColor::Red;
+    let yellow = PrimaryColor::Yellow;
+    mix(red, yellow);
+}
+
+$ cargo build
+   Compiling art v0.1.0 (<work>/art_long)
+warning: unused variable: `c1`
+  --> src/lib.rs:30:16
+   |
+30 |     pub fn mix(c1: PrimaryColor, c2: PrimaryColor) -> SecondaryColor {
+   |                ^^ help: if this is intentional, prefix it with an underscore: `_c1`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `c2`
+  --> src/lib.rs:30:34
+   |
+30 |     pub fn mix(c1: PrimaryColor, c2: PrimaryColor) -> SecondaryColor {
+   |                                  ^^ help: if this is intentional, prefix it with an underscore: `_c2`
+
+warning: `art` (lib) generated 2 warnings (run `cargo fix --lib -p art` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+
+$ cargo build
+   Compiling art v0.1.0 (<work>/art_short)
+warning: unused variable: `c1`
+  --> src/lib.rs:30:16
+   |
+30 |     pub fn mix(c1: PrimaryColor, c2: PrimaryColor) -> SecondaryColor {
+   |                ^^ help: if this is intentional, prefix it with an underscore: `_c1`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `c2`
+  --> src/lib.rs:30:34
+   |
+30 |     pub fn mix(c1: PrimaryColor, c2: PrimaryColor) -> SecondaryColor {
+   |                                  ^^ help: if this is intentional, prefix it with an underscore: `_c2`
+
+warning: `art` (lib) generated 2 warnings (run `cargo fix --lib -p art` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+

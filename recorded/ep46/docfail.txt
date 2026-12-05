@@ -1,0 +1,42 @@
+$ sed -n 11,13p src/lib.rs
+pub fn add_one(x: i32) -> i32 {
+    x + 2
+}
+
+$ cargo test
+   Compiling my_crate v0.1.0 (<work>/my_crate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running unittests src/lib.rs (target/debug/build/my_crate/cb21f4581ef4f60e/out/my_crate-cb21f4581ef4f60e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests my_crate
+
+running 1 test
+test src/lib.rs - add_one (line 5) ... FAILED
+
+failures:
+
+---- src/lib.rs - add_one (line 5) stdout ----
+Test executable failed (exit status: 101).
+
+stderr:
+
+thread 'main' (538387631) panicked at <tmp>/rustdoctestRYIciU/doctest_bundle_2024.rs:9:1:
+assertion `left == right` failed
+  left: 6
+ right: 7
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+
+failures:
+    src/lib.rs - add_one (line 5)
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+all doctests ran in 0.48s; merged doctests compilation took 0.11s
+error: doctest failed, to rerun pass `--doc`
+

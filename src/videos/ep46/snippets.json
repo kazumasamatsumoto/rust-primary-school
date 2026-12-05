@@ -1,0 +1,10 @@
+[
+  ["DOC", "book", "listings/ch14-more-about-cargo/listing-14-01/src/lib.rs", 1, 13, "src/lib.rs（Listing 14-1）"],
+  ["CRATEDOC", "book", "listings/ch14-more-about-cargo/listing-14-02/src/lib.rs", 2, 7, "src/lib.rs（Listing 14-2）"],
+  ["OLDUSE", "book", "listings/ch14-more-about-cargo/listing-14-04/src/main.rs", 1, 2, "src/main.rs（Listing 14-4）"],
+  ["PUBUSE", "book", "listings/ch14-more-about-cargo/listing-14-05/src/lib.rs", 6, 8, "src/lib.rs（Listing 14-5）"],
+  ["NEWUSE", "book", "listings/ch14-more-about-cargo/listing-14-06/src/main.rs", 2, 3, "src/main.rs（Listing 14-6）"],
+  ["META", "book", "src/ch14-02-publishing-to-crates-io.md", 369, 376, "Cargo.toml"],
+  ["YANK", "book", "src/ch14-02-publishing-to-crates-io.md", 463, 465, "本の例（Terminal）"],
+  ["UNYANK", "book", "src/ch14-02-publishing-to-crates-io.md", 472, 474, "本の例（Terminal）"]
+]

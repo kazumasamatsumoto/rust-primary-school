@@ -1,0 +1,46 @@
+$ cat Cargo.toml
+[package]
+name = "guessing_game"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+$ cargo publish --dry-run
+    Updating crates.io index
+warning: crate guessing_game@0.1.0 already exists on crates.io index
+warning: manifest has no description, license, license-file, documentation, homepage or repository
+  |
+  = note: see https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info
+   Packaging guessing_game v0.1.0 (<work>/guessing_game)
+    Packaged 6 files, 1.1KiB (859B compressed)
+   Verifying guessing_game v0.1.0 (<work>/guessing_game)
+   Compiling guessing_game v0.1.0 (<work>/guessing_game/target/package/guessing_game-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.75s
+   Uploading guessing_game v0.1.0 (<work>/guessing_game)
+warning: aborting upload due to dry run
+
+$ cat Cargo.toml
+[package]
+name = "guessing_game"
+version = "0.1.0"
+edition = "2024"
+description = "A fun game where you guess what number the computer has chosen."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+
+$ cargo publish --dry-run
+    Updating crates.io index
+warning: crate guessing_game@0.1.0 already exists on crates.io index
+warning: manifest has no documentation, homepage or repository
+  |
+  = note: see https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info
+   Packaging guessing_game v0.1.0 (<work>/guessing_game)
+    Packaged 6 files, 1.3KiB (932B compressed)
+   Verifying guessing_game v0.1.0 (<work>/guessing_game)
+   Compiling guessing_game v0.1.0 (<work>/guessing_game/target/package/guessing_game-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+   Uploading guessing_game v0.1.0 (<work>/guessing_game)
+warning: aborting upload due to dry run
+
