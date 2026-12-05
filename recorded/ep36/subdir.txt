@@ -1,0 +1,10 @@
+$ cd src
+$ cargo run -- the poem.txt
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `<work>/minigrep/target/debug/minigrep the poem.txt`
+Searching for the
+In file poem.txt
+
+thread 'main' (535803954) panicked at src/main.rs:18:10:
+Should have been able to read the file: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

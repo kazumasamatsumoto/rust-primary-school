@@ -40,7 +40,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep33 | 11 | Controlling How Tests Are Run | ch11-02-running-tests.md | 済 | -W8_oepcROQ | 4:15 | 2026-12-17 19:30 |
 | ep34 | 11 | Test Organization | ch11-03-test-organization.md | 済 | 7foiPpeXzs8 | 4:54 | 2026-12-18 7:30 |
 | ep35 | 12 | Accepting Command Line Arguments | ch12-01-accepting-command-line-arguments.md | 済 | nCUa0nsVljI | 4:18 | 2026-12-18 19:30 |
-| ep36 | 12 | Reading a File | ch12-02-reading-a-file.md | 未 | | | |
+| ep36 | 12 | Reading a File | ch12-02-reading-a-file.md | 作成済 | | | |
 | ep37 | 12 | Refactoring to Improve Modularity and Error Handling | ch12-03-improving-error-handling-and-modularity.md | 未 | | | |
 | ep38 | 12 | Adding Functionality with Test Driven Development | ch12-04-testing-the-librarys-functionality.md | 未 | | | |
 | ep39 | 12 | Working with Environment Variables | ch12-05-working-with-environment-variables.md | 未 | | | |
