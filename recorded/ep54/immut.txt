@@ -1,0 +1,24 @@
+$ cargo run
+   Compiling borrowing v0.1.0 (<work>/borrowing)
+error[E0596]: cannot borrow `x` as mutable, as it is not declared as mutable
+ --> src/main.rs:3:13
+  |
+3 |     let y = &mut x;
+  |             ^^^^^^ cannot borrow as mutable
+  |
+help: consider changing this to be mutable
+  |
+2 |     let mut x = 5;
+  |         +++
+
+warning: unused variable: `y`
+ --> src/main.rs:3:9
+  |
+3 |     let y = &mut x;
+  |         ^ help: if this is intentional, prefix it with an underscore: `_y`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+For more information about this error, try `rustc --explain E0596`.
+warning: `borrowing` (bin "borrowing") generated 1 warning
+error: could not compile `borrowing` (bin "borrowing") due to 1 previous error; 1 warning emitted
