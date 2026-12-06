@@ -60,7 +60,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep53 | 15 | Rc<T>, the Reference Counted Smart Pointer | ch15-04-rc.md | 済 | 0qyUHzNZ8FU | 4:44 | 2026-12-27 19:30 |
 | ep54 | 15 | RefCell<T> and the Interior Mutability Pattern | ch15-05-interior-mutability.md | 済 | 2FwFcPLFhx0 | 4:57 | 2026-12-28 7:30 |
 | ep55 | 15 | Reference Cycles Can Leak Memory | ch15-06-reference-cycles.md | 済 | FBbDrlVqITo | 4:32 | 2026-12-28 19:30 |
-| ep56 | 16 | Using Threads to Run Code Simultaneously | ch16-01-threads.md | 作成済 | | | |
+| ep56 | 16 | Using Threads to Run Code Simultaneously | ch16-01-threads.md | 済 | mdXUt3WY_nQ | 4:16 | 2026-12-29 7:30 |
 | ep57 | 16 | Transfer Data Between Threads with Message Passing | ch16-02-message-passing.md | 未 | | | |
 | ep58 | 16 | Shared-State Concurrency | ch16-03-shared-state.md | 未 | | | |
 | ep59 | 16 | Extensible Concurrency with Send and Sync | ch16-04-extensible-concurrency-sync-and-send.md | 未 | | | |
