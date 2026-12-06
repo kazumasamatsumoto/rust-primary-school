@@ -1,0 +1,20 @@
+$ cargo build
+   Compiling unpin-check v0.1.0 (<work>/unpin-check)
+error[E0277]: `{async block@src/main.rs:7:15: 7:20}` cannot be unpinned
+  --> src/main.rs:10:17
+   |
+10 |     needs_unpin(&fut);
+   |     ----------- ^^^^ the trait `Unpin` is not implemented for `{async block@src/main.rs:7:15: 7:20}`
+   |     |
+   |     required by a bound introduced by this call
+   |
+   = note: consider using the `pin!` macro
+           consider using `Box::pin` if you need to access the pinned value outside of the current scope
+note: required by a bound in `needs_unpin`
+  --> src/main.rs:1:19
+   |
+ 1 | fn needs_unpin<T: Unpin>(_value: &T) {}
+   |                   ^^^^^ required by this bound in `needs_unpin`
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `unpin-check` (bin "unpin-check") due to 1 previous error

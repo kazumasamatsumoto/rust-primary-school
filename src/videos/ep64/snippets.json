@@ -1,0 +1,11 @@
+[
+  ["FUTURE", "book", "src/ch17-05-traits-for-async.md", 29, 33, "Future トレイトの定義（本文 17.5）"],
+  ["POLL", "book", "src/ch17-05-traits-for-async.md", 47, 50, "Poll の定義（本文 17.5）"],
+  ["L1723", "book", "listings/ch17-async-await/listing-17-23/src/main.rs", 48, 51, "Listing 17-23  src/main.rs（一部・まだコンパイルできない）"],
+  ["L1724PIN", "book", "listings/ch17-async-await/listing-17-24/src/main.rs", 17, 17, "Listing 17-24  src/main.rs（一部）"],
+  ["L1724VEC", "book", "listings/ch17-async-await/listing-17-24/src/main.rs", 62, 63, "Listing 17-24  src/main.rs（一部）"],
+  ["STREAM", "book", "src/ch17-05-traits-for-async.md", 462, 469, "Stream トレイトの形（本文 17.5）"],
+  ["STREAMEXT", "book", "listings/ch17-async-await/no-listing-stream-ext/src/lib.rs", 13, 19, "StreamExt の next（本文 17.5）"],
+  ["UNPIN", "recorded", "ep64/unpin.rs", 1, 11, "手元で試した  src/main.rs（Unpin かどうかを確かめる）"],
+  ["BOXPIN", "recorded", "ep64/boxpin.rs", 43, 44, "手元で試した  src/main.rs（一部・pin! の代わりに Box::pin）"]
+]

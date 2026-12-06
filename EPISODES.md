@@ -68,7 +68,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep61 | 17 | Applying Concurrency with Async | ch17-02-concurrency-with-async.md | 済 | sAP_7EE5tBY | 4:52 | 2026-12-31 19:30 |
 | ep62 | 17 | Working With Any Number of Futures | ch17-03-more-futures.md | 済 | cBFX8ZE7tSc | 4:56 | 2027-01-01 7:30 |
 | ep63 | 17 | Streams: Futures in Sequence | ch17-04-streams.md | 済 | x_kebcUGDMY | 4:37 | 2027-01-01 19:30 |
-| ep64 | 17 | A Closer Look at the Traits for Async | ch17-05-traits-for-async.md | 未 | | | |
+| ep64 | 17 | A Closer Look at the Traits for Async | ch17-05-traits-for-async.md | 作成済 | | | |
 | ep65 | 17 | Futures, Tasks, and Threads | ch17-06-futures-tasks-threads.md | 未 | | | |
 | ep66 | 18 | Characteristics of Object-Oriented Languages | ch18-01-what-is-oo.md | 未 | | | |
 | ep67 | 18 | Using Trait Objects to Abstract over Shared Behavior | ch18-02-trait-objects.md | 未 | | | |
