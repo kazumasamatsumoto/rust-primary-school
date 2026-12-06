@@ -74,4 +74,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep66: { no: 66, title: 'Rust は\nオブジェクト指向？', glyph: 'pub', tags: ['データ + メソッド', 'カプセル化', '継承の代わり'] },
   ep67: { no: 67, title: '違う型を\n同じように扱う', glyph: 'dyn Draw', tags: ['Box<dyn Draw>', 'E0277', '動的ディスパッチ'] },
   ep68: { no: 68, title: 'ステート\nパターン', glyph: 'State', tags: ['下書き → 公開', 'take()', '状態を型に'] },
+  ep69: { no: 69, title: 'パターンが\n使える場所', glyph: 'let (x, y)', tags: ['match・let', 'if let・while let', 'for・引数'] },
 };

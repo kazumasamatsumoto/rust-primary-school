@@ -1,0 +1,7 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l04)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+     Running `target/debug/patterns`
+1
+2
+3

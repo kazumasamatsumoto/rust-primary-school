@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l03)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/patterns`
+Using purple as the background color
