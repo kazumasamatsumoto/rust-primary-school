@@ -1,0 +1,12 @@
+[
+  ["L1801", "book", "listings/ch18-oop/listing-18-01/src/lib.rs", 1, 4, "Listing 18-1  src/lib.rs"],
+  ["L1802A", "book", "listings/ch18-oop/listing-18-02/src/lib.rs", 7, 22, "Listing 18-2  src/lib.rs（前半）"],
+  ["L1802B", "book", "listings/ch18-oop/listing-18-02/src/lib.rs", 24, 32, "Listing 18-2  src/lib.rs（後半）"],
+  ["OUTSIDE", "recorded", "ep66/outside.rs", 1, 8, "手元で試した  src/main.rs（外から作る）"],
+  ["NEWFN", "recorded", "ep66/newlib.rs", 6, 12, "手元で試した  src/lib.rs（一部・new を足した）"],
+  ["USE", "recorded", "ep66/use.rs", 3, 13, "手元で試した  src/main.rs（メソッドで使う）"],
+  ["REACH", "recorded", "ep66/reach.rs", 1, 8, "手元で試した  src/main.rs（list に直接 push）"],
+  ["L1014TRAIT", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-14/src/lib.rs", 2, 6, "Listing 10-14  src/lib.rs（デフォルト実装）"],
+  ["L1014NEWS", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-14/src/lib.rs", 16, 16, "Listing 10-14  src/lib.rs（そのまま使う）"],
+  ["L1014SOCIAL", "book", "listings/ch10-generic-types-traits-and-lifetimes/listing-10-14/src/lib.rs", 25, 29, "Listing 10-14  src/lib.rs（上書きする）"]
+]

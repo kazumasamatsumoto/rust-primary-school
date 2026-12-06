@@ -71,4 +71,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep63: { no: 63, title: '順に届く\nストリーム', glyph: 'StreamExt', tags: ['stream_from_iter', 'next().await', 'filter'] },
   ep64: { no: 64, title: 'async を\n支えるトレイト', glyph: 'Pin', tags: ['poll', 'pin!', 'Unpin', 'poll_next'] },
   ep65: { no: 65, title: 'スレッドか\nasync か', glyph: 'spawn_task', tags: ['OS とランタイム', 'CPU と I/O', '組み合わせる'] },
+  ep66: { no: 66, title: 'Rust は\nオブジェクト指向？', glyph: 'pub', tags: ['データ + メソッド', 'カプセル化', '継承の代わり'] },
 };

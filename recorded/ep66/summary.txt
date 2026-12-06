@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling summary v0.1.0 (<work>/summary)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running `target/debug/summary`
+(Read more...)
+horse_ebooks: of course, as you probably already know, people

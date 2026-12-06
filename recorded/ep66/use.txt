@@ -1,0 +1,7 @@
+$ cargo run
+   Compiling avg v0.1.0 (<work>/avg)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.28s
+     Running `target/debug/avg`
+average: 3
+removed: Some(6)
+average: 1.5
