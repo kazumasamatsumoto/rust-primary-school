@@ -1,0 +1,28 @@
+$ cargo build
+   Compiling nomove v0.1.0 (<work>/nomove)
+error[E0373]: closure may outlive the current function, but it borrows `tx`, which is owned by the current function
+  --> src/main.rs:6:19
+   |
+ 6 |     thread::spawn(|| {
+   |                   ^^ may outlive borrowed value `tx`
+ 7 |         for i in 1..11 {
+ 8 |             tx.send(i).unwrap();
+   |             -- `tx` is borrowed here
+   |
+note: function requires argument type to outlive `'static`
+  --> src/main.rs:6:5
+   |
+ 6 | /     thread::spawn(|| {
+ 7 | |         for i in 1..11 {
+ 8 | |             tx.send(i).unwrap();
+ 9 | |             thread::sleep(Duration::from_secs(1));
+10 | |         }
+11 | |     });
+   | |______^
+help: to force the closure to take ownership of `tx` (and any other referenced variables), use the `move` keyword
+   |
+ 6 |     thread::spawn(move || {
+   |                   ++++
+
+For more information about this error, try `rustc --explain E0373`.
+error: could not compile `nomove` (bin "nomove") due to 1 previous error

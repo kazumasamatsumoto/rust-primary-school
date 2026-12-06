@@ -1,0 +1,18 @@
+$ cargo run
+   Compiling which-thread v0.1.0 (<work>/which-thread)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.20s
+     Running `target/debug/which-thread`
+block_on: Some("main") ThreadId(1)
+task 1: Some("tokio-rt-worker") ThreadId(2)
+task 3: Some("tokio-rt-worker") ThreadId(2)
+task 2: Some("tokio-rt-worker") ThreadId(10)
+task 4: Some("tokio-rt-worker") ThreadId(2)
+
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/which-thread`
+block_on: Some("main") ThreadId(1)
+task 1: Some("tokio-rt-worker") ThreadId(11)
+task 2: Some("tokio-rt-worker") ThreadId(10)
+task 3: Some("tokio-rt-worker") ThreadId(11)
+task 4: Some("tokio-rt-worker") ThreadId(6)

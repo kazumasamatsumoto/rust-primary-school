@@ -1,0 +1,6 @@
+[
+  ["L1725THREAD", "book", "listings/ch17-async-await/listing-17-25/src/main.rs", 4, 14, "Listing 17-25  src/main.rs（前半）"],
+  ["L1725ASYNC", "book", "listings/ch17-async-await/listing-17-25/src/main.rs", 16, 20, "Listing 17-25  src/main.rs（後半）"],
+  ["NOMOVE", "recorded", "ep65/nomove.rs", 6, 11, "手元で試した  src/main.rs（一部・move を外した）"],
+  ["WHERE", "recorded", "ep65/where.rs", 4, 18, "手元で試した  src/main.rs（タスクがどのスレッドで動くか）"]
+]
