@@ -57,7 +57,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep50 | 15 | Using Box<T> to Point to Data on the Heap | ch15-01-box.md | 済 | 5gE3KoPFuTA | 4:35 | 2026-12-26 7:30 |
 | ep51 | 15 | Treating Smart Pointers Like Regular References | ch15-02-deref.md | 済 | hfhFOhqOmp0 | 4:53 | 2026-12-26 19:30 |
 | ep52 | 15 | Running Code on Cleanup with the Drop Trait | ch15-03-drop.md | 済 | OTyJyq2ilGk | 4:21 | 2026-12-27 7:30 |
-| ep53 | 15 | Rc<T>, the Reference Counted Smart Pointer | ch15-04-rc.md | 未 | | | |
+| ep53 | 15 | Rc<T>, the Reference Counted Smart Pointer | ch15-04-rc.md | 作成済 | | | |
 | ep54 | 15 | RefCell<T> and the Interior Mutability Pattern | ch15-05-interior-mutability.md | 未 | | | |
 | ep55 | 15 | Reference Cycles Can Leak Memory | ch15-06-reference-cycles.md | 未 | | | |
 | ep56 | 16 | Using Threads to Run Code Simultaneously | ch16-01-threads.md | 未 | | | |
