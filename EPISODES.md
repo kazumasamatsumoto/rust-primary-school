@@ -54,7 +54,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep47 | 14 | Cargo Workspaces | ch14-03-cargo-workspaces.md | 済 | -dMOGcRjbS0 | 4:30 | 2026-12-24 19:30 |
 | ep48 | 14 | Installing Binaries with cargo install | ch14-04-installing-binaries.md | 済 | zMMkODj3qcE | 4:44 | 2026-12-25 7:30 |
 | ep49 | 14 | Extending Cargo with Custom Commands | ch14-05-extending-cargo.md | 済 | QeZVCBmBk5Y | 4:40 | 2026-12-25 19:30 |
-| ep50 | 15 | Using Box<T> to Point to Data on the Heap | ch15-01-box.md | 作成済 | | | |
+| ep50 | 15 | Using Box<T> to Point to Data on the Heap | ch15-01-box.md | 済 | 5gE3KoPFuTA | 4:35 | 2026-12-26 7:30 |
 | ep51 | 15 | Treating Smart Pointers Like Regular References | ch15-02-deref.md | 未 | | | |
 | ep52 | 15 | Running Code on Cleanup with the Drop Trait | ch15-03-drop.md | 未 | | | |
 | ep53 | 15 | Rc<T>, the Reference Counted Smart Pointer | ch15-04-rc.md | 未 | | | |
