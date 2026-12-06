@@ -1,0 +1,6 @@
+$ cargo run -- "https://www.rust-lang.org"
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/hello-async 'https://www.rust-lang.org'`
+The title for https://www.rust-lang.org was 
+            Rust Programming Language
+        

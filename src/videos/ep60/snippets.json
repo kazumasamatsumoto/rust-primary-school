@@ -1,0 +1,11 @@
+[
+  ["L1701", "book", "listings/ch17-async-await/listing-17-01/src/main.rs", 8, 16, "Listing 17-1  src/main.rs"],
+  ["L1702", "book", "listings/ch17-async-await/listing-17-02/src/main.rs", 11, 11, "Listing 17-2  src/main.rs（一部）"],
+  ["DESUGAR", "book", "src/ch17-01-futures-and-syntax.md", 162, 172, "async fn page_title とほぼ同じ、async でない関数"],
+  ["L1703", "book", "listings/ch17-async-await/listing-17-03/src/main.rs", 6, 13, "Listing 17-3  src/main.rs（コンパイルできない）"],
+  ["L1704", "book", "listings/ch17-async-await/listing-17-04/src/main.rs", 6, 16, "Listing 17-4  src/main.rs"],
+  ["STATE", "book", "listings/ch17-async-await/no-listing-state-machine/src/lib.rs", 4, 8, "見えない状態機械のイメージ（本文の例）"],
+  ["L1705", "book", "listings/ch17-async-await/listing-17-05/src/main.rs", 4, 33, "Listing 17-5  src/main.rs"],
+  ["EITHER", "book", "src/ch17-01-futures-and-syntax.md", 373, 376, "trpl::Either の形（本文の例）"],
+  ["LAZY", "recorded", "ep60/lazy.rs", 5, 13, "src/main.rs（Listing 17-4 から await を外した。本文にはない）"]
+]

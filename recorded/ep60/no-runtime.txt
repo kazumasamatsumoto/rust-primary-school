@@ -1,0 +1,10 @@
+$ cargo build
+   Compiling hello-async v0.1.0 (<work>/hello-async)
+error[E0752]: `main` function is not allowed to be `async`
+ --> src/main.rs:6:1
+  |
+6 | async fn main() {
+  | ^^^^^^^^^^^^^^^ `main` function is not allowed to be `async`
+
+For more information about this error, try `rustc --explain E0752`.
+error: could not compile `hello-async` (bin "hello-async") due to 1 previous error

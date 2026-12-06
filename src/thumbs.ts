@@ -65,4 +65,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep57: { no: 57, title: 'スレッドの間で\nデータを送る', glyph: 'mpsc', tags: ['チャネル', 'send / recv', 'tx.clone'] },
   ep58: { no: 58, title: '状態を共有する\n並行処理', glyph: 'Mutex', tags: ['lock', 'MutexGuard', 'Arc<T>'] },
   ep59: { no: 59, title: 'Send と\nSync', glyph: 'marker', tags: ['Rc<T> は送れない', '&T が Send', 'unsafe'] },
+  ep60: { no: 60, title: 'Future と\nasync', glyph: '.await', tags: ['Future は怠け者', 'block_on', 'select'] },
 };

@@ -1,0 +1,5 @@
+$ cargo run -- "https://www.rust-lang.org" "https://doc.rust-lang.org"
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/hello-async 'https://www.rust-lang.org' 'https://doc.rust-lang.org'`
+https://doc.rust-lang.org returned first
+Its page title was: 'Rust Documentation'
