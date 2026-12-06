@@ -67,4 +67,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep59: { no: 59, title: 'Send と\nSync', glyph: 'marker', tags: ['Rc<T> は送れない', '&T が Send', 'unsafe'] },
   ep60: { no: 60, title: 'Future と\nasync', glyph: '.await', tags: ['Future は怠け者', 'block_on', 'select'] },
   ep61: { no: 61, title: 'async で\n並行処理', glyph: 'join', tags: ['spawn_task', 'channel', 'async move'] },
+  ep62: { no: 62, title: 'いくつもの\nFuture', glyph: 'yield_now', tags: ['await でゆずる', 'starving', 'timeout'] },
 };

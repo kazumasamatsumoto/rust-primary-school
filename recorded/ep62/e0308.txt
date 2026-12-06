@@ -1,0 +1,16 @@
+$ cargo build
+   Compiling hello-async v0.1.0 (<work>/hello-async)
+error[E0308]: mismatched types
+  --> src/main.rs:25:34
+   |
+25 |   ) -> Result<F::Output, Duration> {
+   |  __________________________________^
+26 | |     // Here is where our implementation will go!
+27 | | }
+   | |_^ expected `Result<<F as Future>::Output, Duration>`, found `()`
+   |
+   = note:   expected enum `Result<<F as Future>::Output, Duration>`
+           found unit type `()`
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `hello-async` (bin "hello-async") due to 1 previous error

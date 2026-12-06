@@ -1,0 +1,9 @@
+$ cargo run -q
+sleep(1ns) x 1000: 1261.4 ms
+yield_now() x 1000: 0.255 ms
+$ cargo run -q
+sleep(1ns) x 1000: 1244.1 ms
+yield_now() x 1000: 0.592 ms
+$ cargo run -q
+sleep(1ns) x 1000: 1253.3 ms
+yield_now() x 1000: 0.221 ms

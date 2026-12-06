@@ -66,7 +66,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep59 | 16 | Extensible Concurrency with Send and Sync | ch16-04-extensible-concurrency-sync-and-send.md | 済 | W4KJJPxZdxk | 4:58 | 2026-12-30 19:30 |
 | ep60 | 17 | Futures and the Async Syntax | ch17-01-futures-and-syntax.md | 済 | 0lexFLzcspA | 4:53 | 2026-12-31 7:30 |
 | ep61 | 17 | Applying Concurrency with Async | ch17-02-concurrency-with-async.md | 済 | sAP_7EE5tBY | 4:52 | 2026-12-31 19:30 |
-| ep62 | 17 | Working With Any Number of Futures | ch17-03-more-futures.md | 未 | | | |
+| ep62 | 17 | Working With Any Number of Futures | ch17-03-more-futures.md | 作成済 | | | |
 | ep63 | 17 | Streams: Futures in Sequence | ch17-04-streams.md | 未 | | | |
 | ep64 | 17 | A Closer Look at the Traits for Async | ch17-05-traits-for-async.md | 未 | | | |
 | ep65 | 17 | Futures, Tasks, and Threads | ch17-06-futures-tasks-threads.md | 未 | | | |

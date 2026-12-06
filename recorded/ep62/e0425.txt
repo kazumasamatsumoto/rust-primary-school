@@ -1,0 +1,10 @@
+$ cargo build
+   Compiling hello-async v0.1.0 (<work>/hello-async)
+error[E0425]: cannot find function `timeout` in this scope
+  --> src/main.rs:13:15
+   |
+13 |         match timeout(slow, Duration::from_secs(2)).await {
+   |               ^^^^^^^ not found in this scope
+
+For more information about this error, try `rustc --explain E0425`.
+error: could not compile `hello-async` (bin "hello-async") due to 1 previous error
