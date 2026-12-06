@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling shared-state v0.1.0 (<work>/shared-state)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/shared-state`
+m = Mutex { data: 6, poisoned: false, .. }

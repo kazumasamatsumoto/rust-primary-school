@@ -63,4 +63,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep55: { no: 55, title: '参照の循環と\nメモリリーク', glyph: 'Weak<T>', tags: ['指し合う Rc', 'Rc::downgrade', 'upgrade'] },
   ep56: { no: 56, title: 'スレッドで\n同時に動かす', glyph: 'spawn', tags: ['thread::spawn', 'join', 'move'] },
   ep57: { no: 57, title: 'スレッドの間で\nデータを送る', glyph: 'mpsc', tags: ['チャネル', 'send / recv', 'tx.clone'] },
+  ep58: { no: 58, title: '状態を共有する\n並行処理', glyph: 'Mutex', tags: ['lock', 'MutexGuard', 'Arc<T>'] },
 };

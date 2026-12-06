@@ -62,7 +62,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep55 | 15 | Reference Cycles Can Leak Memory | ch15-06-reference-cycles.md | 済 | FBbDrlVqITo | 4:32 | 2026-12-28 19:30 |
 | ep56 | 16 | Using Threads to Run Code Simultaneously | ch16-01-threads.md | 済 | mdXUt3WY_nQ | 4:16 | 2026-12-29 7:30 |
 | ep57 | 16 | Transfer Data Between Threads with Message Passing | ch16-02-message-passing.md | 済 | DC0WpXFqVNw | 4:31 | 2026-12-29 19:30 |
-| ep58 | 16 | Shared-State Concurrency | ch16-03-shared-state.md | 未 | | | |
+| ep58 | 16 | Shared-State Concurrency | ch16-03-shared-state.md | 作成済 | | | |
 | ep59 | 16 | Extensible Concurrency with Send and Sync | ch16-04-extensible-concurrency-sync-and-send.md | 未 | | | |
 | ep60 | 17 | Futures and the Async Syntax | ch17-01-futures-and-syntax.md | 未 | | | |
 | ep61 | 17 | Applying Concurrency with Async | ch17-02-concurrency-with-async.md | 未 | | | |
