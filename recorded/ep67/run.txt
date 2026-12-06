@@ -1,0 +1,19 @@
+$ cargo run
+   Compiling gui v0.1.0 (<work>/gui)
+warning: fields `width`, `height`, and `options` are never read
+ --> src/main.rs:4:5
+  |
+3 | struct SelectBox {
+  |        --------- fields in this struct
+4 |     width: u32,
+  |     ^^^^^
+5 |     height: u32,
+  |     ^^^^^^
+6 |     options: Vec<String>,
+  |     ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `gui` (bin "gui") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.65s
+     Running `target/debug/gui`

@@ -1,0 +1,13 @@
+[
+  ["L1803", "book", "listings/ch18-oop/listing-18-03/src/lib.rs", 1, 3, "Listing 18-3  src/lib.rs"],
+  ["L1804", "book", "listings/ch18-oop/listing-18-04/src/lib.rs", 6, 8, "Listing 18-4  src/lib.rs"],
+  ["L1805", "book", "listings/ch18-oop/listing-18-05/src/lib.rs", 10, 16, "Listing 18-5  src/lib.rs"],
+  ["L1806", "book", "listings/ch18-oop/listing-18-06/src/lib.rs", 6, 19, "Listing 18-6  src/lib.rs（ジェネリクス版）"],
+  ["GENMIX", "recorded", "ep67/genmain.rs", 17, 34, "手元で試した  src/main.rs（ジェネリクス版に 2 つの型を混ぜる）"],
+  ["L1807", "book", "listings/ch18-oop/listing-18-07/src/lib.rs", 18, 28, "Listing 18-7  src/lib.rs"],
+  ["L1808", "book", "listings/ch18-oop/listing-18-08/src/main.rs", 2, 14, "Listing 18-8  src/main.rs（使う側のクレート）"],
+  ["L1809", "book", "listings/ch18-oop/listing-18-09/src/main.rs", 16, 39, "Listing 18-9  src/main.rs"],
+  ["DRAWSB", "recorded", "ep67/drawmain.rs", 9, 13, "手元で試した  src/main.rs（println! を足した）"],
+  ["DRAWBTN", "recorded", "ep67/drawlib.rs", 23, 27, "手元で試した  src/lib.rs（println! を足した）"],
+  ["L1810", "book", "listings/ch18-oop/listing-18-10/src/main.rs", 1, 9, "Listing 18-10  src/main.rs"]
+]

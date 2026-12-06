@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling gui v0.1.0 (<work>/gui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running `target/debug/gui`
+SelectBox 75x10 ["Yes", "Maybe", "No"]
+Button 50x10 [OK]
