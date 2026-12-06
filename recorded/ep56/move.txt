@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling threads v0.1.0 (<work>/threads)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running `target/debug/threads`
+Here's a vector: [1, 2, 3]

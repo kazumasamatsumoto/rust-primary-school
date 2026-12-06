@@ -1,0 +1,8 @@
+[
+  ["L1601", "book", "listings/ch16-fearless-concurrency/listing-16-01/src/main.rs", 1, 16, "Listing 16-1  src/main.rs"],
+  ["L1602", "book", "listings/ch16-fearless-concurrency/listing-16-02/src/main.rs", 1, 18, "Listing 16-2  src/main.rs"],
+  ["EARLY", "book", "listings/ch16-fearless-concurrency/no-listing-01-join-too-early/src/main.rs", 1, 18, "src/main.rs（join を for の前に）"],
+  ["L1603", "book", "listings/ch16-fearless-concurrency/listing-16-03/src/main.rs", 1, 11, "Listing 16-3  src/main.rs"],
+  ["L1604", "book", "listings/ch16-fearless-concurrency/listing-16-04/src/main.rs", 1, 13, "Listing 16-4  src/main.rs"],
+  ["L1605", "book", "listings/ch16-fearless-concurrency/listing-16-05/src/main.rs", 1, 11, "Listing 16-5  src/main.rs"]
+]
