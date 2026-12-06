@@ -1,0 +1,15 @@
+$ ls $HOME/.cargo/bin | grep "^cargo-"
+cargo-clippy
+cargo-fmt
+cargo-miri
+
+$ cargo --list | grep -E "^ +(clippy|fmt) "
+    clippy               Checks a package to catch common mistakes and improve your Rust code.
+    fmt                  Formats all bin and lib files of the current crate using rustfmt.
+
+$ cargo fmt --version
+rustfmt 1.11.0-stable (20ddd01716 2026-11-25)
+
+$ cargo clippy --version
+clippy 0.1.100 (20ddd01716 2026-11-25)
+

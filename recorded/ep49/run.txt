@@ -1,0 +1,23 @@
+$ which cargo-hello
+<work>/root/bin/cargo-hello
+
+$ cargo-hello
+Hello, world!
+
+$ cargo hello
+Hello, world!
+
+$ cargo --list | grep hello
+    hello
+
+$ cargo uninstall cargo-hello
+    Removing <work>/root/bin/cargo-hello
+
+$ cargo hello
+error: no such command: `hello`
+
+help: a command with a similar name exists: `help`
+
+help: view all installed commands with `cargo --list`
+help: find a package to install `hello` with `cargo search cargo-hello`
+

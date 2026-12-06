@@ -1,0 +1,27 @@
+$ cargo hello
+error: no such command: `hello`
+
+help: a command with a similar name exists: `help`
+
+help: view all installed commands with `cargo --list`
+help: find a package to install `hello` with `cargo search cargo-hello`
+
+$ cargo new cargo-hello
+    Creating binary (application) `cargo-hello` package
+note: see more `Cargo.toml` keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+$ cat cargo-hello/src/main.rs
+fn main() {
+    println!("Hello, world!");
+}
+
+$ cargo install --path cargo-hello
+  Installing cargo-hello v0.1.0 (<work>/cargo-hello)
+   Compiling cargo-hello v0.1.0 (<work>/cargo-hello)
+    Finished `release` profile [optimized] target(s) in 0.12s
+  Installing <work>/root/bin/cargo-hello
+   Installed package `cargo-hello v0.1.0 (<work>/cargo-hello)` (executable `cargo-hello`)
+warning: be sure to add `<work>/root/bin` to your PATH to be able to run the installed binaries
+
+$ export PATH=$CARGO_INSTALL_ROOT/bin:$PATH
+
