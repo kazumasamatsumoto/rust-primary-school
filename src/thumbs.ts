@@ -57,4 +57,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep49: { no: 49, title: 'Cargo を\n広げる', glyph: 'cargo-*', tags: ['cargo 名前', '--list', 'clippy・fmt'] },
   ep50: { no: 50, title: 'Box で\nヒープへ', glyph: 'Box<T>', tags: ['スマートポインタ', '再帰的な型', 'cons リスト'] },
   ep51: { no: 51, title: '* で\n中身へ', glyph: 'Deref', tags: ['参照外し', 'MyBox', 'deref 型強制'] },
+  ep52: { no: 52, title: '後片づけ\nを自動に', glyph: 'Drop', tags: ['スコープの終わり', '逆の順', 'drop(c)'] },
 };

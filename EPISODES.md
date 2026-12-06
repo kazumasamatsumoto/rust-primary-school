@@ -56,7 +56,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep49 | 14 | Extending Cargo with Custom Commands | ch14-05-extending-cargo.md | 済 | QeZVCBmBk5Y | 4:40 | 2026-12-25 19:30 |
 | ep50 | 15 | Using Box<T> to Point to Data on the Heap | ch15-01-box.md | 済 | 5gE3KoPFuTA | 4:35 | 2026-12-26 7:30 |
 | ep51 | 15 | Treating Smart Pointers Like Regular References | ch15-02-deref.md | 済 | hfhFOhqOmp0 | 4:53 | 2026-12-26 19:30 |
-| ep52 | 15 | Running Code on Cleanup with the Drop Trait | ch15-03-drop.md | 未 | | | |
+| ep52 | 15 | Running Code on Cleanup with the Drop Trait | ch15-03-drop.md | 作成済 | | | |
 | ep53 | 15 | Rc<T>, the Reference Counted Smart Pointer | ch15-04-rc.md | 未 | | | |
 | ep54 | 15 | RefCell<T> and the Interior Mutability Pattern | ch15-05-interior-mutability.md | 未 | | | |
 | ep55 | 15 | Reference Cycles Can Leak Memory | ch15-06-reference-cycles.md | 未 | | | |

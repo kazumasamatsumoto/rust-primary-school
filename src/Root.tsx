@@ -156,6 +156,9 @@ import ep50Durations from './videos/ep50/durations.json';
 import { SCRIPT as EP51 } from './videos/ep51/script';
 import { SCENES as EP51_SCENES } from './videos/ep51/Scenes';
 import ep51Durations from './videos/ep51/durations.json';
+import { SCRIPT as EP52 } from './videos/ep52/script';
+import { SCENES as EP52_SCENES } from './videos/ep52/Scenes';
+import ep52Durations from './videos/ep52/durations.json';
 
 const CREDIT = 'VOICEVOX:青山龍星';
 const ep01 = makeVideo('ep01', EP01, EP01_SCENES, ep01Durations, { credit: CREDIT });
@@ -209,6 +212,7 @@ const ep48 = makeVideo('ep48', EP48, EP48_SCENES, ep48Durations, { credit: CREDI
 const ep49 = makeVideo('ep49', EP49, EP49_SCENES, ep49Durations, { credit: CREDIT });
 const ep50 = makeVideo('ep50', EP50, EP50_SCENES, ep50Durations, { credit: CREDIT });
 const ep51 = makeVideo('ep51', EP51, EP51_SCENES, ep51Durations, { credit: CREDIT });
+const ep52 = makeVideo('ep52', EP52, EP52_SCENES, ep52Durations, { credit: CREDIT });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -263,6 +267,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ep49" component={ep49.Video} durationInFrames={ep49.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ep50" component={ep50.Video} durationInFrames={ep50.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ep51" component={ep51.Video} durationInFrames={ep51.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="ep52" component={ep52.Video} durationInFrames={ep52.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}
