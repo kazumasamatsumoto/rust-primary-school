@@ -73,4 +73,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep65: { no: 65, title: 'スレッドか\nasync か', glyph: 'spawn_task', tags: ['OS とランタイム', 'CPU と I/O', '組み合わせる'] },
   ep66: { no: 66, title: 'Rust は\nオブジェクト指向？', glyph: 'pub', tags: ['データ + メソッド', 'カプセル化', '継承の代わり'] },
   ep67: { no: 67, title: '違う型を\n同じように扱う', glyph: 'dyn Draw', tags: ['Box<dyn Draw>', 'E0277', '動的ディスパッチ'] },
+  ep68: { no: 68, title: 'ステート\nパターン', glyph: 'State', tags: ['下書き → 公開', 'take()', '状態を型に'] },
 };

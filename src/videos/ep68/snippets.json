@@ -1,0 +1,17 @@
+[
+  ["L1811", "book", "listings/ch18-oop/listing-18-12/src/main.rs", 1, 14, "Listing 18-11  src/main.rs"],
+  ["L1812", "book", "listings/ch18-oop/listing-18-12/src/lib.rs", 1, 19, "Listing 18-12  src/lib.rs"],
+  ["L1815A", "book", "listings/ch18-oop/listing-18-15/src/lib.rs", 26, 30, "Listing 18-15  src/lib.rs（impl Post の中）"],
+  ["L1815B", "book", "listings/ch18-oop/listing-18-15/src/lib.rs", 33, 51, "Listing 18-15  src/lib.rs"],
+  ["L1816", "book", "listings/ch18-oop/listing-18-18/src/lib.rs", 53, 73, "src/lib.rs（Listing 18-16 までの Draft と PendingReview）"],
+  ["L1817", "book", "listings/ch18-oop/listing-18-17/src/lib.rs", 22, 24, "Listing 18-17  src/lib.rs"],
+  ["NOASREF", "recorded", "ep68/noasreflib.rs", 18, 20, "手元で試した  src/lib.rs（as_ref を外す）"],
+  ["L1818A", "book", "listings/ch18-oop/listing-18-18/src/lib.rs", 43, 45, "Listing 18-18  src/lib.rs（trait State の中）"],
+  ["L1818B", "book", "listings/ch18-oop/listing-18-18/src/lib.rs", 90, 92, "Listing 18-18  src/lib.rs（impl State for Published の中）"],
+  ["PRINT", "recorded", "ep68/printmain.rs", 1, 17, "手元で試した  src/main.rs（println! で中身を見る）"],
+  ["POSTDUP", "book", "listings/ch18-oop/listing-18-18/src/lib.rs", 22, 32, "Listing 18-18  src/lib.rs（impl Post の中）"],
+  ["L1819", "book", "listings/ch18-oop/listing-18-19/src/lib.rs", 1, 25, "Listing 18-19  src/lib.rs"],
+  ["L1820", "book", "listings/ch18-oop/listing-18-20/src/lib.rs", 30, 47, "Listing 18-20  src/lib.rs"],
+  ["L1821", "book", "listings/ch18-oop/listing-18-21/src/main.rs", 1, 13, "Listing 18-21  src/main.rs"],
+  ["TYERR", "recorded", "ep68/typeerrmain.rs", 1, 14, "手元で試した  src/main.rs（下書きの content を呼ぶ）"]
+]

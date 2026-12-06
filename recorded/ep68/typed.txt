@@ -1,0 +1,4 @@
+$ cargo run
+   Compiling blog v0.1.0 (<work>/ty/blog)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/blog`
