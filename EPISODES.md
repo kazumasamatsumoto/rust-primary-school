@@ -70,7 +70,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep63 | 17 | Streams: Futures in Sequence | ch17-04-streams.md | 済 | x_kebcUGDMY | 4:37 | 2027-01-01 19:30 |
 | ep64 | 17 | A Closer Look at the Traits for Async | ch17-05-traits-for-async.md | 済 | HJBR6hl5OQo | 4:53 | 2027-01-02 7:30 |
 | ep65 | 17 | Futures, Tasks, and Threads | ch17-06-futures-tasks-threads.md | 済 | Hht_zv2Nuu4 | 4:13 | 2027-01-02 19:30 |
-| ep66 | 18 | Characteristics of Object-Oriented Languages | ch18-01-what-is-oo.md | 作成済 | | | |
+| ep66 | 18 | Characteristics of Object-Oriented Languages | ch18-01-what-is-oo.md | 済 | We9Wv-8kaGQ | 4:55 | 2027-01-03 7:30 |
 | ep67 | 18 | Using Trait Objects to Abstract over Shared Behavior | ch18-02-trait-objects.md | 未 | | | |
 | ep68 | 18 | Implementing an Object-Oriented Design Pattern | ch18-03-oo-design-patterns.md | 未 | | | |
 | ep69 | 19 | All the Places Patterns Can Be Used | ch19-01-all-the-places-for-patterns.md | 未 | | | |
