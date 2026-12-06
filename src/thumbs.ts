@@ -62,4 +62,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep54: { no: 54, title: '不変のまま\n中を変える', glyph: 'RefCell<T>', tags: ['実行時に確かめる', 'borrow_mut', 'Rc と組む'] },
   ep55: { no: 55, title: '参照の循環と\nメモリリーク', glyph: 'Weak<T>', tags: ['指し合う Rc', 'Rc::downgrade', 'upgrade'] },
   ep56: { no: 56, title: 'スレッドで\n同時に動かす', glyph: 'spawn', tags: ['thread::spawn', 'join', 'move'] },
+  ep57: { no: 57, title: 'スレッドの間で\nデータを送る', glyph: 'mpsc', tags: ['チャネル', 'send / recv', 'tx.clone'] },
 };

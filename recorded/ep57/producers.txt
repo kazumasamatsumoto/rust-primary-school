@@ -1,0 +1,12 @@
+$ cargo run
+   Compiling message-passing v0.1.0 (<work>/message-passing)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/message-passing`
+Got: hi
+Got: more
+Got: messages
+Got: from
+Got: for
+Got: the
+Got: you
+Got: thread
