@@ -1,0 +1,13 @@
+$ cargo build
+   Compiling hello-async v0.1.0 (<work>/hello-async)
+error[E0277]: `tokio_stream::iter::Iter<std::array::IntoIter<{integer}, 10>>` is not an iterator
+ --> src/main.rs:6:22
+  |
+6 |         for value in stream {
+  |                      ^^^^^^ `tokio_stream::iter::Iter<std::array::IntoIter<{integer}, 10>>` is not an iterator
+  |
+  = help: the trait `Iterator` is not implemented for `tokio_stream::iter::Iter<std::array::IntoIter<{integer}, 10>>`
+  = note: required for `tokio_stream::iter::Iter<std::array::IntoIter<{integer}, 10>>` to implement `IntoIterator`
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `hello-async` (bin "hello-async") due to 1 previous error

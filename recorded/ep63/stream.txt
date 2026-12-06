@@ -1,0 +1,13 @@
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/hello-async`
+The value was: 2
+The value was: 4
+The value was: 6
+The value was: 8
+The value was: 10
+The value was: 12
+The value was: 14
+The value was: 16
+The value was: 18
+The value was: 20
