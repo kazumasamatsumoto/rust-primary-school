@@ -1,0 +1,5 @@
+$ cargo run -q | perl stamp.pl
+0.4s  received 'hi'
+0.9s  received 'from'
+1.4s  received 'the'
+1.9s  received 'future'

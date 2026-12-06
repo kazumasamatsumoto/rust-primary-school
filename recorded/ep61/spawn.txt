@@ -1,0 +1,12 @@
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/hello-async`
+hi number 1 from the second task!
+hi number 1 from the first task!
+hi number 2 from the second task!
+hi number 2 from the first task!
+hi number 3 from the second task!
+hi number 3 from the first task!
+hi number 4 from the second task!
+hi number 4 from the first task!
+hi number 5 from the first task!
