@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling box-example v0.1.0 (<work>/box-example)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.40s
+     Running `target/debug/box-example`
+b = 5
+

@@ -1,0 +1,8 @@
+$ cargo run
+   Compiling size v0.1.0 (<work>/size)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/size`
+i32:       4 bytes
+Box<List>: 8 bytes
+List:      16 bytes
+

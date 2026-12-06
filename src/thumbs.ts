@@ -55,4 +55,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep47: { no: 47, title: 'ワーク\nスペース', glyph: '[workspace]', tags: ['members', 'Cargo.lock は 1 つ', 'cargo run -p'] },
   ep48: { no: 48, title: 'バイナリを\n入れる', glyph: 'cargo install', tags: ['ripgrep', '.cargo/bin', 'PATH'] },
   ep49: { no: 49, title: 'Cargo を\n広げる', glyph: 'cargo-*', tags: ['cargo 名前', '--list', 'clippy・fmt'] },
+  ep50: { no: 50, title: 'Box で\nヒープへ', glyph: 'Box<T>', tags: ['スマートポインタ', '再帰的な型', 'cons リスト'] },
 };

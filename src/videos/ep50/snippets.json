@@ -1,0 +1,9 @@
+[
+  ["L1501", "book", "listings/ch15-smart-pointers/listing-15-01/src/main.rs", 1, 4, "Listing 15-1  src/main.rs"],
+  ["CONS", "book", "src/ch15-01-box.md", 95, 95, "本文の例（cons リスト 1, 2, 3 の書き表し）"],
+  ["L1502", "book", "listings/ch15-smart-pointers/listing-15-02/src/main.rs", 2, 5, "Listing 15-2  src/main.rs（コンパイルできない）"],
+  ["L1503", "book", "listings/ch15-smart-pointers/listing-15-03/src/main.rs", 9, 13, "Listing 15-3  src/main.rs（一部・コンパイルできない）"],
+  ["MESSAGE", "book", "listings/ch06-enums-and-pattern-matching/listing-06-02/src/main.rs", 2, 7, "Listing 6-2  src/main.rs"],
+  ["L1505", "book", "listings/ch15-smart-pointers/listing-15-05/src/main.rs", 1, 10, "Listing 15-5  src/main.rs"],
+  ["SIZE", "recorded", "ep50/size.rs", 1, 11, "src/main.rs（大きさを調べる。本文にはない）"]
+]
