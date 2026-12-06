@@ -1,0 +1,12 @@
+[
+  ["L1506", "book", "listings/ch15-smart-pointers/listing-15-06/src/main.rs", 1, 7, "Listing 15-6  src/main.rs"],
+  ["CMP", "book", "listings/ch15-smart-pointers/output-only-01-comparing-to-reference/src/main.rs", 6, 6, "本文の例（*y の代わりに y と書く・コンパイルできない）"],
+  ["L1507", "book", "listings/ch15-smart-pointers/listing-15-07/src/main.rs", 1, 7, "Listing 15-7  src/main.rs"],
+  ["L1508", "book", "listings/ch15-smart-pointers/listing-15-08/src/main.rs", 2, 8, "Listing 15-8  src/main.rs"],
+  ["L1509", "book", "listings/ch15-smart-pointers/listing-15-09/src/main.rs", 10, 16, "Listing 15-9  src/main.rs（コンパイルできない）"],
+  ["L1510", "book", "listings/ch15-smart-pointers/listing-15-10/src/main.rs", 2, 10, "Listing 15-10  src/main.rs"],
+  ["BEHIND", "book", "src/ch15-02-deref.md", 176, 176, "本文の例（*y の裏で動くコード）"],
+  ["L1511", "book", "listings/ch15-smart-pointers/listing-15-11/src/main.rs", 2, 4, "Listing 15-11  src/main.rs"],
+  ["L1512", "book", "listings/ch15-smart-pointers/listing-15-12/src/main.rs", 24, 27, "Listing 15-12  src/main.rs"],
+  ["L1513", "book", "listings/ch15-smart-pointers/listing-15-13/src/main.rs", 24, 27, "Listing 15-13  src/main.rs"]
+]

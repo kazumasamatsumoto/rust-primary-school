@@ -1,0 +1,4 @@
+$ cargo run
+   Compiling deref-example v0.1.0 (<work>/deref-example)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/deref-example`
