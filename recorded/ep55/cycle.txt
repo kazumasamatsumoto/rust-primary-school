@@ -1,0 +1,28 @@
+$ cargo run
+   Compiling cons-list v0.1.0 (<work>/cons-list)
+warning: field `0` is never read
+ --> src/main.rs:7:10
+  |
+7 |     Cons(i32, RefCell<Rc<List>>),
+  |     ---- ^^^
+  |     |
+  |     field in this variant
+  |
+  = note: `List` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+  |
+7 -     Cons(i32, RefCell<Rc<List>>),
+7 +     Cons((), RefCell<Rc<List>>),
+  |
+
+warning: `cons-list` (bin "cons-list") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.60s
+     Running `target/debug/cons-list`
+a initial rc count = 1
+a next item = Some(RefCell { value: Nil })
+a rc count after b creation = 2
+b initial rc count = 1
+b next item = Some(RefCell { value: Cons(5, RefCell { value: Nil }) })
+b rc count after changing a = 2
+a rc count after changing a = 2

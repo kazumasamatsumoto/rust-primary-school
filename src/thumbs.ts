@@ -60,4 +60,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep52: { no: 52, title: '後片づけ\nを自動に', glyph: 'Drop', tags: ['スコープの終わり', '逆の順', 'drop(c)'] },
   ep53: { no: 53, title: '値を\n持ち合う', glyph: 'Rc<T>', tags: ['参照を数える', 'Rc::clone', 'strong_count'] },
   ep54: { no: 54, title: '不変のまま\n中を変える', glyph: 'RefCell<T>', tags: ['実行時に確かめる', 'borrow_mut', 'Rc と組む'] },
+  ep55: { no: 55, title: '参照の循環と\nメモリリーク', glyph: 'Weak<T>', tags: ['指し合う Rc', 'Rc::downgrade', 'upgrade'] },
 };

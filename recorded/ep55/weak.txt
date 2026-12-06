@@ -1,0 +1,21 @@
+$ cargo run
+   Compiling tree v0.1.0 (<work>/tree)
+warning: fields `value` and `children` are never read
+ --> src/main.rs:7:5
+  |
+6 | struct Node {
+  |        ---- fields in this struct
+7 |     value: i32,
+  |     ^^^^^
+8 |     parent: RefCell<Weak<Node>>,
+9 |     children: RefCell<Vec<Rc<Node>>>,
+  |     ^^^^^^^^
+  |
+  = note: `Node` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `tree` (bin "tree") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running `target/debug/tree`
+leaf parent = None
+leaf parent = Some(Node { value: 5, parent: RefCell { value: (Weak) }, children: RefCell { value: [Node { value: 3, parent: RefCell { value: (Weak) }, children: RefCell { value: [] } }] } })
