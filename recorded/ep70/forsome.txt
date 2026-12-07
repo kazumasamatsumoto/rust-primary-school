@@ -1,0 +1,12 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/forsome)
+error[E0005]: refutable pattern in `for` loop binding
+ --> src/main.rs:4:9
+  |
+4 |     for Some(x) in v {
+  |         ^^^^^^^ pattern `None` not covered
+  |
+  = note: the matched value is of type `Option<i32>`
+
+For more information about this error, try `rustc --explain E0005`.
+error: could not compile `patterns` (bin "patterns") due to 1 previous error

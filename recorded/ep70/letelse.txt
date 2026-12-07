@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/letelse)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+x = 3
+no value

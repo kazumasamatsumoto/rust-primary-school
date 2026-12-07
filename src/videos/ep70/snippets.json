@@ -1,0 +1,11 @@
+[
+  ["L1908", "book", "listings/ch19-patterns-and-matching/listing-19-08/src/main.rs", 4, 4, "Listing 19-8"],
+  ["L1909", "book", "listings/ch19-patterns-and-matching/listing-19-09/src/main.rs", 4, 6, "Listing 19-9"],
+  ["LETELSE", "recorded", "ep70/letelsemain.rs", 1, 12, "手元で試した  src/main.rs（Some(3) と None を渡す）"],
+  ["FORSOME", "recorded", "ep70/forsomemain.rs", 1, 7, "手元で試した  src/main.rs（for に Some(x)）"],
+  ["PARAM", "recorded", "ep70/parammain.rs", 1, 3, "手元で試した  src/main.rs（引数に Some(x)）"],
+  ["L1910", "book", "listings/ch19-patterns-and-matching/listing-19-10/src/main.rs", 3, 5, "Listing 19-10"],
+  ["IFLET", "recorded", "ep70/ifletmain.rs", 1, 5, "手元で試した  src/main.rs（if let x = 5）"],
+  ["LASTARM", "recorded", "ep70/lastarmmain.rs", 1, 8, "手元で試した  src/main.rs（必ず合う腕を先に置く）"],
+  ["ONEARM", "recorded", "ep70/onearmmain.rs", 1, 7, "手元で試した  src/main.rs（腕が 1 つの match）"]
+]

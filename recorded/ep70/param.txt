@@ -1,0 +1,12 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/param)
+error[E0005]: refutable pattern in function argument
+ --> src/main.rs:1:16
+  |
+1 | fn print_value(Some(x): Option<i32>) {
+  |                ^^^^^^^ pattern `None` not covered
+  |
+  = note: the matched value is of type `Option<i32>`
+
+For more information about this error, try `rustc --explain E0005`.
+error: could not compile `patterns` (bin "patterns") due to 1 previous error

@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/onearm)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/patterns`
+5

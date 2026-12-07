@@ -1,0 +1,16 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/lastarm)
+warning: unreachable pattern
+ --> src/main.rs:6:9
+  |
+5 |         x => println!("{x:?}"),
+  |         - matches any value
+6 |         None => println!("none"),
+  |         ^^^^ no value can reach this
+  |
+  = note: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+warning: `patterns` (bin "patterns") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+Some(5)
