@@ -1,0 +1,28 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1916)
+warning: variant `Rgb` is never constructed
+ --> src/main.rs:2:5
+  |
+1 | enum Color {
+  |      ----- variant in this enum
+2 |     Rgb(i32, i32, i32),
+  |     ^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variants `Quit`, `Move`, and `Write` are never constructed
+ --> src/main.rs:7:5
+  |
+6 | enum Message {
+  |      ------- variants in this enum
+7 |     Quit,
+  |     ^^^^
+8 |     Move { x: i32, y: i32 },
+  |     ^^^^
+9 |     Write(String),
+  |     ^^^^^
+
+warning: `patterns` (bin "patterns") generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+Change color to hue 0, saturation 160, value 255

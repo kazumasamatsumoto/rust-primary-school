@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/chars)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+early ASCII letter

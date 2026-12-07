@@ -1,0 +1,19 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1923)
+warning: fields `y` and `z` are never read
+ --> src/main.rs:5:9
+  |
+3 |     struct Point {
+  |            ----- fields in this struct
+4 |         x: i32,
+5 |         y: i32,
+  |         ^
+6 |         z: i32,
+  |         ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `patterns` (bin "patterns") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+x is 0

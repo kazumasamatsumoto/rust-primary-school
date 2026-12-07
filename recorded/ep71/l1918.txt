@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1918)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+Can't overwrite an existing customized value
+setting is Some(5)

@@ -1,0 +1,23 @@
+[
+  ["MULTI", "book", "listings/ch19-patterns-and-matching/no-listing-02-multiple-patterns/src/main.rs", 3, 9, "src/main.rs（本文の例・| で並べる）"],
+  ["RANGES", "book", "listings/ch19-patterns-and-matching/no-listing-03-ranges/src/main.rs", 3, 8, "src/main.rs（本文の例・数の範囲）"],
+  ["CHARS", "book", "listings/ch19-patterns-and-matching/no-listing-04-ranges-of-char/src/main.rs", 3, 9, "src/main.rs（本文の例・char の範囲）"],
+  ["L1911", "book", "listings/ch19-patterns-and-matching/listing-19-11/src/main.rs", 3, 12, "Listing 19-11"],
+  ["L1912", "book", "listings/ch19-patterns-and-matching/listing-19-12/src/main.rs", 7, 11, "Listing 19-12"],
+  ["L1913", "book", "listings/ch19-patterns-and-matching/listing-19-13/src/main.rs", 9, 9, "Listing 19-13"],
+  ["L1914", "book", "listings/ch19-patterns-and-matching/listing-19-14/src/main.rs", 8, 16, "Listing 19-14"],
+  ["L1915", "book", "listings/ch19-patterns-and-matching/listing-19-15/src/main.rs", 15, 23, "Listing 19-15"],
+  ["L1916", "book", "listings/ch19-patterns-and-matching/listing-19-16/src/main.rs", 16, 24, "Listing 19-16"],
+  ["L1917", "book", "listings/ch19-patterns-and-matching/listing-19-17/src/main.rs", 1, 7, "Listing 19-17"],
+  ["L1919", "book", "listings/ch19-patterns-and-matching/listing-19-19/src/main.rs", 3, 9, "Listing 19-19"],
+  ["L1920", "book", "listings/ch19-patterns-and-matching/listing-19-20/src/main.rs", 1, 4, "Listing 19-20"],
+  ["L1921", "book", "listings/ch19-patterns-and-matching/listing-19-21/src/main.rs", 3, 9, "Listing 19-21"],
+  ["L1922", "book", "listings/ch19-patterns-and-matching/listing-19-22/src/main.rs", 3, 9, "Listing 19-22"],
+  ["L1923", "book", "listings/ch19-patterns-and-matching/listing-19-23/src/main.rs", 11, 13, "Listing 19-23"],
+  ["L1924", "book", "listings/ch19-patterns-and-matching/listing-19-24/src/main.rs", 2, 8, "Listing 19-24"],
+  ["L1925", "book", "listings/ch19-patterns-and-matching/listing-19-25/src/main.rs", 4, 8, "Listing 19-25"],
+  ["L1926", "book", "listings/ch19-patterns-and-matching/listing-19-26/src/main.rs", 3, 9, "Listing 19-26"],
+  ["L1927", "book", "listings/ch19-patterns-and-matching/listing-19-27/src/main.rs", 2, 11, "Listing 19-27"],
+  ["L1928", "book", "listings/ch19-patterns-and-matching/listing-19-28/src/main.rs", 3, 9, "Listing 19-28"],
+  ["L1929", "book", "listings/ch19-patterns-and-matching/listing-19-29/src/main.rs", 9, 17, "Listing 19-29"]
+]

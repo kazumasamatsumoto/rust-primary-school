@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1929)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/patterns`
+Found an id in range: 5

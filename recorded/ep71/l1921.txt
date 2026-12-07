@@ -1,0 +1,19 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1921)
+error[E0382]: borrow of partially moved value: `s`
+ --> src/main.rs:9:16
+  |
+5 |     if let Some(_s) = s {
+  |                 -- value partially moved here
+...
+9 |     println!("{s:?}");
+  |                ^ value borrowed here after partial move
+  |
+  = note: partial move occurs because value has type `String`, which does not implement the `Copy` trait
+help: borrow this binding in the pattern to avoid moving the value
+  |
+5 |     if let Some(ref _s) = s {
+  |                 +++
+
+For more information about this error, try `rustc --explain E0382`.
+error: could not compile `patterns` (bin "patterns") due to 1 previous error

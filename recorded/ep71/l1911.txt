@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1911)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running `target/debug/patterns`
+Matched, y = 5
+at the end: x = Some(5), y = 10

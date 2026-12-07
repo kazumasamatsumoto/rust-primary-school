@@ -1,0 +1,31 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/nested)
+warning: unused variable: `feet`
+ --> src/main.rs:8:11
+  |
+8 |     let ((feet, inches), Point { x, y }) = ((3, 10), Point { x: 3, y: -10 });
+  |           ^^^^ help: if this is intentional, prefix it with an underscore: `_feet`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `inches`
+ --> src/main.rs:8:17
+  |
+8 |     let ((feet, inches), Point { x, y }) = ((3, 10), Point { x: 3, y: -10 });
+  |                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_inches`
+
+warning: unused variable: `x`
+ --> src/main.rs:8:34
+  |
+8 |     let ((feet, inches), Point { x, y }) = ((3, 10), Point { x: 3, y: -10 });
+  |                                  ^ help: try ignoring the field: `x: _`
+
+warning: unused variable: `y`
+ --> src/main.rs:8:37
+  |
+8 |     let ((feet, inches), Point { x, y }) = ((3, 10), Point { x: 3, y: -10 });
+  |                                     ^ help: try ignoring the field: `y: _`
+
+warning: `patterns` (bin "patterns") generated 4 warnings (run `cargo fix --bin "patterns" -p patterns` to apply 4 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`

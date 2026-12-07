@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1914)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`
+On the y axis at 7

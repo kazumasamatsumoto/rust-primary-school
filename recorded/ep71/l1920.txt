@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1920)
+warning: unused variable: `y`
+ --> src/main.rs:3:9
+  |
+3 |     let y = 10;
+  |         ^ help: if this is intentional, prefix it with an underscore: `_y`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `patterns` (bin "patterns") generated 1 warning (run `cargo fix --bin "patterns" -p patterns` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/patterns`

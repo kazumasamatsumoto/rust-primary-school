@@ -1,0 +1,20 @@
+$ cargo run
+   Compiling patterns v0.1.0 (<work>/l1915)
+warning: variants `Quit`, `Move`, and `Write` are never constructed
+ --> src/main.rs:2:5
+  |
+1 | enum Message {
+  |      ------- variants in this enum
+2 |     Quit,
+  |     ^^^^
+3 |     Move { x: i32, y: i32 },
+  |     ^^^^
+4 |     Write(String),
+  |     ^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `patterns` (bin "patterns") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running `target/debug/patterns`
+Change color to red 0, green 160, and blue 255

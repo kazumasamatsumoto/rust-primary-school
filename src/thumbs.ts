@@ -76,4 +76,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep68: { no: 68, title: 'ステート\nパターン', glyph: 'State', tags: ['下書き → 公開', 'take()', '状態を型に'] },
   ep69: { no: 69, title: 'パターンが\n使える場所', glyph: 'let (x, y)', tags: ['match・let', 'if let・while let', 'for・引数'] },
   ep70: { no: 70, title: '合わない\nパターン', glyph: 'Some(x)', tags: ['refutable', 'E0005', 'let...else'] },
+  ep71: { no: 71, title: 'パターンの\n書き方', glyph: '@', tags: ['1..=5', 'Point { x, y }', '_ と ..', 'if ガード'] },
 };
