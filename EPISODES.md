@@ -74,8 +74,8 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep67 | 18 | Using Trait Objects to Abstract over Shared Behavior | ch18-02-trait-objects.md | 済 | -coEA2X8vmc | 4:56 | 2027-01-03 19:30 |
 | ep68 | 18 | Implementing an Object-Oriented Design Pattern | ch18-03-oo-design-patterns.md | 済 | OOINj__PL54 | 4:56 | 2027-01-04 7:30 |
 | ep69 | 19 | All the Places Patterns Can Be Used | ch19-01-all-the-places-for-patterns.md | 済 | yw4vrepoGEw | 4:46 | 2027-01-04 19:30 |
-| ep70 | 19 | Refutability: Whether a Pattern Might Fail to Match | ch19-02-refutability.md | 作成済 | | | |
-| ep71 | 19 | Pattern Syntax | ch19-03-pattern-syntax.md | 作成済 | | | |
+| ep70 | 19 | Refutability: Whether a Pattern Might Fail to Match | ch19-02-refutability.md | 済 | b1vOmcShXKM | 4:54 | 2027-01-05 7:30 |
+| ep71 | 19 | Pattern Syntax | ch19-03-pattern-syntax.md | 済 | R7zvgJ0n-s4 | 4:37 | 2027-01-05 19:30 |
 | ep72 | 20 | Unsafe Rust | ch20-01-unsafe-rust.md | 未 | | | |
 | ep73 | 20 | Advanced Traits | ch20-02-advanced-traits.md | 未 | | | |
 | ep74 | 20 | Advanced Types | ch20-03-advanced-types.md | 未 | | | |
