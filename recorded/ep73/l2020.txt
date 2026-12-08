@@ -1,0 +1,14 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/l2020)
+warning: trait `Animal` is never used
+ --> src/main.rs:1:7
+  |
+1 | trait Animal {
+  |       ^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `traits-example` (bin "traits-example") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/traits-example`
+A baby dog is called a Spot

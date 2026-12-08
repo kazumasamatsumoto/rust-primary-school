@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/addout)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.56s
+     Running `target/debug/traits-example`
+Point { x: 3, y: 3 }

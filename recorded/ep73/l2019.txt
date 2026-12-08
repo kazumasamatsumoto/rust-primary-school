@@ -1,0 +1,7 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/l2019)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/traits-example`
+This is your captain speaking.
+Up!
+*waving arms furiously*

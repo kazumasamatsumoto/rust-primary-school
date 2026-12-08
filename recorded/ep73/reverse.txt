@@ -1,0 +1,23 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/reverse)
+error[E0369]: cannot add `Millimeters` to `Meters`
+  --> src/main.rs:15:27
+   |
+15 |     let total = Meters(2) + Millimeters(500);
+   |                 --------- ^ ---------------- Millimeters
+   |                 |
+   |                 Meters
+   |
+note: an implementation of `Add<Millimeters>` might be missing for `Meters`
+  --> src/main.rs:4:1
+   |
+ 4 | struct Meters(u32);
+   | ^^^^^^^^^^^^^ must implement `Add<Millimeters>`
+note: the trait `Add` must be implemented
+  --> <rustup>/lib/rustlib/src/rust/library/core/src/ops/arith.rs:76:1
+   |
+76 | pub const trait Add<Rhs = Self> {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+For more information about this error, try `rustc --explain E0369`.
+error: could not compile `traits-example` (bin "traits-example") due to 1 previous error

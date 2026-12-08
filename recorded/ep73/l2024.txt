@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/l2024)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running `target/debug/traits-example`
+w = [hello, world]

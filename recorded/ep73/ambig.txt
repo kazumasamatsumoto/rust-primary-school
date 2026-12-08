@@ -1,0 +1,23 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/ambig)
+error[E0283]: type annotations needed for `Option<_>`
+  --> src/main.rs:25:9
+   |
+25 |     let n = counter.next();
+   |         ^           ---- type must be known at this point
+   |
+note: multiple `impl`s satisfying `Counter: Iterator<_>` found
+  --> src/main.rs:9:1
+   |
+ 9 | impl Iterator<u32> for Counter {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+16 | impl Iterator<String> for Counter {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: consider giving `n` an explicit type, where the type for type parameter `T` is specified
+   |
+25 |     let n: Option<T> = counter.next();
+   |          +++++++++++
+
+For more information about this error, try `rustc --explain E0283`.
+error: could not compile `traits-example` (bin "traits-example") due to 1 previous error

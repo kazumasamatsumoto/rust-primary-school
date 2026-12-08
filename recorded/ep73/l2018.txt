@@ -1,0 +1,20 @@
+$ cargo run
+   Compiling traits-example v0.1.0 (<work>/l2018)
+warning: trait `Pilot` is never used
+ --> src/main.rs:1:7
+  |
+1 | trait Pilot {
+  |       ^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: trait `Wizard` is never used
+ --> src/main.rs:5:7
+  |
+5 | trait Wizard {
+  |       ^^^^^^
+
+warning: `traits-example` (bin "traits-example") generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/traits-example`
+*waving arms furiously*
