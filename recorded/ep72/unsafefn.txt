@@ -1,0 +1,4 @@
+$ cargo run
+   Compiling unsafe-example v0.1.0 (<work>/unsafefn)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running `target/debug/unsafe-example`

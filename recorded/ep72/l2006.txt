@@ -1,0 +1,19 @@
+$ cargo run
+   Compiling unsafe-example v0.1.0 (<work>/l2006)
+warning: unused variable: `left`
+  --> src/main.rs:21:10
+   |
+21 |     let (left, right) = split_at_mut(&mut vector, 3);
+   |          ^^^^ help: if this is intentional, prefix it with an underscore: `_left`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `right`
+  --> src/main.rs:21:16
+   |
+21 |     let (left, right) = split_at_mut(&mut vector, 3);
+   |                ^^^^^ help: if this is intentional, prefix it with an underscore: `_right`
+
+warning: `unsafe-example` (bin "unsafe-example") generated 2 warnings (run `cargo fix --bin "unsafe-example" -p unsafe-example` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/unsafe-example`

@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling unsafe-example v0.1.0 (<work>/l2002)
+warning: unused variable: `r`
+ --> src/main.rs:4:9
+  |
+4 |     let r = address as *const i32;
+  |         ^ help: if this is intentional, prefix it with an underscore: `_r`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `unsafe-example` (bin "unsafe-example") generated 1 warning (run `cargo fix --bin "unsafe-example" -p unsafe-example` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/unsafe-example`

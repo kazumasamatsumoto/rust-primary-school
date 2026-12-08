@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling unsafe-example v0.1.0 (<work>/l2008)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/unsafe-example`
+Absolute value of -3 according to C: 3

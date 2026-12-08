@@ -1,0 +1,13 @@
+$ cargo run
+   Compiling unsafe-example v0.1.0 (<work>/l2007)
+warning: unused variable: `values`
+ --> src/main.rs:8:9
+  |
+8 |     let values: &[i32] = unsafe { slice::from_raw_parts_mut(r, 10000) };
+  |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_values`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `unsafe-example` (bin "unsafe-example") generated 1 warning (run `cargo fix --bin "unsafe-example" -p unsafe-example` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/unsafe-example`

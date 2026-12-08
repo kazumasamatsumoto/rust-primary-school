@@ -1,0 +1,19 @@
+[
+  ["L2001", "book", "listings/ch20-advanced-features/listing-20-01/src/main.rs", 3, 6, "Listing 20-1"],
+  ["L2002", "book", "listings/ch20-advanced-features/listing-20-02/src/main.rs", 3, 4, "Listing 20-2"],
+  ["DEREFOUT", "recorded", "ep72/derefoutmain.rs", 1, 7, "手元で試した  src/main.rs（unsafe の外で *r1）"],
+  ["L2003", "book", "listings/ch20-advanced-features/listing-20-03/src/main.rs", 3, 11, "Listing 20-3"],
+  ["MISSING", "book", "listings/ch20-advanced-features/output-only-01-missing-unsafe/src/main.rs", 3, 5, "src/main.rs（本文の例・unsafe ブロックなし）"],
+  ["UNSAFEFN", "book", "listings/ch20-advanced-features/no-listing-01-unsafe-fn/src/main.rs", 3, 7, "src/main.rs（本文の例）"],
+  ["L2004", "book", "listings/ch20-advanced-features/listing-20-04/src/main.rs", 3, 10, "Listing 20-4"],
+  ["L2005", "book", "listings/ch20-advanced-features/listing-20-05/src/main.rs", 2, 8, "Listing 20-5"],
+  ["L2006", "book", "listings/ch20-advanced-features/listing-20-06/src/main.rs", 2, 16, "Listing 20-6"],
+  ["L2007", "book", "listings/ch20-advanced-features/listing-20-07/src/main.rs", 3, 8, "Listing 20-7"],
+  ["L2008", "book", "listings/ch20-advanced-features/listing-20-08/src/main.rs", 1, 9, "Listing 20-8"],
+  ["L2009", "book", "listings/ch20-advanced-features/listing-20-09/src/main.rs", 1, 7, "Listing 20-9"],
+  ["NOMANGLE", "book", "src/ch20-01-unsafe-rust.md", 379, 382, "本文の例（C から呼ぶ Rust の関数）"],
+  ["L2010", "book", "listings/ch20-advanced-features/listing-20-10/src/main.rs", 1, 5, "Listing 20-10"],
+  ["L2011", "book", "listings/ch20-advanced-features/listing-20-11/src/main.rs", 1, 18, "Listing 20-11"],
+  ["STATICREF", "recorded", "ep72/staticrefmain.rs", 12, 18, "手元で試した  src/main.rs（&raw const を外す）"],
+  ["L2012", "book", "listings/ch20-advanced-features/listing-20-12/src/main.rs", 2, 8, "Listing 20-12"]
+]

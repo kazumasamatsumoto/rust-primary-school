@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling unsafe-example v0.1.0 (<work>/l2003)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/unsafe-example`
+r1 is: 5
+r2 is: 5
