@@ -76,8 +76,8 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep69 | 19 | All the Places Patterns Can Be Used | ch19-01-all-the-places-for-patterns.md | 済 | yw4vrepoGEw | 4:46 | 2027-01-04 19:30 |
 | ep70 | 19 | Refutability: Whether a Pattern Might Fail to Match | ch19-02-refutability.md | 済 | b1vOmcShXKM | 4:54 | 2027-01-05 7:30 |
 | ep71 | 19 | Pattern Syntax | ch19-03-pattern-syntax.md | 済 | R7zvgJ0n-s4 | 4:37 | 2027-01-05 19:30 |
-| ep72 | 20 | Unsafe Rust | ch20-01-unsafe-rust.md | 作成済 | | | |
-| ep73 | 20 | Advanced Traits | ch20-02-advanced-traits.md | 作成済 | | | |
+| ep72 | 20 | Unsafe Rust | ch20-01-unsafe-rust.md | 済 | _-QQ17JZVD4 | 4:58 | 2027-01-06 7:30 |
+| ep73 | 20 | Advanced Traits | ch20-02-advanced-traits.md | 済 | Bkd1PSycYfk | 4:45 | 2027-01-06 19:30 |
 | ep74 | 20 | Advanced Types | ch20-03-advanced-types.md | 未 | | | |
 | ep75 | 20 | Advanced Functions and Closures | ch20-04-advanced-functions-and-closures.md | 未 | | | |
 | ep76 | 20 | Macros | ch20-05-macros.md | 未 | | | |
