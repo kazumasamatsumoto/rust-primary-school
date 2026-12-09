@@ -79,7 +79,7 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep72 | 20 | Unsafe Rust | ch20-01-unsafe-rust.md | 済 | _-QQ17JZVD4 | 4:58 | 2027-01-06 7:30 |
 | ep73 | 20 | Advanced Traits | ch20-02-advanced-traits.md | 済 | Bkd1PSycYfk | 4:45 | 2027-01-06 19:30 |
 | ep74 | 20 | Advanced Types | ch20-03-advanced-types.md | 作成済 | | | |
-| ep75 | 20 | Advanced Functions and Closures | ch20-04-advanced-functions-and-closures.md | 未 | | | |
+| ep75 | 20 | Advanced Functions and Closures | ch20-04-advanced-functions-and-closures.md | 作成済 | | | |
 | ep76 | 20 | Macros | ch20-05-macros.md | 未 | | | |
 | ep77 | 21 | Building a Single-Threaded Web Server | ch21-01-single-threaded.md | 未 | | | |
 | ep78 | 21 | From Single-Threaded to Multithreaded Server | ch21-02-multithreaded.md | 未 | | | |

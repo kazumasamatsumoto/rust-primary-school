@@ -1,0 +1,25 @@
+$ cargo run
+   Compiling functions-example v0.1.0 (<work>/cap)
+error[E0308]: mismatched types
+ --> src/main.rs:8:29
+  |
+8 |     println!("{}", do_twice(|x| x + n, 5));
+  |                    -------- ^^^^^^^^^ expected fn pointer, found closure
+  |                    |
+  |                    arguments to this function are incorrect
+  |
+  = note: expected fn pointer `fn(i32) -> i32`
+                found closure `{closure@src/main.rs:8:29: 8:32}`
+note: closures can only be coerced to `fn` types if they do not capture any variables
+ --> src/main.rs:8:37
+  |
+8 |     println!("{}", do_twice(|x| x + n, 5));
+  |                                     ^ `n` captured here
+note: function defined here
+ --> src/main.rs:1:4
+  |
+1 | fn do_twice(f: fn(i32) -> i32, arg: i32) -> i32 {
+  |    ^^^^^^^^ -----------------
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `functions-example` (bin "functions-example") due to 1 previous error

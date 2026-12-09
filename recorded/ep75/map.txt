@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling functions-example v0.1.0 (<work>/map)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.17s
+     Running `target/debug/functions-example`
+["1", "2", "3"]
+["1", "2", "3"]

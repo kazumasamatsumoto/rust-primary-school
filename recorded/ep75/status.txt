@@ -1,0 +1,30 @@
+$ cargo run
+   Compiling functions-example v0.1.0 (<work>/status)
+warning: field `0` is never read
+ --> src/main.rs:3:15
+  |
+3 |         Value(u32),
+  |         ----- ^^^
+  |         |
+  |         field in this variant
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+  |
+3 -         Value(u32),
+3 +         Value(()),
+  |
+
+warning: variant `Stop` is never constructed
+ --> src/main.rs:4:9
+  |
+2 |     enum Status {
+  |          ------ variant in this enum
+3 |         Value(u32),
+4 |         Stop,
+  |         ^^^^
+
+warning: `functions-example` (bin "functions-example") generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/functions-example`
+20

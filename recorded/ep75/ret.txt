@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling functions-example v0.1.0 (<work>/ret)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/functions-example`
+6

@@ -1,0 +1,5 @@
+$ cargo run
+   Compiling functions-example v0.1.0 (<work>/l2028)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s
+     Running `target/debug/functions-example`
+The answer is: 12
