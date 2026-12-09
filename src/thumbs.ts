@@ -79,4 +79,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep71: { no: 71, title: 'パターンの\n書き方', glyph: '@', tags: ['1..=5', 'Point { x, y }', '_ と ..', 'if ガード'] },
   ep72: { no: 72, title: 'unsafe な\nRust', glyph: '*mut T', tags: ['生ポインタ', 'unsafe fn', 'static mut', 'Miri'] },
   ep73: { no: 73, title: '高度な\nトレイト', glyph: 'type Item', tags: ['関連型', 'Add', 'as', 'Wrapper'] },
+  ep74: { no: 74, title: '高度な型', glyph: '-> !', tags: ['ニュータイプ', 'type 別名', '?Sized'] },
 };

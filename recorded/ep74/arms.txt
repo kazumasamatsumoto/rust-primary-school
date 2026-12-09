@@ -1,0 +1,16 @@
+$ cargo run
+   Compiling types-example v0.1.0 (<work>/arms)
+error[E0308]: `match` arms have incompatible types
+ --> src/main.rs:6:19
+  |
+4 |       let guess = match guess.trim().parse() {
+  |  _________________-
+5 | |         Ok(_) => 5,
+  | |                  - this is found to be of type `{integer}`
+6 | |         Err(_) => "hello",
+  | |                   ^^^^^^^ expected integer, found `&str`
+7 | |     };
+  | |_____- `match` arms have incompatible types
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `types-example` (bin "types-example") due to 1 previous error

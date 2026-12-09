@@ -1,0 +1,7 @@
+$ cargo run
+   Compiling types-example v0.1.0 (<work>/size)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target/debug/types-example`
+usize: 8
+&u8:   8
+&str:  16

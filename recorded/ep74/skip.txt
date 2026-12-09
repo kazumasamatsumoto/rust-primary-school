@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling types-example v0.1.0 (<work>/skip)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/types-example`
+You guessed: 3
+You guessed: 7

@@ -1,0 +1,18 @@
+$ cargo run
+   Compiling types-example v0.1.0 (<work>/mixup)
+error[E0308]: mismatched types
+ --> src/main.rs:9:14
+  |
+9 |     print_mm(Meters(2));
+  |     -------- ^^^^^^^^^ expected `Millimeters`, found `Meters`
+  |     |
+  |     arguments to this function are incorrect
+  |
+note: function defined here
+ --> src/main.rs:4:4
+  |
+4 | fn print_mm(mm: Millimeters) {
+  |    ^^^^^^^^ ---------------
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `types-example` (bin "types-example") due to 1 previous error
