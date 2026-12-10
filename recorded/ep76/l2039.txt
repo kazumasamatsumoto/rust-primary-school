@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling hello_macro v0.1.0 (<work>/l2039/hello_macro)
+   Compiling pancakes v0.1.0 (<work>/l2039/pancakes)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/pancakes`
+Hello, Macro! My name is Pancakes!

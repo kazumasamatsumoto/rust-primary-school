@@ -1,0 +1,11 @@
+$ cargo run
+   Compiling macros-example v0.1.0 (<work>/semi)
+error: no rules expected `;`
+ --> src/main.rs:2:45
+  |
+2 |     let v: Vec<u32> = macros_example::vec![0; 3];
+  |                                             ^ no rules expected this token in macro call
+  |
+  = note: while trying to match `,`
+
+error: could not compile `macros-example` (bin "macros-example") due to 1 previous error

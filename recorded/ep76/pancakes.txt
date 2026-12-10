@@ -1,0 +1,11 @@
+$ cargo run
+   Compiling proc-macro2 v1.0.80
+   Compiling unicode-ident v1.0.12
+   Compiling hello_macro v0.1.0 (<work>/hello_macro)
+   Compiling quote v1.0.36
+   Compiling syn v2.0.59
+   Compiling hello_macro_derive v0.1.0 (<work>/hello_macro/hello_macro_derive)
+   Compiling pancakes v0.1.0 (<work>/pancakes)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.24s
+     Running `target/debug/pancakes`
+Hello, Macro! My name is Pancakes!

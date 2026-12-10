@@ -1,0 +1,23 @@
+[
+  ["L2037", "book", "listings/ch20-advanced-features/listing-20-37/src/main.rs", 1, 9, "src/main.rs（Listing 20-37）"],
+  ["ORDER", "recorded", "ep76/ordermain.rs", 1, 9, "手元で試した  src/main.rs（定義より前で呼ぶ）"],
+  ["VECUSE", "book", "src/ch20-05-macros.md", 73, 73, "本文の例"],
+  ["L2035", "book", "listings/ch20-advanced-features/listing-20-35/src/lib.rs", 1, 12, "src/lib.rs（Listing 20-35）"],
+  ["PAT", "book", "listings/ch20-advanced-features/listing-20-35/src/lib.rs", 3, 3, "Listing 20-35（一部）"],
+  ["EXPANDED", "book", "src/ch20-05-macros.md", 140, 146, "本文の例（vec![1, 2, 3] を展開したコード）"],
+  ["VECRUN", "recorded", "ep76/vecrunmain.rs", 1, 6, "手元で試した  src/main.rs"],
+  ["SEMI", "recorded", "ep76/semimain.rs", 1, 4, "手元で試した  src/main.rs"],
+  ["L2036", "book", "src/ch20-05-macros.md", 174, 178, "src/lib.rs（Listing 20-36）"],
+  ["L2038", "book", "listings/ch20-advanced-features/listing-20-38/hello_macro/src/lib.rs", 1, 3, "src/lib.rs（Listing 20-38）"],
+  ["L2039", "book", "listings/ch20-advanced-features/listing-20-39/pancakes/src/main.rs", 1, 13, "src/main.rs（Listing 20-39）"],
+  ["TOML", "book", "listings/ch20-advanced-features/listing-20-40/hello_macro/hello_macro_derive/Cargo.toml", 6, 11, "hello_macro_derive/Cargo.toml"],
+  ["L2040", "book", "listings/ch20-advanced-features/listing-20-40/hello_macro/hello_macro_derive/src/lib.rs", 1, 12, "hello_macro_derive/src/lib.rs（Listing 20-40）"],
+  ["L2042", "book", "listings/ch20-advanced-features/listing-20-42/hello_macro/hello_macro_derive/src/lib.rs", 15, 25, "hello_macro_derive/src/lib.rs（Listing 20-42）"],
+  ["STRFY", "recorded", "ep76/strfymain.rs", 1, 4, "手元で試した  src/main.rs"],
+  ["PANTOML", "book", "listings/ch20-advanced-features/no-listing-21-pancakes/pancakes/Cargo.toml", 6, 8, "pancakes/Cargo.toml"],
+  ["WAFFLES", "recorded", "ep76/wafflesmain.rs", 1, 13, "手元で試した  src/main.rs（Waffles を足した）"],
+  ["ROUTE", "book", "src/ch20-05-macros.md", 462, 463, "本文の例（属性風マクロを使う）"],
+  ["ROUTEDEF", "book", "src/ch20-05-macros.md", 470, 471, "本文の例（定義）"],
+  ["SQL", "book", "src/ch20-05-macros.md", 496, 496, "本文の例（関数風マクロを使う）"],
+  ["SQLDEF", "book", "src/ch20-05-macros.md", 504, 505, "本文の例（定義）"]
+]

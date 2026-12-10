@@ -1,0 +1,6 @@
+$ cargo run
+   Compiling macros-example v0.1.0 (<work>/strfy)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/macros-example`
+1 + 2
+3
