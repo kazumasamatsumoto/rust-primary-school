@@ -1,0 +1,14 @@
+$ cargo run
+   Compiling hello v0.1.0 (<work>/hello)
+warning: unused variable: `stream`
+ --> src/main.rs:7:13
+  |
+7 |         let stream = stream.unwrap();
+  |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_stream`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `hello` (bin "hello") generated 1 warning (run `cargo fix --bin "hello" -p hello` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running `target/debug/hello`
+Connection established!

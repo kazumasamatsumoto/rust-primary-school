@@ -1,0 +1,4 @@
+$ cargo run
+   Compiling hello v0.1.0 (<work>/hello)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running `target/debug/hello`

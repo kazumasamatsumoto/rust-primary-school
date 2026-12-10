@@ -82,4 +82,5 @@ export const THUMBS: Record<string, Thumb> = {
   ep74: { no: 74, title: '高度な型', glyph: '-> !', tags: ['ニュータイプ', 'type 別名', '?Sized'] },
   ep75: { no: 75, title: '高度な関数と\nクロージャ', glyph: 'impl Fn', tags: ['fn ポインタ', 'map', 'Box<dyn Fn>'] },
   ep76: { no: 76, title: 'マクロ', glyph: 'macro_rules!', tags: ['vec!', '#[derive]', 'TokenStream', 'quote!'] },
+  ep77: { no: 77, title: 'Web サーバー\nを作る', glyph: '200 OK', tags: ['TcpListener', 'BufReader', '404 NOT FOUND'] },
 };

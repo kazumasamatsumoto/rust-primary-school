@@ -1,0 +1,6 @@
+$ curl -sS http://127.0.0.1:7878/
+curl: (52) Empty reply from server
+
+$ curl -sS http://127.0.0.1:7878/test
+curl: (52) Empty reply from server
+

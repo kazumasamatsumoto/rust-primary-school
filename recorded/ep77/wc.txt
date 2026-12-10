@@ -1,0 +1,4 @@
+$ wc -c hello.html 404.html
+     176 hello.html
+     206 404.html
+     382 total
