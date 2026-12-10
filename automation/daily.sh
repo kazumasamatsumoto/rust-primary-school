@@ -38,6 +38,8 @@ COMMON='このリポジトリは Rust 初心者向け動画シリーズ（The Ru
 - 別のセッション（Angular の動画）のリポジトリ・作業フォルダ・Chrome のタブには触らない。'
 
 if [ "$STEP" = make ]; then
+  # 全部の回を作り終えたら、何もしない（Claude を起動しない）
+  grep -q '| 未 |' EPISODES.md || { echo "--- $(date) 未の回が無い（シリーズは作り終えた）" >>"$LOG"; exit 0; }
   # 作る前に Rust を最新にする（失敗しても今の版で作る）
   echo "--- rustup update $(date)" >>"$LOG"
   rustup update stable >>"$LOG" 2>&1 || echo "rustup update に失敗。今の版で続ける" >>"$LOG"
