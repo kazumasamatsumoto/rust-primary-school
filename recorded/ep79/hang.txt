@@ -1,0 +1,17 @@
+$ cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/hello`
+Worker 0 got a job; executing.
+Shutting down.
+Shutting down worker 0
+Worker 3 got a job; executing.
+
+$ curl -s -S -o /dev/null -w "%{http_code}\n" http://127.0.0.1:7878/
+200
+
+$ curl -s -S -o /dev/null -w "%{http_code}\n" http://127.0.0.1:7878/
+200
+
+$ curl -s -S -m 3 -o /dev/null -w "%{http_code}\n" http://127.0.0.1:7878/
+curl: (28) Operation timed out after 3076 milliseconds with 0 bytes received
+000

@@ -83,4 +83,4 @@ The Rust Programming Language（https://doc.rust-lang.org/book/）を、ほぼ 1
 | ep76 | 20 | Macros | ch20-05-macros.md | 済 | D306Gw7pbdc | 4:48 | 2027-01-08 7:30 |
 | ep77 | 21 | Building a Single-Threaded Web Server | ch21-01-single-threaded.md | 済 | gxeSrKlduHE | 4:23 | 2027-01-08 19:30 |
 | ep78 | 21 | From Single-Threaded to Multithreaded Server | ch21-02-multithreaded.md | 作成済 | | | |
-| ep79 | 21 | Graceful Shutdown and Cleanup | ch21-03-graceful-shutdown-and-cleanup.md | 未 | | | |
+| ep79 | 21 | Graceful Shutdown and Cleanup | ch21-03-graceful-shutdown-and-cleanup.md | 作成済 | | | |
