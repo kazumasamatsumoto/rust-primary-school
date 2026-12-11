@@ -1,0 +1,4 @@
+$ curl -s -o /dev/null -w "/sleep %{http_code} %{time_total}s\n" http://127.0.0.1:7878/sleep & sleep 1; curl -s -o /dev/null -w "/      %{http_code} %{time_total}s\n" http://127.0.0.1:7878/; wait
+/sleep 200 5.099853s
+/      200 3.988301s
+

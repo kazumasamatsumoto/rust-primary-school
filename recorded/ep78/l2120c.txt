@@ -1,0 +1,7 @@
+$ for i in 1 2 3 4 5 6; do curl -s -o /dev/null -w "%{http_code} " http://127.0.0.1:7878/; done; echo
+200 200 200 200 200 200 
+
+$ curl -s -o /dev/null -w "/sleep %{http_code} %{time_total}s\n" http://127.0.0.1:7878/sleep & sleep 1; curl -s -o /dev/null -w "/      %{http_code} %{time_total}s\n" http://127.0.0.1:7878/; wait
+/      200 0.000715s
+/sleep 200 5.150956s
+

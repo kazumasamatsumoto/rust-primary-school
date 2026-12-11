@@ -1,0 +1,19 @@
+$ cargo check
+    Checking hello v0.1.0 (<work>/hello)
+warning: unused variable: `size`
+ --> src/lib.rs:7:16
+  |
+7 |     pub fn new(size: usize) -> ThreadPool {
+  |                ^^^^ help: if this is intentional, prefix it with an underscore: `_size`
+  |
+  = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `f`
+  --> src/lib.rs:12:30
+   |
+12 |     pub fn execute<F>(&self, f: F)
+   |                              ^ help: if this is intentional, prefix it with an underscore: `_f`
+
+warning: `hello` (lib) generated 2 warnings (run `cargo fix --lib -p hello` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+

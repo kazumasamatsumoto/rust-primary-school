@@ -1,0 +1,3 @@
+$ curl -sS http://127.0.0.1:7878/
+curl: (56) Recv failure: Connection reset by peer
+
